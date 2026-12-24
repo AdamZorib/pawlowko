@@ -206,7 +206,7 @@ W 1985 roku wprowadził się tu Wiesław Wójcik z żoną i dzieckiem. Mieli
 
 ### Skok przez płot
 
-Wiosną 2001 roku do fermy przyjechało sześcioro dziennikarzy z Chin. Prezes Tom Axelgaard zapomniał kluczy do bramy. Przeskoczył więc przez płot, a goście za nim. Świń i tak nie zobaczyli. Z powodu pryszczycy, zakaźnej choroby zwierząt, do chlewni wchodzili tylko pracownicy. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67593)
+Wiosną 2001 roku do fermy przyjechało sześcioro dziennikarzy z Chin. Prezes Tom Axelgaard zapomniał kluczy do bramy. Przeskoczył więc przez płot, a goście za nim. Skakał też attaché chińskiej ambasady, który był tłumaczem. Świń i tak nie zobaczyli. Z powodu pryszczycy, zakaźnej choroby zwierząt, do chlewni wchodzili tylko pracownicy. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67593)
 
 ### Zapach i prąd
 
@@ -408,7 +408,7 @@ Młyn stąd kosztował pięćdziesiąt barci. Później szły tędy rozmowy tele
 
 Leśna osada. W 1891 roku ruszyli stąd ludzie do Ameryki, razem z rodzinami z Pawłówka. [38](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77394985/page/n1/mode/1up)
 
-**Kroniki okolicy** [Stołczno](https://adamzorib.github.io/stolczno/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Polnica](https://adamzorib.github.io/polnica/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Sąpolno](https://adamzorib.github.io/sapolno/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Stołczno](https://adamzorib.github.io/stolczno/) · [Szczytno](https://adamzorib.github.io/szczytno/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Sieroczyn](https://adamzorib.github.io/sieroczyn/) · [Polnica](https://adamzorib.github.io/polnica/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Sąpolno](https://adamzorib.github.io/sapolno/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer od szosy do Krótkiego Jeziora
 
