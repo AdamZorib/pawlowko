@@ -408,7 +408,7 @@ Młyn stąd kosztował pięćdziesiąt barci. Później szły tędy rozmowy tele
 
 Leśna osada. W 1891 roku ruszyli stąd ludzie do Ameryki, razem z rodzinami z Pawłówka. [38](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77394985/page/n1/mode/1up)
 
-**Kroniki okolicy** [Stołczno](https://adamzorib.github.io/stolczno/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Polnica](https://adamzorib.github.io/polnica/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Sąpolno](https://adamzorib.github.io/sapolno/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Stołczno](https://adamzorib.github.io/stolczno/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Polnica](https://adamzorib.github.io/polnica/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Sąpolno](https://adamzorib.github.io/sapolno/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer od szosy do Krótkiego Jeziora
 
