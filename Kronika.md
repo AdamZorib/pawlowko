@@ -146,7 +146,7 @@ W lesie wyrosła nowa osada. Zaczęło się od siedziby nadleśniczego, którą
 
 August Batz urodził się 3 września 1840 roku i uczył się zawodu w Malborku. W 1869 roku dostał posadę na stałe. [23](https://www.digitale-sammlungen.de/de/view/bsb11039417?page=168) [36](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435) Osiemnaście lat później miał jedną klasę i 127 dzieci. [36](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435) W marcu 1891 roku gazeta z Torunia napisała, że z Pawłówka i Mauersina wyjeżdża do Ameryki osiem rodzin. [38](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77394985/page/n1/mode/1up)
 
-Na Wielkanoc 1892 roku przyszedł do Pawłówka młody nauczyciel, Julius Klink z Dobrego Miasta na Warmii. Miał dziewiętnaście lat. W grudniu 1893 roku wybrano go do szkoły w Toruniu. [86](https://archive.org/details/kpbc.umk.pl.836_thorn_bericht_uber_die_1895_001_213842) [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_282_246366)
+Na Wielkanoc 1892 roku przyszedł do Pawłówka młody nauczyciel, Julius Klink z Dobrego Miasta na Warmii. Miał dziewiętnaście lat. W listopadzie 1893 roku wybrano go do szkoły w Toruniu. [86](https://archive.org/details/kpbc.umk.pl.836_thorn_bericht_uber_die_1895_001_213842) [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_282_246366)
 
 Z tych stron wyszło też kilku uczonych ludzi. Hans Siebert, syn właściciela ziemskiego, urodził się w 1878 roku „w Pagelkau, później Waldau”. Zaczynał jako uczeń w aptece w Człuchowie, a został doktorem medycyny. [48](https://archive.org/details/b30611490) Wilhelm Siebert, najpewniej jego brat, urodził się we wsi w 1873 roku. Zdał maturę w Chojnicach i chciał zajmować się elektrotechniką. [79](https://archive.org/details/kpbc.umk.pl.580_konitz_konigliches_1893_210166/page/n42) Albert Eduard Wruck, syn rolnika, urodził się w Pagelkau w 1882 roku. Był najpierw nauczycielem na wsi. Pracę o filozofie Hermannie Lotzem wydrukował w 1928 roku jako doktorat w Bonn. [49](https://archive.org/details/IA41548113_0025)
 
@@ -760,8 +760,8 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 86. [Sprawozdanie szkół miejskich w Toruniu za rok 1895](https://archive.org/details/kpbc.umk.pl.836_thorn_bericht_uber_die_1895_001_213842) · DE  
    Julius Klink, ur. 24 VII 1872 w Dobrym Mieście, nauczyciel w Pagelkau od Wielkanocy 1892 do 1894. — Tekst rozpoznany maszynowo · XII 2026
 
-87. [Der Gesellige (Grudziądz), nr 282, XII 1893](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_282_246366) · DE  
-   Nauczyciel Klink z Pagelkau wybrany do szkoły gminnej w Toruniu. — Tekst rozpoznany maszynowo · XII 2026
+87. [Der Gesellige (Grudziądz), nr 282, 1 XII 1893](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_282_246366) · DE  
+   Wiadomość z Torunia z 29 listopada: nauczyciel Klink z Pagelkau wybrany do szkoły gminnej. — Odczyt ze skanu · XII 2026
 
 88. [„Najstarszy człuchowianin ma 101 lat”, Dziennik Człuchowski, nr 3 (327), 21 I 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81766) · PL  
    Adam Warniełło z Wileńszczyzny, ur. 1904, po wojnie pracownik PGR w Pawłówku, pszczelarz i malarz samouk. Tekst z kopii pobranej wcześniej; serwis dziś niedostępny automatycznie. — Tekst rozpoznany maszynowo · XII 2026
