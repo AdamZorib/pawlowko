@@ -172,7 +172,9 @@ Tego samego roku ziemia Antona Rosenkranza spod Pawłówka miała pójść na pr
 
 ### Zajęte krzesło
 
-3 listopada 1898 roku wybierano w Chojnicach posła. Dziedzic Kunde był w komisji. Przegrani złożyli potem protest. Pisali, że obok przewodniczącego usiadł obcy pisarz i Kunde nie mógł zająć swojego miejsca przy stole. W sali zrobiło się tak ciemno, że przyniesiono małą lampkę, a potem drugą. Kto głosował na Gehrta, słyszał okrzyki „pfuj”. Landrat Kersten wygrał z duchownym Gehrtem 258 głosami do 254. [41](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22)
+3 listopada 1898 roku wybierano w Chojnicach posła. Dziedzic Kunde był w komisji. Przegrani złożyli potem protest. Pisali, że obok przewodniczącego usiadł obcy pisarz i Kunde nie mógł zająć swojego miejsca przy stole. W sali zrobiło się tak ciemno, że przyniesiono małą lampkę, a potem drugą. Kto głosował na Gehrta, słyszał okrzyki „pfuj”. Landrat Kersten wygrał z duchownym Gehrtem 258 głosami do 254. [41](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22) Wcześniej ogłoszono 259 głosów dla Gehrta i 253 dla Kerstena, ale po nowym liczeniu wyszedł remis i głosowano jeszcze raz. [90](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=14)
+
+Komisja sejmu uznała, że pisarz i ciemna sala nie miały znaczenia. Ważniejsze było co innego: źle ogłoszony wynik i siedemnastu niesłusznie skreślonych elektorów. [90](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=14) W marcu 1899 roku sejm unieważnił wybór Kerstena. W czerwcu wybrano go jednak znowu. [89](https://www.digitale-sammlungen.de/de/view/bsb11853465?page=34)
 
 ![Zajęte miejsce](assets/wybory1898.webp)
 
@@ -765,6 +767,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 88. [„Najstarszy człuchowianin ma 101 lat”, Dziennik Człuchowski, nr 3 (327), 21 I 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81766) · PL  
    Adam Warniełło z Wileńszczyzny, ur. 1904, po wojnie pracownik PGR w Pawłówku, pszczelarz i malarz samouk. Tekst z kopii pobranej wcześniej; serwis dziś niedostępny automatycznie. — Tekst rozpoznany maszynowo · XII 2026
+
+89. [Stenogramy pruskiej Izby Poselskiej, 1899, t. 1, spis posłów, s. XXX](https://www.digitale-sammlungen.de/de/view/bsb11853465?page=34) · DE  
+   Landrat Kersten: wybór unieważniony 21 marca 1899 roku, wybrany ponownie 5 czerwca. — Odczyt ze skanu · XII 2026
+
+90. [Pruska Izba Poselska, druk nr 114 z 1899 roku, s. 2274–2277](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=14) · DE  
+   Sprawozdanie komisji sejmu: 259 do 253, potem remis, na końcu 258 do 254. Na s. 2276 o pisarzu i o ciemnej sali. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
