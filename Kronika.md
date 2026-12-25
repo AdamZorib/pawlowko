@@ -134,11 +134,17 @@ W lesie wyrosła nowa osada. Zaczęło się od siedziby nadleśniczego, którą
 
 August Batz urodził się 3 września 1840 roku i uczył się zawodu w Malborku. W 1869 roku dostał posadę na stałe. [23](https://www.digitale-sammlungen.de/de/view/bsb11039417?page=168) [36](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435) Osiemnaście lat później miał jedną klasę i 127 dzieci. [36](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435) W marcu 1891 roku gazeta z Torunia napisała, że z Pawłówka i Mauersina wyjeżdża do Ameryki osiem rodzin. [38](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77394985/page/n1/mode/1up)
 
-Z tych stron wyszli też dwaj doktorzy. Hans Siebert, syn właściciela ziemskiego, urodził się w 1878 roku „w Pagelkau, później Waldau”. Zaczynał jako uczeń w aptece w Człuchowie, a został doktorem medycyny. [48](https://archive.org/details/b30611490) Albert Eduard Wruck, syn rolnika, urodził się w Pagelkau w 1882 roku. Był najpierw nauczycielem na wsi. Pracę o filozofie Hermannie Lotzem wydrukował w 1928 roku jako doktorat w Bonn. [49](https://archive.org/details/IA41548113_0025)
+Z tych stron wyszli też dwaj doktorzy. Hans Siebert, syn właściciela ziemskiego, urodził się w 1878 roku „w Pagelkau, później Waldau”. Zaczynał jako uczeń w aptece w Człuchowie, a został doktorem medycyny. [48](https://archive.org/details/b30611490) Wilhelm Siebert, najpewniej jego brat, urodził się we wsi w 1873 roku. Zdał maturę w Chojnicach i chciał zajmować się elektrotechniką. [79](https://archive.org/details/kpbc.umk.pl.580_konitz_konigliches_1893_210166/page/n42) Albert Eduard Wruck, syn rolnika, urodził się w Pagelkau w 1882 roku. Był najpierw nauczycielem na wsi. Pracę o filozofie Hermannie Lotzem wydrukował w 1928 roku jako doktorat w Bonn. [49](https://archive.org/details/IA41548113_0025)
+
+Alfred Wedel, syn zarządcy lasów, urodził się w Pawłówku w 1876 roku. Też chciał być lekarzem. Umarł w Berlinie 26 września 1904 roku, zaraz po ostatnim egzaminie. [80](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n63)
 
 ### Nie do Pomorza
 
 W 1877 roku w Berlinie zastanawiano się, czy nie przyłączyć części powiatu do Pomorza. Wedel „i towarzysze” z Pawłówka poprosili sejm, żeby tego nie robił. Podpisali się razem z kółkiem rolniczym z Przechlewa. [31](https://www.digitale-sammlungen.de/de/view/bsb11352361?page=857)
+
+### Jezioro, do którego nie dało się dojść
+
+Latem 1887 roku botanik Robert Caspary z Królewca badał jeziora i stawy powiatu, dzień po dniu. 29 sierpnia chciał obejrzeć trzy jeziora w dolinie przy Pawłówku. W pierwszym od wschodu były białe lilie wodne. Do drugiego nie dało się dojść. [81](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=102) Dlaczego, sprawozdanie nie mówi.
 
 ### Zajęte krzesło
 
@@ -689,6 +695,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 78. [Lista zaginionych Niemieckiego Czerwonego Krzyża, tom VC, spis nazwisk](https://archive.org/details/vc-vermiss/page/n4) · DE  
    Volkssturm powiatu Schlochau: Doegs (n3), Gloeden (n4) i Wiederhöft (n5), wszyscy z Pagelkau. — Odczyt ze skanu · XII 2026
+
+79. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1893](https://archive.org/details/kpbc.umk.pl.580_konitz_konigliches_1893_210166/page/n42) · DE  
+   S. 43: maturzyści, Wielkanoc 1893. — Odczyt ze skanu · XII 2026
+
+80. [Program gimnazjum w Szczecinku (Neustettin), 1907](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n63) · DE  
+   S. 62: spis maturzystów gimnazjum w Szczecinku (Th. Beyer, Verzeichnis der Abiturienten). — Odczyt ze skanu · XII 2026
+
+81. [J. Abromeit, sprawozdanie z badania wód powiatu człuchowskiego przez profesora Caspary’ego, Schriften der Physikalisch-ökonomischen Gesellschaft zu Königsberg, 1888](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=102) · DE  
+   S. 90: 29 VIII 1887: trzy jeziora w dolinie przy Pagelkau. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
