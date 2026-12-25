@@ -126,6 +126,18 @@ W 1885 roku spółka sprzedała dobra Kundemu ze Słupska za 162 000 marek. [
 
 Składnice drewna nad górną Brdą. Czwarta leży w Pagelkau przy młynie. [33](https://www.digitale-sammlungen.de/de/view/bsb11481079?page=161)
 
+### Nie do Pomorza
+
+W 1877 roku w Berlinie zastanawiano się, czy nie przyłączyć części powiatu do Pomorza. Wedel „i towarzysze” z Pawłówka poprosili sejm, żeby tego nie robił. Podpisali się razem z kółkiem rolniczym z Przechlewa. [31](https://www.digitale-sammlungen.de/de/view/bsb11352361?page=857)
+
+### Klacz gospodarza Kleina
+
+W czerwcu 1884 roku był w Człuchowie wielki pokaz zwierząt. Na obiad przyszło około 250 osób. Z [Debrzna](https://adamzorib.github.io/debrzno/) przyjechali uczniowie seminarium z nauczycielami. O piątej po południu zaczął się wyścig, ale nie koni wyścigowych, tylko tych od pługa. Zgłoszono osiem, pobiegły trzy. Pierwszą nagrodę zdobyła klacz gospodarza Kleina z Pawłówka. [82](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81669603/page/n1/mode/1up) Jak się nazywała, gazeta nie napisała.
+
+![Osiem zgłoszonych, trzy na starcie](assets/wyscig-1884.webp)
+
+Wiadomość o wyścigu koni od pługa. Klein z Pagelkau jest w piątym wierszu. [82](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81669603/page/n1/mode/1up)
+
 ### Waldau
 
 W lesie wyrosła nowa osada. Zaczęło się od siedziby nadleśniczego, którą nazwano Waldau. [29](https://archive.org/details/pbc.gda.pl.Register_75622) W 1885 roku mieszkały tam 202 osoby, więcej niż na samym folwarku. [35](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) Dziś to Wandzin. [1](https://pl.wikipedia.org/wiki/Paw%C5%82%C3%B3wko_(powiat_cz%C5%82uchowski))
@@ -134,17 +146,29 @@ W lesie wyrosła nowa osada. Zaczęło się od siedziby nadleśniczego, którą
 
 August Batz urodził się 3 września 1840 roku i uczył się zawodu w Malborku. W 1869 roku dostał posadę na stałe. [23](https://www.digitale-sammlungen.de/de/view/bsb11039417?page=168) [36](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435) Osiemnaście lat później miał jedną klasę i 127 dzieci. [36](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435) W marcu 1891 roku gazeta z Torunia napisała, że z Pawłówka i Mauersina wyjeżdża do Ameryki osiem rodzin. [38](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77394985/page/n1/mode/1up)
 
-Z tych stron wyszli też dwaj doktorzy. Hans Siebert, syn właściciela ziemskiego, urodził się w 1878 roku „w Pagelkau, później Waldau”. Zaczynał jako uczeń w aptece w Człuchowie, a został doktorem medycyny. [48](https://archive.org/details/b30611490) Wilhelm Siebert, najpewniej jego brat, urodził się we wsi w 1873 roku. Zdał maturę w Chojnicach i chciał zajmować się elektrotechniką. [79](https://archive.org/details/kpbc.umk.pl.580_konitz_konigliches_1893_210166/page/n42) Albert Eduard Wruck, syn rolnika, urodził się w Pagelkau w 1882 roku. Był najpierw nauczycielem na wsi. Pracę o filozofie Hermannie Lotzem wydrukował w 1928 roku jako doktorat w Bonn. [49](https://archive.org/details/IA41548113_0025)
+Na Wielkanoc 1892 roku przyszedł do Pawłówka młody nauczyciel, Julius Klink z Dobrego Miasta na Warmii. Miał dziewiętnaście lat. W grudniu 1893 roku wybrano go do szkoły w Toruniu. [86](https://archive.org/details/kpbc.umk.pl.836_thorn_bericht_uber_die_1895_001_213842) [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_282_246366)
+
+Z tych stron wyszło też kilku uczonych ludzi. Hans Siebert, syn właściciela ziemskiego, urodził się w 1878 roku „w Pagelkau, później Waldau”. Zaczynał jako uczeń w aptece w Człuchowie, a został doktorem medycyny. [48](https://archive.org/details/b30611490) Wilhelm Siebert, najpewniej jego brat, urodził się we wsi w 1873 roku. Zdał maturę w Chojnicach i chciał zajmować się elektrotechniką. [79](https://archive.org/details/kpbc.umk.pl.580_konitz_konigliches_1893_210166/page/n42) Albert Eduard Wruck, syn rolnika, urodził się w Pagelkau w 1882 roku. Był najpierw nauczycielem na wsi. Pracę o filozofie Hermannie Lotzem wydrukował w 1928 roku jako doktorat w Bonn. [49](https://archive.org/details/IA41548113_0025)
 
 Alfred Wedel, syn zarządcy lasów, urodził się w Pawłówku w 1876 roku. Też chciał być lekarzem. Umarł w Berlinie 26 września 1904 roku, zaraz po ostatnim egzaminie. [80](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n63)
-
-### Nie do Pomorza
-
-W 1877 roku w Berlinie zastanawiano się, czy nie przyłączyć części powiatu do Pomorza. Wedel „i towarzysze” z Pawłówka poprosili sejm, żeby tego nie robił. Podpisali się razem z kółkiem rolniczym z Przechlewa. [31](https://www.digitale-sammlungen.de/de/view/bsb11352361?page=857)
 
 ### Jezioro, do którego nie dało się dojść
 
 Latem 1887 roku botanik Robert Caspary z Królewca badał jeziora i stawy powiatu, dzień po dniu. 29 sierpnia chciał obejrzeć trzy jeziora w dolinie przy Pawłówku. W pierwszym od wschodu były białe lilie wodne. Do drugiego nie dało się dojść. [81](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=102) Dlaczego, sprawozdanie nie mówi.
+
+### Droga z Przechlewa
+
+W grudniu 1892 roku, w niedzielę rano, między Stołcznem a Pawłówkiem znaleziono zmarzniętego robotnika. Nazywał się Körn. Wracał w śnieżycy z Przechlewa i zasnął po drodze. Umarł po kilku godzinach. [83](https://archive.org/details/dlibra.bibliotekaelblaska.pl.297.28109271/page/n1/mode/1up) Więcej o nim jest [w kronice Stołczna](https://adamzorib.github.io/stolczno/#korn1892).
+
+### Wrzos zamiast słomy
+
+Rok 1893 był zły. W Waldau żyto słabo się udało. Paszy było tak mało, że trzeba by się pozbyć połowy bydła. Słoma szła na karmę i nie starczało jej na ściółkę. Kunde opowiadał o tym na zebraniu rolników w Człuchowie. Nadleśniczy z Lindenbergu chciał oddać ściółkę z lasu, ale tylko wrzos i tylko z leśnych przecinek. Za metr kwadratowy żądał dziesięciu fenigów, a zebrać go trzeba było samemu. [84](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_207_246276/page/n5/mode/1up)
+
+![Wrzos po dziesięć fenigów](assets/susza-1893.webp)
+
+Co dziedzic Kunde mówił na zebraniu rolników. [84](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_207_246276/page/n5/mode/1up)
+
+Tego samego roku ziemia Antona Rosenkranza spod Pawłówka miała pójść na przymusową licytację. Zanim do niej doszło, sprzedał cztery fury słomy, osiemdziesiąt korców żyta, dwie brony, krowę i dwa cielęta. Za to w lipcu 1894 roku skazano go na dwa tygodnie więzienia. Mieszkał już wtedy w Berlinie. [85](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_160_247406/page/n4/mode/1up)
 
 ### Zajęte krzesło
 
@@ -203,6 +227,12 @@ Niemiecki Czerwony Krzyż wydał po wojnie listę zaginionych. Są na niej trzej
 ### Dwanaście rodzin
 
 We wrześniu 1947 roku mieszkało tu dziewięć rodzin polskich i trzy ukraińskie, przesiedlone w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [60](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) W 1949 roku powstało państwowe gospodarstwo rolne. To ono postawiło bloki, które stoją do dziś. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82649) Była też spółdzielnia rolników o nazwie „Biała Róża”. Rozwiązano ją w 1957 roku. [61](https://polona.pl/preview/f68661d4-fe93-40fc-80d5-276774b34a6a) 1 maja 1965 roku w gospodarstwie państwowym spłonęły dwie obory i dom mieszkalny. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65863) Pod koniec tego samego miesiąca załoga pojechała na wybory na dwóch traktorowych przyczepach. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65851)
+
+### „Żyję, bo szybko biegałem”
+
+Adam Warniełło urodził się w 1904 roku pod Święcianami na Wileńszczyźnie. W maju 1942 roku partyzanci zabili tam trzech Niemców. W odwecie spędzono na pole ponad sto osób i zaczęto do nich strzelać. Uratował się tylko on. „Żyję, bo szybko biegałem”, opowiadał po latach. [88](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81766)
+
+W 1946 roku wyjechał z żoną i dziećmi do Polski i osiadł w gminie Przechlewo. Aż do renty pracował w państwowym gospodarstwie w Pawłówku. Hodował pszczoły i malował. W styczniu 2005 roku skończył 101 lat. Był wtedy najstarszym mieszkańcem Człuchowa. [88](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81766)
 
 ### Pani dyrektor
 
@@ -270,11 +300,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1877** — Prośba, by nie przyłączać powiatu do Pomorza. [31](https://www.digitale-sammlungen.de/de/view/bsb11352361?page=857)
 
+**VI 1884** — Klacz gospodarza Kleina wygrywa wyścig w Człuchowie. [82](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81669603/page/n1/mode/1up)
+
 **1885** — Kunde kupuje dobra. [34](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_258_138011/page/n1/mode/1up)
 
 **1887** — Jeden nauczyciel, 127 dzieci. [36](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435)
 
 **III 1891** — Osiem rodzin z Pawłówka i Mauersina rusza do Ameryki. [38](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77394985/page/n1/mode/1up)
+
+**XII 1892** — Robotnik Körn zamarza w drodze z Przechlewa. [83](https://archive.org/details/dlibra.bibliotekaelblaska.pl.297.28109271/page/n1/mode/1up)
+
+**1893** — Zły rok: brakuje paszy i ściółki. [84](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_207_246276/page/n5/mode/1up)
 
 **3 XI 1898** — Według protestu dziedzic Kunde nie mógł usiąść przy stole komisji. [41](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22)
 
@@ -358,6 +394,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Kunde** — właściciel od 1885 roku
 
+**Klein** — gospodarz, jego klacz wygrała wyścig w 1884 roku
+
 **August Batz** — nauczyciel, urodzony w 1840 roku
 
 **Albert Eduard Wruck** — doktor filozofii, urodzony tu w 1882 roku
@@ -371,6 +409,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Maria Zięba** — dyrektorka gospodarstwa, 1966 rok
 
 **Wiesław Wójcik** — traktorzysta, potem kierownik
+
+**Adam Warniełło** — pracownik gospodarstwa, pszczelarz i malarz, urodzony w 1904 roku
 
 **Tom Axelgaard** — prezes spółki Poldanor
 
@@ -704,6 +744,27 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 81. [J. Abromeit, sprawozdanie z badania wód powiatu człuchowskiego przez profesora Caspary’ego, Schriften der Physikalisch-ökonomischen Gesellschaft zu Königsberg, 1888](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=102) · DE  
    S. 90: 29 VIII 1887: trzy jeziora w dolinie przy Pagelkau. — Odczyt ze skanu · XII 2026
+
+82. [Danziger Zeitung, nr 14682, 20 VI 1884](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81669603/page/n1/mode/1up) · DE  
+   Wystawa zwierząt w Człuchowie 18 VI 1884 i wyścig koni roboczych; pierwszą nagrodę zdobyła klacz gospodarza Kleina z Pagelkau. — Odczyt ze skanu · XII 2026
+
+83. [Altpreußische Zeitung (Elbląg), nr 297, 18 XII 1892](https://archive.org/details/dlibra.bibliotekaelblaska.pl.297.28109271/page/n1/mode/1up) · DE  
+   Robotnik Körn zamarzł na drodze między Stołcznem a Pagelkau. — Odczyt ze skanu · XII 2026
+
+84. [Der Gesellige (Grudziądz), nr 207, 3 IX 1893](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_207_246276/page/n5/mode/1up) · DE  
+   Zebranie rolników w Człuchowie o braku paszy; Kunde z Pagelkau mówi o wrzosie po 10 fenigów za metr i o Waldau. — Odczyt ze skanu · XII 2026
+
+85. [Der Gesellige (Grudziądz), nr 160, 12 VII 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_160_247406/page/n4/mode/1up) · DE  
+   Anton Rosenkranz, dawniej Abbau Pagelkau, skazany na dwa tygodnie więzienia. — Odczyt ze skanu · XII 2026
+
+86. [Sprawozdanie szkół miejskich w Toruniu za rok 1895](https://archive.org/details/kpbc.umk.pl.836_thorn_bericht_uber_die_1895_001_213842) · DE  
+   Julius Klink, ur. 24 VII 1872 w Dobrym Mieście, nauczyciel w Pagelkau od Wielkanocy 1892 do 1894. — Tekst rozpoznany maszynowo · XII 2026
+
+87. [Der Gesellige (Grudziądz), nr 282, XII 1893](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_282_246366) · DE  
+   Nauczyciel Klink z Pagelkau wybrany do szkoły gminnej w Toruniu. — Tekst rozpoznany maszynowo · XII 2026
+
+88. [„Najstarszy człuchowianin ma 101 lat”, Dziennik Człuchowski, nr 3 (327), 21 I 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81766) · PL  
+   Adam Warniełło z Wileńszczyzny, ur. 1904, po wojnie pracownik PGR w Pawłówku, pszczelarz i malarz samouk. Tekst z kopii pobranej wcześniej; serwis dziś niedostępny automatycznie. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
