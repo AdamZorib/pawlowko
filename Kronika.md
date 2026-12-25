@@ -170,6 +170,10 @@ Co dziedzic Kunde mówił na zebraniu rolników. [85](https://archive.org/detail
 
 Tego samego roku ziemia Antona Rosenkranza spod Pawłówka miała pójść na przymusową licytację. Zanim do niej doszło, sprzedał cztery fury słomy, osiemdziesiąt korców żyta, dwie brony, krowę i dwa cielęta. Za to w lipcu 1894 roku skazano go na dwa tygodnie więzienia. Mieszkał już wtedy w Berlinie. [86](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_160_247406/page/n4/mode/1up)
 
+### Ani jednego zająca
+
+11 grudnia 1893 roku myśliwi zebrali się wcześnie rano na polach Pawłówka. Była nagonka i polowano aż do zmroku. Nie trafiono ani jednego zająca. Ucztę po polowaniu urządzono i tak, jak co roku. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_292_246386/page/n5)
+
 ### Zajęte krzesło
 
 3 listopada 1898 roku wybierano w Chojnicach posła. Dziedzic Kunde był w komisji. Przegrani złożyli potem protest. Pisali, że obok przewodniczącego usiadł obcy pisarz i Kunde nie mógł zająć swojego miejsca przy stole. W sali zrobiło się tak ciemno, że przyniesiono małą lampkę, a potem drugą. Kto głosował na Gehrta, słyszał okrzyki „pfuj”. Landrat Kersten wygrał z duchownym Gehrtem 258 głosami do 254. [42](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22) Wcześniej ogłoszono 259 głosów dla Gehrta i 253 dla Kerstena, ale po nowym liczeniu wyszedł remis i głosowano jeszcze raz. [91](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=14)
@@ -313,6 +317,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **XII 1892** — Robotnik Körn zamarza w drodze z Przechlewa. [84](https://archive.org/details/dlibra.bibliotekaelblaska.pl.297.28109271/page/n1/mode/1up)
 
 **1893** — Zły rok: brakuje paszy i ściółki. [85](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_207_246276/page/n5/mode/1up)
+
+**11 XII 1893** — Polowanie bez jednego zająca. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_292_246386/page/n5)
 
 **3 XI 1898** — Według protestu dziedzic Kunde nie mógł usiąść przy stole komisji. [42](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22)
 
@@ -776,6 +782,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 91. [Pruska Izba Poselska, druk nr 114 z 1899 roku, s. 2274–2277](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=14) · DE  
    Sprawozdanie komisji sejmu: 259 do 253, potem remis, na końcu 258 do 254. Na s. 2276 o pisarzu i o ciemnej sali. — Odczyt ze skanu · XII 2026
+
+92. [„Der Gesellige”, Grudziądz, nr 292, 1893](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_292_246386/page/n5) · DE  
+   Wiadomość z powiatu człuchowskiego z 11 grudnia: polowanie w Pagelkau — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
