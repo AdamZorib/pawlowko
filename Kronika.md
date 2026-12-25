@@ -190,6 +190,8 @@ Wiadomość podała niemiecka agencja, a 30 grudnia wydrukowała ją gazeta w 
 
 Pod koniec lutego 1945 roku pod wsią przebiegała niemiecka linia obrony. 25 lutego radzieckie samoloty zrzuciły bomby. Celem była ta linia, ale wiele bomb spadło na [Przechlewo](https://adamzorib.github.io/przechlewo/). [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74590) Według gazety z 2002 roku właśnie tu były najcięższe walki, a niemieckie okopy wciąż istniały. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394) Niemieckie władze zarządziły ewakuację. Część ludzi przeczekała w Krasnem i wróciła do domów. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82649)
 
+Niemiecki Czerwony Krzyż wydał po wojnie listę zaginionych. Są na niej trzej rolnicy z Pawłówka: Paul-Ernst Doegs, 48 lat, Konrad Gloeden, około 54, i Erich Wiederhöft, 55. Służyli w Volkssturmie, czyli w oddziałach z cywilów, które powołano pod koniec wojny. Zaginęli daleko od domu i każdy gdzie indziej: w Słupsku, w Stargardzie i we Frankfurcie nad Odrą. [78](https://archive.org/details/vc-vermiss/page/n4)
+
 ## Od 1945 · Bloki, gnojowica i nagroda
 
 ### Dwanaście rodzin
@@ -684,6 +686,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 77. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+78. [Lista zaginionych Niemieckiego Czerwonego Krzyża, tom VC, spis nazwisk](https://archive.org/details/vc-vermiss/page/n4) · DE  
+   Volkssturm powiatu Schlochau: Doegs (n3), Gloeden (n4) i Wiederhöft (n5), wszyscy z Pagelkau. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
