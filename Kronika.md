@@ -4,11 +4,11 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Za co można dostać młyn
 
-Pawłówko leży w gminie Przechlewo, przy szosie z Człuchowa. Do 1945 roku nazywało się Pagelkau. W sołectwie są jeszcze Nowiny i Wandzin. [1](https://pl.wikipedia.org/wiki/Paw%C5%82%C3%B3wko_(powiat_cz%C5%82uchowski)) Jest też drugie Pawłówko, koło Chojnic. O nim ta kronika nie opowiada.
+Pawłówko leży w gminie Przechlewo, przy szosie z [Człuchowa](https://adamzorib.github.io/czluchow/). Do 1945 roku nazywało się Pagelkau. W sołectwie są jeszcze Nowiny i Wandzin. [1](https://pl.wikipedia.org/wiki/Paw%C5%82%C3%B3wko_(powiat_cz%C5%82uchowski)) Jest też drugie Pawłówko, koło Chojnic. O nim ta kronika nie opowiada.
 
 ### Wydma
 
-Na wschód od Jeziora Szczytno stało piaszczyste wzgórze. Wiatr zwiał z niego luźny piasek. Major Kasiski, który szukał tu starożytności, znalazł na nim ponad sto odłupków krzemienia i trzy bryły surowca. Ktoś robił tam kiedyś narzędzia. [5](https://www.digitale-sammlungen.de/de/view/bsb11470501?page=65) Sam Kasiski zapisał też kopiec grobowy na południe od wsi. [6](https://www.digitale-sammlungen.de/de/view/bsb11551843?page=84) Ksiądz Kościński wspomniał jeszcze o okopie pod wsią. [7](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) Najpewniej chodzi o dawne grodzisko, o którym opowiadano tu także później. [8](https://polona.pl/preview/cc4867d3-4135-4f9e-a1b8-078921572c3f) Dokładnego miejsca nie znamy.
+Na wschód od Jeziora Szczytno stało piaszczyste wzgórze. Wiatr zwiał z niego luźny piasek. Major Kasiski, który szukał tu starożytności, znalazł na nim ponad sto odłupków krzemienia i trzy bryły surowca. Ktoś robił tam kiedyś narzędzia. [5](https://www.digitale-sammlungen.de/de/view/bsb11470501?page=65) Sam Kasiski zapisał też kopiec grobowy na południe od wsi. [6](https://www.digitale-sammlungen.de/de/view/bsb11551843?page=84) Konstanty Kościński wspomniał jeszcze o okopie pod wsią. [7](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) Najpewniej chodzi o dawne grodzisko, o którym opowiadano tu także później. [8](https://polona.pl/preview/cc4867d3-4135-4f9e-a1b8-078921572c3f) Dokładnego miejsca nie znamy.
 
 ### Pięćdziesiąt barci
 
