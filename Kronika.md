@@ -24,11 +24,11 @@ Nazwa wsi w dokumencie nie pada. Przypisał go do Pawłówka wydawca, ksiądz P
 
 ![Jezioro Krępsko](assets/jeziorokrepsko2010.webp)
 
-Do tego jeziora Mirus i Nedan nie dostali prawa. Leży około czterech kilometrów od wsi. Fot. geo573, CC BY 3.0, Wikimedia Commons. [52](https://commons.wikimedia.org/wiki/File:Jezioro_Kr%C4%99psko_-_panoramio.jpg)
+Do tego jeziora Mirus i Nedan nie dostali prawa. Leży około czterech kilometrów od wsi. Fot. geo573, CC BY 3.0, Wikimedia Commons. [53](https://commons.wikimedia.org/wiki/File:Jezioro_Kr%C4%99psko_-_panoramio.jpg)
 
 ### Niedanek
 
-Koło wsi była kiedyś druga, Neudank albo Niedanek. Podobno już w 1325 roku dostała przywilej, a jej właściciel miał pomagać przy budowie zamku w Człuchowie. Napisał o tym w 1830 roku badacz Benwitz. Panske szukał jego dokumentu i nie znalazł. Domyślał się, że nazwa wzięła się od Nedana. [9](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Wieś zniknęła. Zostało po niej jezioro Neudank-See, na zachód od Pawłówka. [54](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
+Koło wsi była kiedyś druga, Neudank albo Niedanek. Podobno już w 1325 roku dostała przywilej, a jej właściciel miał pomagać przy budowie zamku w Człuchowie. Napisał o tym w 1830 roku badacz Benwitz. Panske szukał jego dokumentu i nie znalazł. Domyślał się, że nazwa wzięła się od Nedana. [9](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Wieś zniknęła. Zostało po niej jezioro Neudank-See, na zachód od Pawłówka. [55](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
 
 ## 1454–1772 · Bornowie i ich czternaścioro dzieci
 
@@ -134,7 +134,7 @@ W lesie wyrosła nowa osada. Zaczęło się od siedziby nadleśniczego, którą
 
 August Batz urodził się 3 września 1840 roku i uczył się zawodu w Malborku. W 1869 roku dostał posadę na stałe. [23](https://www.digitale-sammlungen.de/de/view/bsb11039417?page=168) [36](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435) Osiemnaście lat później miał jedną klasę i 127 dzieci. [36](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435) W marcu 1891 roku gazeta z Torunia napisała, że z Pawłówka i Mauersina wyjeżdża do Ameryki osiem rodzin. [38](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77394985/page/n1/mode/1up)
 
-Z tych stron wyszli też dwaj doktorzy. Hans Siebert, syn właściciela ziemskiego, urodził się w 1878 roku „w Pagelkau, później Waldau”. Zaczynał jako uczeń w aptece w Człuchowie, a został doktorem medycyny. [47](https://archive.org/details/b30611490) Albert Eduard Wruck, syn rolnika, urodził się w Pagelkau w 1882 roku. Był najpierw nauczycielem na wsi. Pracę o filozofie Hermannie Lotzem wydrukował w 1928 roku jako doktorat w Bonn. [48](https://archive.org/details/IA41548113_0025)
+Z tych stron wyszli też dwaj doktorzy. Hans Siebert, syn właściciela ziemskiego, urodził się w 1878 roku „w Pagelkau, później Waldau”. Zaczynał jako uczeń w aptece w Człuchowie, a został doktorem medycyny. [48](https://archive.org/details/b30611490) Albert Eduard Wruck, syn rolnika, urodził się w Pagelkau w 1882 roku. Był najpierw nauczycielem na wsi. Pracę o filozofie Hermannie Lotzem wydrukował w 1928 roku jako doktorat w Bonn. [49](https://archive.org/details/IA41548113_0025)
 
 ### Nie do Pomorza
 
@@ -142,83 +142,85 @@ W 1877 roku w Berlinie zastanawiano się, czy nie przyłączyć części powi
 
 ### Zajęte krzesło
 
-3 listopada 1898 roku wybierano w Chojnicach posła. Dziedzic Kunde był w komisji. Przegrani złożyli potem protest. Pisali, że obok przewodniczącego usiadł obcy pisarz i Kunde nie mógł zająć swojego miejsca przy stole. W sali zrobiło się tak ciemno, że przyniesiono małą lampkę, a potem drugą. Landrat Kersten wygrał z duchownym Gehrtem 258 głosami do 254. [41](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22)
+3 listopada 1898 roku wybierano w Chojnicach posła. Dziedzic Kunde był w komisji. Przegrani złożyli potem protest. Pisali, że obok przewodniczącego usiadł obcy pisarz i Kunde nie mógł zająć swojego miejsca przy stole. W sali zrobiło się tak ciemno, że przyniesiono małą lampkę, a potem drugą. Kto głosował na Gehrta, słyszał okrzyki „pfuj”. Landrat Kersten wygrał z duchownym Gehrtem 258 głosami do 254. [41](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22)
 
 ![Zajęte miejsce](assets/wybory1898.webp)
 
 Fragment protestu wyborczego. Kunde nie mógł usiąść przy stole komisji. [41](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22)
 
+Rok później Frieda Kunde szukała przez gazetę gospodyni. Dawała 300 marek. [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_172_259417)
+
 ### Godzina
 
-W kwietniu 1900 roku syn gospodarza Beyrau kopał żwir. Byli przy nim dwaj bracia. Zasypało go. Miał 23 lata. Bracia zaczęli kopać od razu. Znaleźli go po godzinie. Nie żył. [43](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513597/page/n1/mode/1up) [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_085_260184)
+W kwietniu 1900 roku syn gospodarza Beyrau kopał żwir. Byli przy nim dwaj bracia. Zasypało go. Miał 23 lata. Bracia zaczęli kopać od razu. Znaleźli go po godzinie. Nie żył. [44](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513597/page/n1/mode/1up) [43](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_085_260184)
 
 ### Długie Jezioro
 
-19 czerwca 1907 roku król zatwierdził statut spółki, która miała osuszać ziemię w Pagelkau. [45](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS026207_77305876) Na późniejszej mapie podpis „Langer See”, Długie Jezioro, leży już na łąkach. Są pocięte rowami jak kartka w kratkę. [54](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) Rowy to najpewniej dzieło spółki, choć żadne źródło nie mówi tego wprost. Jezioro malało zresztą dużo wcześniej: na mapie z około 1800 roku jest tu tylko mały staw i kręta struga. [18](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) Dwa pozostałe jeziora z 1789 roku ocalały.
+19 czerwca 1907 roku król zatwierdził statut spółki, która miała osuszać ziemię w Pagelkau. [46](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS026207_77305876) Na późniejszej mapie podpis „Langer See”, Długie Jezioro, leży już na łąkach. Są pocięte rowami jak kartka w kratkę. [55](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) Rowy to najpewniej dzieło spółki, choć żadne źródło nie mówi tego wprost. Jezioro malało zresztą dużo wcześniej: na mapie z około 1800 roku jest tu tylko mały staw i kręta struga. [18](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) Dwa pozostałe jeziora z 1789 roku ocalały.
 
 ![Jezioro w kratkę](assets/mapa1935.webp)
 
-W miejscu Langer See są rowy i łąki. Zostały Kurzer See i Neudank-See. [54](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
+W miejscu Langer See są rowy i łąki. Zostały Kurzer See i Neudank-See. [55](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
 
 ## 1918–1945 · Wspólna szkoła i wybuch na dworze
 
 ### Szkoła dla wszystkich
 
-W 1927 roku ewangelicy i katolicy chodzili do jednej szkoły. Było ich 54 i 26. Każda grupa miała swojego nauczyciela. [49](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up) Potem dwór przestał być osobną jednostką i wszystko połączono w jedną [gminę](https://adamzorib.github.io/czarne/slownik.html#gmina), 549 osób z wójtem Krügerem. [50](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1931/172/)
+W 1927 roku ewangelicy i katolicy chodzili do jednej szkoły. Było ich 54 i 26. Każda grupa miała swojego nauczyciela. [50](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up) Potem dwór przestał być osobną jednostką i wszystko połączono w jedną [gminę](https://adamzorib.github.io/czarne/slownik.html#gmina), 549 osób z wójtem Krügerem. [51](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1931/172/)
 
 ### Buty na stole
 
-Margarete Krüger z Pagelkau-Waldau spisała przesądy dla kalendarza na 1931 rok. Buty postawione na stole wróżą kłopoty. Gdy miotła spadnie z kija, jeszcze tego samego dnia przyjdzie gość. Kto nagle zobaczy kominiarza, niech trzy razy obróci guzik. Dostanie prezent. [51](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1931/119/)
+Margarete Krüger z Pagelkau-Waldau spisała przesądy dla kalendarza na 1931 rok. Buty postawione na stole wróżą kłopoty. Gdy miotła spadnie z kija, jeszcze tego samego dnia przyjdzie gość. Kto nagle zobaczy kominiarza, niech trzy razy obróci guzik. Dostanie prezent. [52](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1931/119/)
 
 ![„Przesądy z naszych stron”](assets/zabobony1931.webp)
 
-Zebrała je Margarete Krüger z Pagelkau-Waldau. Kalendarz powiatowy. [51](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1931/119/)
+Zebrała je Margarete Krüger z Pagelkau-Waldau. Kalendarz powiatowy. [52](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1931/119/)
 
 ### Kocioł z ziemniakami
 
-W grudniu 1939 roku na dworze gotowano ziemniaki dla bydła. W porze obiadu kocioł wybuchł. Rannych było dziewięć osób. Cztery dziewczęta zmarły w szpitalu. Trzy z nich były siostrami. Ich ojciec był ciężko ranny. [55](https://archive.org/details/cc_dl_05766.030.07545/page/n5/mode/1up)
+W grudniu 1939 roku na dworze gotowano ziemniaki dla bydła. W porze obiadu kocioł wybuchł. Rannych było dziewięć osób. Cztery dziewczęta zmarły w szpitalu. Trzy z nich były siostrami. Ich ojciec był ciężko ranny. [56](https://archive.org/details/cc_dl_05766.030.07545/page/n5/mode/1up)
 
-Wiadomość podała niemiecka agencja, a 30 grudnia wydrukowała ją gazeta w Lizbonie. Nazwisk nie podano. [55](https://archive.org/details/cc_dl_05766.030.07545/page/n5/mode/1up)
+Wiadomość podała niemiecka agencja, a 30 grudnia wydrukowała ją gazeta w Lizbonie. Nazwisk nie podano. [56](https://archive.org/details/cc_dl_05766.030.07545/page/n5/mode/1up)
 
 ![„Uma explosão invulgar”](assets/wybuch1939.webp)
 
-„Diário de Lisboa” z 30 grudnia 1939 roku. [55](https://archive.org/details/cc_dl_05766.030.07545/page/n5/mode/1up)
+„Diário de Lisboa” z 30 grudnia 1939 roku. [56](https://archive.org/details/cc_dl_05766.030.07545/page/n5/mode/1up)
 
 ### Okopy
 
-Pod koniec lutego 1945 roku pod wsią przebiegała niemiecka linia obrony. 25 lutego radzieckie samoloty zrzuciły bomby. Celem była ta linia, ale wiele bomb spadło na [Przechlewo](https://adamzorib.github.io/przechlewo/). [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74590) Według gazety z 2002 roku właśnie tu były najcięższe walki, a niemieckie okopy wciąż istniały. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394) Niemieckie władze zarządziły ewakuację. Część ludzi przeczekała w Krasnem i wróciła do domów. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82649)
+Pod koniec lutego 1945 roku pod wsią przebiegała niemiecka linia obrony. 25 lutego radzieckie samoloty zrzuciły bomby. Celem była ta linia, ale wiele bomb spadło na [Przechlewo](https://adamzorib.github.io/przechlewo/). [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74590) Według gazety z 2002 roku właśnie tu były najcięższe walki, a niemieckie okopy wciąż istniały. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394) Niemieckie władze zarządziły ewakuację. Część ludzi przeczekała w Krasnem i wróciła do domów. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82649)
 
 ## Od 1945 · Bloki, gnojowica i nagroda
 
 ### Dwanaście rodzin
 
-We wrześniu 1947 roku mieszkało tu dziewięć rodzin polskich i trzy ukraińskie, przesiedlone w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [59](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) W 1949 roku powstało państwowe gospodarstwo rolne. To ono postawiło bloki, które stoją do dziś. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82649) Była też spółdzielnia rolników o nazwie „Biała Róża”. Rozwiązano ją w 1957 roku. [60](https://polona.pl/preview/f68661d4-fe93-40fc-80d5-276774b34a6a) 1 maja 1965 roku w gospodarstwie państwowym spłonęły dwie obory i dom mieszkalny. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65863) Pod koniec tego samego miesiąca załoga pojechała na wybory na dwóch traktorowych przyczepach. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65851)
+We wrześniu 1947 roku mieszkało tu dziewięć rodzin polskich i trzy ukraińskie, przesiedlone w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [60](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) W 1949 roku powstało państwowe gospodarstwo rolne. To ono postawiło bloki, które stoją do dziś. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82649) Była też spółdzielnia rolników o nazwie „Biała Róża”. Rozwiązano ją w 1957 roku. [61](https://polona.pl/preview/f68661d4-fe93-40fc-80d5-276774b34a6a) 1 maja 1965 roku w gospodarstwie państwowym spłonęły dwie obory i dom mieszkalny. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65863) Pod koniec tego samego miesiąca załoga pojechała na wybory na dwóch traktorowych przyczepach. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65851)
 
 ### Pani dyrektor
 
-W 1966 roku dyrektorem gospodarstwa została Maria Zięba, inżynier po studiach w Szczecinie. Dostała pięćset hektarów, głównie słabej ziemi, i miejsce „zaniedbane pod każdym względem”. Wkrótce usłyszała rozmowę robotników: „Przyszła baba, będziemy rządzić”. Na pierwszym zebraniu odpowiedziała: „Będziemy rządzić, ale wspólnie”. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66289)
+W 1966 roku dyrektorem gospodarstwa została Maria Zięba, inżynier po studiach w Szczecinie. Dostała pięćset hektarów, głównie słabej ziemi, i miejsce „zaniedbane pod każdym względem”. Wkrótce usłyszała rozmowę robotników: „Przyszła baba, będziemy rządzić”. Na pierwszym zebraniu odpowiedziała: „Będziemy rządzić, ale wspólnie”. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66289)
 
-Reporter chodził za nią cały dzień. Kazała przykryć zboże plandeką, bo szły chmury. Obejrzała koło od ciągnika. Wysłuchała robotnika, który krzyczał o urlop. Wiosną radzono jej przeorać słabą pszenicę. Kazała ją dwa razy przebronować i mocno nawieźć. Pszenica przyniosła zysk. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66289) Tamtego roku załoga pierwszy raz posadziła ziemniaki bez pomocy z zewnątrz. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66182)
+Reporter chodził za nią cały dzień. Kazała przykryć zboże plandeką, bo szły chmury. Obejrzała koło od ciągnika. Wysłuchała robotnika, który krzyczał o urlop. Wiosną radzono jej przeorać słabą pszenicę. Kazała ją dwa razy przebronować i mocno nawieźć. Pszenica przyniosła zysk. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66289) Tamtego roku załoga pierwszy raz posadziła ziemniaki bez pomocy z zewnątrz. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66182)
 
 ### Dwa krzesła i pożyczona szafa
 
-W 1985 roku wprowadził się tu Wiesław Wójcik z żoną i dzieckiem. Mieli pożyczoną szafę, dwa krzesła „i czworo rąk”. Został traktorzystą. Serce go bolało, mówił po latach, kiedy patrzył, jak traktuje się państwowe mienie. Po końcu gospodarstwa ziemię wydzierżawiła polsko-duńsko-norweska spółka Poldanor. Zaczął w niej znów od traktora, pojechał na praktykę do Danii i został kierownikiem. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568)
+W 1985 roku wprowadził się tu Wiesław Wójcik z żoną i dzieckiem. Mieli pożyczoną szafę, dwa krzesła „i czworo rąk”. Został traktorzystą. Serce go bolało, mówił po latach, kiedy patrzył, jak traktuje się państwowe mienie. Po końcu gospodarstwa ziemię wydzierżawiła polsko-duńsko-norweska spółka Poldanor. Zaczął w niej znów od traktora, pojechał na praktykę do Danii i został kierownikiem. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568) Matka powtarzała mu: „Wykonuj tak pracę, żebyś jutro do niej nie wracał”. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568)
 
 ### Skok przez płot
 
-Wiosną 2001 roku do fermy przyjechało sześcioro dziennikarzy z Chin. Prezes Tom Axelgaard zapomniał kluczy do bramy. Przeskoczył więc przez płot, a goście za nim. Skakał też attaché chińskiej ambasady, który był tłumaczem. Świń i tak nie zobaczyli. Z powodu pryszczycy, zakaźnej choroby zwierząt, do chlewni wchodzili tylko pracownicy. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67593)
+Wiosną 2001 roku do fermy przyjechało sześcioro dziennikarzy z Chin. Prezes Tom Axelgaard zapomniał kluczy do bramy. Przeskoczył więc przez płot, a goście za nim. Skakał też attaché chińskiej ambasady, który był tłumaczem. Świń i tak nie zobaczyli. Z powodu pryszczycy, zakaźnej choroby zwierząt, do chlewni wchodzili tylko pracownicy. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67593)
 
 ### Zapach i prąd
 
-Mieszkańcy okolicznych wsi skarżyli się na zapach gnojowicy. W czerwcu 2005 roku otwarto w Pawłówku biogazownię. Z gnojowicy powstaje w niej gaz, a z gazu prąd. Miało go wystarczyć dla 350 domów. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81787) Gazeta napisała później, że była to pierwsza taka biogazownia w Polsce. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82504)
+Mieszkańcy okolicznych wsi skarżyli się na zapach gnojowicy. W czerwcu 2005 roku otwarto w Pawłówku biogazownię. Z gnojowicy powstaje w niej gaz, a z gazu prąd. Miało go wystarczyć dla 350 domów. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81787) Gazeta napisała później, że była to pierwsza taka biogazownia w Polsce. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82504)
 
 ### Głaz na końcu alejki
 
-Cmentarz ewangelicki założono w XIX wieku na skraju wsi. W 1992 roku nagrobki były już usunięte. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/pawlowko-cmentarz.html) Około 2007 roku mieszkańcy wycięli krzaki i zrobili alejkę. Na jej końcu postawili głaz z tabliczką. Przyjeżdżają tu goście z Niemiec. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82649) W 2005 roku odnowili też kapliczkę w środku wsi. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81972) [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82649) Rok później poświęcił ją biskup Jan Bernard Szlaga. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81583)
+Cmentarz ewangelicki założono w XIX wieku na skraju wsi. W 1992 roku nagrobki były już usunięte. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/pawlowko-cmentarz.html) Około 2007 roku mieszkańcy wycięli krzaki i zrobili alejkę. Na jej końcu postawili głaz z tabliczką. Przyjeżdżają tu goście z Niemiec. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82649) W 2005 roku odnowili też kapliczkę w środku wsi. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81972) [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82649) Rok później poświęcił ją biskup Jan Bernard Szlaga. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81583)
 
 ### Dzisiaj
 
-W 1970 roku była tu jeszcze szkoła z czterema klasami. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70556) Dziś jej nie ma. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82049) Kocie łby przykrył asfalt. W gminnych turniejach Pawłówko nieraz wygrywało z większymi wsiami, na przykład w 2003 i 2006 roku. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74584) [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81633) [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82649) W 2021 roku mieszkało tu 289 osób. [2](https://www.polskawliczbach.pl/wies_Pawlowko_przechlewo_pomorskie)
+W 1970 roku była tu jeszcze szkoła z czterema klasami. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70556) Dziś jej nie ma. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82049) Kocie łby przykrył asfalt. W gminnych turniejach Pawłówko nieraz wygrywało z większymi wsiami, na przykład w 2003 i 2006 roku. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74584) [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81633) [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82649) W 2021 roku mieszkało tu 289 osób. [2](https://www.polskawliczbach.pl/wies_Pawlowko_przechlewo_pomorskie)
 
 ## Kalendarium
 
@@ -268,33 +270,33 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **3 XI 1898** — Według protestu dziedzic Kunde nie mógł usiąść przy stole komisji. [41](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22)
 
-**IV 1900** — Wypadek przy kopaniu żwiru. [43](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513597/page/n1/mode/1up)
+**IV 1900** — Wypadek przy kopaniu żwiru. [44](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513597/page/n1/mode/1up)
 
-**19 VI 1907** — Statut spółki, która osusza ziemię. [45](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS026207_77305876)
+**19 VI 1907** — Statut spółki, która osusza ziemię. [46](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS026207_77305876)
 
-**1 V 1927** — Wspólna szkoła, osiemdziesięcioro dzieci. [49](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
+**1 V 1927** — Wspólna szkoła, osiemdziesięcioro dzieci. [50](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
 
-**1931** — Przesądy zebrane przez Margarete Krüger. [51](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1931/119/)
+**1931** — Przesądy zebrane przez Margarete Krüger. [52](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1931/119/)
 
-**30 XII 1939** — Gazeta w Lizbonie pisze o wybuchu kotła. [55](https://archive.org/details/cc_dl_05766.030.07545/page/n5/mode/1up)
+**30 XII 1939** — Gazeta w Lizbonie pisze o wybuchu kotła. [56](https://archive.org/details/cc_dl_05766.030.07545/page/n5/mode/1up)
 
-**25 II 1945** — Bomby na linię obrony. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74590)
+**25 II 1945** — Bomby na linię obrony. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74590)
 
-**14 IX 1947** — Dziewięć rodzin polskich i trzy ukraińskie. [59](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+**14 IX 1947** — Dziewięć rodzin polskich i trzy ukraińskie. [60](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
-**1949** — Powstaje państwowe gospodarstwo. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82649)
+**1949** — Powstaje państwowe gospodarstwo. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82649)
 
-**1957** — Koniec spółdzielni „Biała Róża”. [60](https://polona.pl/preview/f68661d4-fe93-40fc-80d5-276774b34a6a)
+**1957** — Koniec spółdzielni „Biała Róża”. [61](https://polona.pl/preview/f68661d4-fe93-40fc-80d5-276774b34a6a)
 
-**1 V 1965** — Pożar dwóch obór i domu. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65863)
+**1 V 1965** — Pożar dwóch obór i domu. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65863)
 
-**1966** — Maria Zięba kieruje gospodarstwem. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66289)
+**1966** — Maria Zięba kieruje gospodarstwem. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66289)
 
-**2001** — Chińscy dziennikarze skaczą przez płot. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67593)
+**2001** — Chińscy dziennikarze skaczą przez płot. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67593)
 
-**VI 2005** — Otwarcie biogazowni. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81787)
+**VI 2005** — Otwarcie biogazowni. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81787)
 
-**2005** — Odnowiona kapliczka. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81972)
+**2005** — Odnowiona kapliczka. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81972)
 
 ## Liczby, nazwy, osoby
 
@@ -310,11 +312,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1885 | 666 | Wieś 346, dwór z Waldau i młynem 320. [35](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) |
 | 1890 | 661 | Wieś 329, dwór 332. [37](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) |
 | 1895 | 645 | Wieś 325, dwór 320. [39](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) |
-| 1905 | 563 | Wieś 255, dwór 308. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/pawlowko-cmentarz.html) [44](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up) |
-| 1910 | 560 | Wieś 263, dwór 297. [46](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) |
+| 1905 | 563 | Wieś 255, dwór 308. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/pawlowko-cmentarz.html) [45](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up) |
+| 1910 | 560 | Wieś 263, dwór 297. [47](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) |
 | 1925 | 549 | 377 ewangelików i 172 katolików. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/pawlowko-cmentarz.html) |
-| 1933 | 537 | [53](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
-| 1939 | 480 | [53](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1933 | 537 | [54](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1939 | 480 | [54](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 2002 | 324 | Sama wieś, 73 gospodarstwa domowe. [2](https://www.polskawliczbach.pl/wies_Pawlowko_przechlewo_pomorskie) |
 | 2021 | 289 | Sama wieś. [2](https://www.polskawliczbach.pl/wies_Pawlowko_przechlewo_pomorskie) |
 
@@ -368,9 +370,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 Szukaj zestawu *Pagelkau, Kreis Schlochau*. Osobno zapisywano dwór, osadę Waldau i młyn (*Pagelkauermühle*). [35](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) W dawnych polskich pismach wieś to Pawlowko. [9](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Nie myl jej z Pawłówkiem koło Chojnic ani z Pakotulskiem, czyli Pagdanzig.
 
-W 1910 roku urząd stanu cywilnego był w Stołcznie (*Standesamt Stolzenfelde*). [46](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) W XVIII wieku wieś należała do ewangelickiego kościoła w Stołcznie. [16](https://www.digitale-sammlungen.de/de/view/bsb11606828?page=580) W XIX wieku ewangelicy należeli już do parafii w Człuchowie, a katolicy do Przechlewa. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/pawlowko-cmentarz.html)
+W 1910 roku urząd stanu cywilnego był w Stołcznie (*Standesamt Stolzenfelde*). [47](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) W XVIII wieku wieś należała do ewangelickiego kościoła w Stołcznie. [16](https://www.digitale-sammlungen.de/de/view/bsb11606828?page=580) W XIX wieku ewangelicy należeli już do parafii w Człuchowie, a katolicy do Przechlewa. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/pawlowko-cmentarz.html)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [76](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [77](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -382,11 +384,11 @@ Dotknij punktu na mapie, aby poznać jego związek z Pawłówkiem. Możesz prze
 
 ### Pawłówko (Pagelkau)
 
-Dwór stoi na zachodnim końcu wsi. Chłopskie zagrody ciągną się ku szosie. [54](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
+Dwór stoi na zachodnim końcu wsi. Chłopskie zagrody ciągną się ku szosie. [55](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
 
 ### Niedanek (Neudank-See)
 
-Po dawnej wsi zostało tylko jezioro z jej nazwą. [9](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [54](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
+Po dawnej wsi zostało tylko jezioro z jej nazwą. [9](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [55](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
 
 ### Młyn (Pagelkauer M.)
 
@@ -398,17 +400,17 @@ Osada leśna na gruntach dworu. W 1885 roku mieszkały tu 202 osoby. [35](http
 
 ### Stołczno (Stolzenfelde)
 
-Tu był kościół i urząd stanu cywilnego. Tu wisiał portret Borna. [16](https://www.digitale-sammlungen.de/de/view/bsb11606828?page=580) [46](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
+Tu był kościół i urząd stanu cywilnego. Tu wisiał portret Borna. [16](https://www.digitale-sammlungen.de/de/view/bsb11606828?page=580) [47](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
 
 ### Krępsk (Kramsk)
 
-Młyn stąd kosztował pięćdziesiąt barci. Później szły tędy rozmowy telefoniczne z Pawłówka. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [56](https://archive.org/details/rtb-1-aach-berlichingen)
+Młyn stąd kosztował pięćdziesiąt barci. Później szły tędy rozmowy telefoniczne z Pawłówka. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [57](https://archive.org/details/rtb-1-aach-berlichingen)
 
 ### Mauersin (Mauersin)
 
 Leśna osada. W 1891 roku ruszyli stąd ludzie do Ameryki, razem z rodzinami z Pawłówka. [38](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77394985/page/n1/mode/1up)
 
-**Kroniki okolicy** [Stołczno](https://adamzorib.github.io/stolczno/) · [Szczytno](https://adamzorib.github.io/szczytno/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Sieroczyn](https://adamzorib.github.io/sieroczyn/) · [Polnica](https://adamzorib.github.io/polnica/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Sąpolno](https://adamzorib.github.io/sapolno/) · [Pakotulsko](https://adamzorib.github.io/pakotulsko/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Stołczno](https://adamzorib.github.io/stolczno/) · [Szczytno](https://adamzorib.github.io/szczytno/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Sieroczyn](https://adamzorib.github.io/sieroczyn/) · [Polnica](https://adamzorib.github.io/polnica/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Dąbrowa Człuchowska](https://adamzorib.github.io/dabrowa/) · [Sąpolno](https://adamzorib.github.io/sapolno/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer od szosy do Krótkiego Jeziora
 
@@ -416,37 +418,37 @@ Mapa z 1935 roku. Zaczynamy przy szosie, idziemy przez wieś do dworu i schod
 
 ### Dom drogomistrza (Ch. Hs.)
 
-Mały dom przy szosie z Człuchowa do Przechlewa. [54](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
+Mały dom przy szosie z Człuchowa do Przechlewa. [55](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
 
 ### Skraj wsi (Friedhof)
 
-Na południowo-wschodnim skraju wsi był cmentarz ewangelicki. Dziś jest tam alejka i głaz. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/pawlowko-cmentarz.html) [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82649)
+Na południowo-wschodnim skraju wsi był cmentarz ewangelicki. Dziś jest tam alejka i głaz. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/pawlowko-cmentarz.html) [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82649)
 
 ### Zagrody (Dorf)
 
-Chłopskie podwórza stały gęsto po obu stronach drogi. [54](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
+Chłopskie podwórza stały gęsto po obu stronach drogi. [55](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
 
 ### Dwór (Gut)
 
-Czworobok zabudowań. Tu wyznaczono licytację młyna, a w 1939 roku na dworze wybuchł kocioł. [54](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) [19](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=621) [55](https://archive.org/details/cc_dl_05766.030.07545/page/n5/mode/1up)
+Czworobok zabudowań. Tu wyznaczono licytację młyna, a w 1939 roku na dworze wybuchł kocioł. [55](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) [19](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=621) [56](https://archive.org/details/cc_dl_05766.030.07545/page/n5/mode/1up)
 
 ### Długie Jezioro (Langer See)
 
-Woda w 1789 roku, łąki z rowami na mapie z 1935 roku. [17](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=311) [54](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
+Woda w 1789 roku, łąki z rowami na mapie z 1935 roku. [17](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=311) [55](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
 
 ### Krótkie Jezioro (Kurzer See)
 
-Jedno z trzech jezior ze spisu z 1789 roku. Zostało. [17](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=311) [54](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
+Jedno z trzech jezior ze spisu z 1789 roku. Zostało. [17](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=311) [55](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
 
 ## Pagelkau im Kreis Schlochau
 
 Pawłówko, bis 1945 Pagelkau, liegt an der Straße von Schlochau nach Prechlau. Um 1344 verlieh der Komtur Heinrich Ernst den „Getreuen“ Myrusch und Nedan hier Güter. Für fünfzig Beuten, also Bienenbäume, bekamen sie die alte Mühle in Krampsk. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 1612 kauften Christoph Borna der Ältere und Christoph Borna der Jüngere das Dorf. [9](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Ihre Familie blieb bis 1856. Der letzte von Born galt als „großer Sonderling“. [16](https://www.digitale-sammlungen.de/de/view/bsb11606828?page=580)
 
-1863 wurde das Gut „für Holzhändler und Waldliebhaber“ angeboten, mit 3491 Morgen Kiefernhochwald. [26](https://www.digitale-sammlungen.de/de/view/bsb10487185?page=653) Später gehörte es dem Berliner Holz-Comptoir und ab 1885 der Familie Kunde. [34](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_258_138011/page/n1/mode/1up) Im Dezember 1939 explodierte auf dem Gut ein Kessel, in dem Kartoffeln für das Vieh gekocht wurden. Vier Mädchen starben, darunter drei Schwestern. [55](https://archive.org/details/cc_dl_05766.030.07545/page/n5/mode/1up)
+1863 wurde das Gut „für Holzhändler und Waldliebhaber“ angeboten, mit 3491 Morgen Kiefernhochwald. [26](https://www.digitale-sammlungen.de/de/view/bsb10487185?page=653) Später gehörte es dem Berliner Holz-Comptoir und ab 1885 der Familie Kunde. [34](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_258_138011/page/n1/mode/1up) Im Dezember 1939 explodierte auf dem Gut ein Kessel, in dem Kartoffeln für das Vieh gekocht wurden. Vier Mädchen starben, darunter drei Schwestern. [56](https://archive.org/details/cc_dl_05766.030.07545/page/n5/mode/1up)
 
-Einwohner von Dorf und Gut: 543 im Jahr 1871, 560 im Jahr 1910, 480 im Jahr 1939. [28](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) [46](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) [53](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
+Einwohner von Dorf und Gut: 543 im Jahr 1871, 560 im Jahr 1910, 480 im Jahr 1939. [28](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) [47](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) [54](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
 
-Zur Familienforschung: Standesamt Stolzenfelde. [46](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Die Evangelischen gehörten im 18. Jahrhundert zur Kirche in Stolzenfelde, später zu Schlochau, die Katholiken zu Prechlau. [16](https://www.digitale-sammlungen.de/de/view/bsb11606828?page=580) [3](https://poewangelicku.pl/przewodnik/dziedzictwo/pawlowko-cmentarz.html) Der alte Friedhof wurde um 2007 gesäubert, dort steht ein Gedenkstein. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82649) Über das Kriegsende wissen wir wenig.
+Zur Familienforschung: Standesamt Stolzenfelde. [47](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Die Evangelischen gehörten im 18. Jahrhundert zur Kirche in Stolzenfelde, später zu Schlochau, die Katholiken zu Prechlau. [16](https://www.digitale-sammlungen.de/de/view/bsb11606828?page=580) [3](https://poewangelicku.pl/przewodnik/dziedzictwo/pawlowko-cmentarz.html) Der alte Friedhof wurde um 2007 gesäubert, dort steht ein Gedenkstein. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82649) Über das Kriegsende wissen wir wenig.
 
 ## Źródła i opracowania
 
@@ -575,109 +577,112 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 41. [Stenographische Berichte über die Verhandlungen des Preußischen Hauses der Abgeordneten, 1899](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22) · DE  
    Protest wyborczy: Kunde z Pagelkau nie mógł zająć miejsca przy stole komisji. — Odczyt ze skanu · XII 2026
 
-42. [Der Gesellige 1900, nr 85](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_085_260184) · DE  
+42. [Der Gesellige 1899, nr 172](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_172_259417) · DE  
+   Frieda Kunde szuka gospodyni za 300 marek. — Tekst rozpoznany maszynowo · XII 2026
+
+43. [Der Gesellige 1900, nr 85](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_085_260184) · DE  
    Wypadek w żwirowni pod Pagelkau, kwiecień 1900 r. — Tekst rozpoznany maszynowo · XII 2026
 
-43. [Thorner Zeitung, 12 IV 1900](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513597/page/n1/mode/1up) · DE  
+44. [Thorner Zeitung, 12 IV 1900](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513597/page/n1/mode/1up) · DE  
    Syn gospodarza Beyrau, 23 lata, zasypany przy kopaniu żwiru w obecności dwóch braci. — Odczyt ze skanu · XII 2026
 
-44. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1905](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up) · DE  
+45. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1905](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up) · DE  
    S. 116–117, nr 126: dwór, 308 osób, wyznania i język; Waldau 201. — Odczyt ze skanu · XII 2026
 
-45. [Pruski zbiór praw, 1907](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS026207_77305876) · DE  
+46. [Pruski zbiór praw, 1907](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS026207_77305876) · DE  
    Statut „Entwässerungsgenossenschaft Pagelkau” zatwierdzony 19 VI 1907. — Tekst rozpoznany maszynowo · XII 2026
 
-46. [Gemeindelexikon, Regierungsbezirk Marienwerder, spis z 1 XII 1910](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) · DE  
+47. [Gemeindelexikon, Regierungsbezirk Marienwerder, spis z 1 XII 1910](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) · DE  
    S. 54–55, nr 62: wieś, 263 osoby. Nr 126 (n65–n66): dwór, 297 osób, język i wyznania. — Odczyt ze skanu · XII 2026
 
-47. [H. E. B. Siebert, rozprawa doktorska z medycyny](https://archive.org/details/b30611490) · DE  
+48. [H. E. B. Siebert, rozprawa doktorska z medycyny](https://archive.org/details/b30611490) · DE  
    Życiorys: urodzony 19 II 1878, syn właściciela ziemskiego Juliusa Sieberta w „Pagelkau später Waldau”. — Tekst rozpoznany maszynowo · XII 2026
 
-48. [A. E. Wruck, rozprawa doktorska o Lotzem, Bonn 1928](https://archive.org/details/IA41548113_0025) · DE  
+49. [A. E. Wruck, rozprawa doktorska o Lotzem, Bonn 1928](https://archive.org/details/IA41548113_0025) · DE  
    Życiorys: autor urodzony w 1882 r. w Pagelkau. — Tekst rozpoznany maszynowo · XII 2026
 
-49. [Statystyka szkół ludowych, stan z 1 V 1927, rejencja Schneidemühl](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up) · DE  
+50. [Statystyka szkół ludowych, stan z 1 V 1927, rejencja Schneidemühl](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up) · DE  
    S. 75, nr 293: szkoła symultanna, 3 klasy, 80 dzieci, 2 nauczycieli. — Odczyt ze skanu · XII 2026
 
-50. [Heimat- und Kreiskalender für den Kreis Schlochau, 1931](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1931/172/) · DE  
+51. [Heimat- und Kreiskalender für den Kreis Schlochau, 1931](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1931/172/) · DE  
    Połączona gmina 549 osób, wójt Krüger; nauczyciel Erich Adam (obraz 167, OCR). Lokalna kopia. — Odczyt ze skanu · XII 2026
 
-51. [Heimat- und Kreiskalender für den Kreis Schlochau, 1931, M. Krüger, „Abergläubisches aus der Heimat”](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1931/119/) · DE  
+52. [Heimat- und Kreiskalender für den Kreis Schlochau, 1931, M. Krüger, „Abergläubisches aus der Heimat”](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1931/119/) · DE  
    S. 88: przesądy zebrane przez Margarete Krüger z Pagelkau-Waldau. Lokalna kopia. — Odczyt ze skanu · XII 2026
 
-52. [Jezioro Krępsko, fotografia, 5 IV 2010](https://commons.wikimedia.org/wiki/File:Jezioro_Kr%C4%99psko_-_panoramio.jpg) · PL  
+53. [Jezioro Krępsko, fotografia, 5 IV 2010](https://commons.wikimedia.org/wiki/File:Jezioro_Kr%C4%99psko_-_panoramio.jpg) · PL  
    Wikimedia Commons, autor: geo573, licencja CC BY 3.0. Punkt zdjęcia: 53,7305; 17,2186, około 4 km na zachód od wsi. — Sprawdzono ze źródłem · XII 2026
 
-53. [M. Rademacher, Deutsche Verwaltungsgeschichte, Landkreis Schlochau](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+54. [M. Rademacher, Deutsche Verwaltungsgeschichte, Landkreis Schlochau](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
    Ludność 1933: 537, 1939: 480; przy 1925 r. podejrzana liczba 1081. — Opracowanie wtórne · odczyt XII 2026
 
-54. [Meßtischblatt 1:25 000, ark. 2269 Förstenau, pomiar 1921, wyd. 1926, uzupełnienia 1935](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) · MAPA  
+55. [Meßtischblatt 1:25 000, ark. 2269 Förstenau, pomiar 1921, wyd. 1926, uzupełnienia 1935](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) · MAPA  
    Wieś i dwór („Gut”), Kurzer See, Neudank-See i osuszone „Langer See” pełne rowów. — Odczyt ze skanu · XII 2026
 
-55. [Diário de Lisboa, 30 XII 1939](https://archive.org/details/cc_dl_05766.030.07545/page/n5/mode/1up) · PT  
+56. [Diário de Lisboa, 30 XII 1939](https://archive.org/details/cc_dl_05766.030.07545/page/n5/mode/1up) · PT  
    „Uma explosão invulgar que causou quatro mortes”: wybuch kotła z ziemniakami dla bydła na dworze. — Odczyt ze skanu · XII 2026
 
-56. [Reichs-Telefonbuch 1942](https://archive.org/details/rtb-1-aach-berlichingen) · DE  
+57. [Reichs-Telefonbuch 1942](https://archive.org/details/rtb-1-aach-berlichingen) · DE  
    „Pagelkau s. Kramsk”; posterunek żandarmerii Pagelkau. — Tekst rozpoznany maszynowo · XII 2026
 
-57. [Dziennik Człuchowski, 7 XI 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74590) · PL  
+58. [Dziennik Człuchowski, 7 XI 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74590) · PL  
    Naloty z 25 II 1945 r. miały trafić linię obrony pod Pawłówkiem. — Tekst rozpoznany maszynowo · XII 2026
 
-58. [Dziennik Człuchowski, 15 III 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394) · PL  
+59. [Dziennik Człuchowski, 15 III 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394) · PL  
    Najcięższe walki pod Pawłówkiem, zachowane niemieckie okopy. — Tekst rozpoznany maszynowo · XII 2026
 
-59. [R. Drozd, tabela osadnictwa z 1947 r., Słupskie Studia Historyczne nr 5, 1997](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
+60. [R. Drozd, tabela osadnictwa z 1947 r., Słupskie Studia Historyczne nr 5, 1997](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
    Tabela na s. 236–238, stan na 14 IX 1947: w Pawłówku 9 rodzin polskich i 3 ukraińskie. Za wspólnym spisem serii. — Sprawdzono ze źródłem · XII 2026
 
-60. [Dziennik Urzędowy WRN w Koszalinie, 5 VI 1957, nr 4](https://polona.pl/preview/f68661d4-fe93-40fc-80d5-276774b34a6a) · PL  
+61. [Dziennik Urzędowy WRN w Koszalinie, 5 VI 1957, nr 4](https://polona.pl/preview/f68661d4-fe93-40fc-80d5-276774b34a6a) · PL  
    S. 1, poz. 13, nr 26: rozwiązanie spółdzielni produkcyjnej „Biała Róża” w Pawłówku. — Odczyt ze skanu · XII 2026
 
-61. [Głos Koszaliński / Głos Słupski, 1965](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65863) · PL  
+62. [Głos Koszaliński / Głos Słupski, 1965](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65863) · PL  
    Pożar w PGR 1 V 1965 r.: dwie obory i dom, około 70 tys. zł. — Tekst rozpoznany maszynowo · XII 2026
 
-62. [Głos Koszaliński, 31 V 1965, nr 129](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65851) · PL  
+63. [Głos Koszaliński, 31 V 1965, nr 129](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65851) · PL  
    Załoga gospodarstwa w Pawłówku jedzie głosować dwiema przyczepami traktorowymi. — Tekst rozpoznany maszynowo · XII 2026
 
-63. [Głos Słupski, 12 VII 1966, nr 161](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66182) · PL  
+64. [Głos Słupski, 12 VII 1966, nr 161](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66182) · PL  
    Pierwszy raz w dziejach gospodarstwa ziemniaki posadzone bez pomocy z zewnątrz. — Tekst rozpoznany maszynowo · XII 2026
 
-64. [Głos Koszaliński / Głos Słupski, 19 VIII 1966](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66289) · PL  
+65. [Głos Koszaliński / Głos Słupski, 19 VIII 1966](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66289) · PL  
    Reportaż o dyrektorce PGR, mgr inż. Marii Ziębie. — Tekst rozpoznany maszynowo · XII 2026
 
-65. [Głos Słupski, 7 VIII 1970, nr 218](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70556) · PL  
+66. [Głos Słupski, 7 VIII 1970, nr 218](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70556) · PL  
    Ogłoszenie PGR Szczytno: brygadzista do folwarku Pawłówko, na miejscu czteroklasowa szkoła, przystanek PKS i sklep. — Tekst rozpoznany maszynowo · XII 2026
 
-66. [Dziennik Bałtycki, 12 I 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568) · PL  
+67. [Dziennik Bałtycki, 12 I 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568) · PL  
    „Od traktorzysty do kierownika”: praca w PGR i w Poldanorze. — Tekst rozpoznany maszynowo · XII 2026
 
-67. [Dziennik Bałtycki, 1 VI 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67593) · PL  
+68. [Dziennik Bałtycki, 1 VI 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67593) · PL  
    „Chiński skok przez polski płot”: sześcioosobowa grupa w Pawłówku. — Tekst rozpoznany maszynowo · XII 2026
 
-68. [Dziennik Człuchowski, 26 IX 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74584) · PL  
+69. [Dziennik Człuchowski, 26 IX 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74584) · PL  
    Pawłówko wygrywa turniej wsi, 109 punktów. — Tekst rozpoznany maszynowo · XII 2026
 
-69. [Dziennik Człuchowski, 17 VI 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81787) · PL  
+70. [Dziennik Człuchowski, 17 VI 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81787) · PL  
    „Inwestycja antyodorowa”: otwarcie biogazowni. — Tekst rozpoznany maszynowo · XII 2026
 
-70. [Dziennik Człuchowski, 30 XII 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81972) · PL  
+71. [Dziennik Człuchowski, 30 XII 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81972) · PL  
    Odnowiona kapliczka maryjna. — Tekst rozpoznany maszynowo · XII 2026
 
-71. [Dziennik Człuchowski, 19 V 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81583) · PL  
+72. [Dziennik Człuchowski, 19 V 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81583) · PL  
    Biskup Szlaga święci kapliczkę. — Tekst rozpoznany maszynowo · XII 2026
 
-72. [Dziennik Człuchowski, 15 IX 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81633) · PL  
+73. [Dziennik Człuchowski, 15 IX 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81633) · PL  
    Pawłówko wygrywa turniej wsi, 78 punktów. — Tekst rozpoznany maszynowo · XII 2026
 
-73. [Dziennik Człuchowski, 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82049) · PL  
+74. [Dziennik Człuchowski, 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82049) · PL  
    Szkoła, której już nie ma; książka W. Wikaryjczaka. — Tekst rozpoznany maszynowo · XII 2026
 
-74. [Dziennik Człuchowski, 25 IV 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82504) · PL  
+75. [Dziennik Człuchowski, 25 IV 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82504) · PL  
    Biogazownia w Pawłówku jako pierwsza w Polsce. — Tekst rozpoznany maszynowo · XII 2026
 
-75. [Dziennik Człuchowski, 15 X 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82649) · PL  
+76. [Dziennik Człuchowski, 15 X 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82649) · PL  
    „Pawłówko, popegeerowska wieś z perspektywami”: dzieje wsi, PGR 1949–1991, Poldanor, cmentarz, sołtysi. — Tekst rozpoznany maszynowo · XII 2026
 
-76. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+77. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
