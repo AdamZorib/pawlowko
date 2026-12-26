@@ -284,7 +284,7 @@ Niemiecki Czerwony Krzyż wydał po wojnie listę zaginionych. Są na niej trzej
 
 ### Dwanaście rodzin
 
-We wrześniu 1947 roku mieszkało tu dziewięć rodzin polskich i trzy ukraińskie, przesiedlone w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [61](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) W 1949 roku powstało państwowe gospodarstwo rolne. To ono postawiło bloki, które stoją do dziś. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82649) Była też spółdzielnia rolników o nazwie „Biała Róża”. Rozwiązano ją w 1957 roku. [62](https://polona.pl/preview/f68661d4-fe93-40fc-80d5-276774b34a6a) 1 maja 1965 roku w gospodarstwie państwowym spłonęły dwie obory i dom mieszkalny. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65863) Pod koniec tego samego miesiąca załoga pojechała na wybory na dwóch traktorowych przyczepach. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65851)
+We wrześniu 1947 roku mieszkało tu dziewięć rodzin polskich i trzy ukraińskie, przesiedlone w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [61](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) W 1949 roku powstało państwowe gospodarstwo rolne. To ono postawiło bloki, które stoją do dziś. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82649) Była też spółdzielnia rolników o nazwie „Biała Róża”. Rozwiązano ją w 1957 roku. [62](https://polona.pl/preview/f68661d4-fe93-40fc-80d5-276774b34a6a) Od 1954 do 1961 roku wieś należała do [gromady](https://adamzorib.github.io/czarne/slownik.html#gromada) [Stołczno](https://adamzorib.github.io/stolczno/), a potem do gromady [Chrząstowo](https://adamzorib.github.io/chrzastowo/). [106](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) [107](https://polona.pl/preview/ced39162-205e-4c1d-844a-d93779de8abc) 1 maja 1965 roku w gospodarstwie państwowym spłonęły dwie obory i dom mieszkalny. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65863) Pod koniec tego samego miesiąca załoga pojechała na wybory na dwóch traktorowych przyczepach. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65851)
 
 ### „Żyję, bo szybko biegałem”
 
@@ -298,6 +298,10 @@ W 1966 roku dyrektorem gospodarstwa została Maria Zięba, inżynier po studia
 
 Reporter chodził za nią cały dzień. Kazała przykryć zboże plandeką, bo szły chmury. Obejrzała koło od ciągnika. Wysłuchała robotnika, który krzyczał o urlop. Wiosną radzono jej przeorać słabą pszenicę. Kazała ją dwa razy przebronować i mocno nawieźć. Pszenica przyniosła zysk. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66289) Tamtego roku załoga pierwszy raz posadziła ziemniaki bez pomocy z zewnątrz. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66182)
 
+### Przetarg na hydrofornię
+
+W pierwszych dniach czerwca 1967 roku ukazało się w gazecie ogłoszenie. Przedsiębiorstwo z Koszalina szukało firmy, która zbuduje w Pawłówku [hydrofornię](https://adamzorib.github.io/czarne/slownik.html#hydrofornia). Oferty przyjmowano do 10 czerwca. [108](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66615) Czy i kiedy hydrofornia stanęła, nie wiemy.
+
 ### Dwa krzesła i pożyczona szafa
 
 W 1985 roku wprowadził się tu Wiesław Wójcik z żoną i dzieckiem. Mieli pożyczoną szafę, dwa krzesła „i czworo rąk”. Został traktorzystą. Serce go bolało, mówił po latach, kiedy patrzył, jak traktuje się państwowe mienie. Po końcu gospodarstwa ziemię wydzierżawiła polsko-duńsko-norweska spółka Poldanor. Zaczął w niej znów od traktora, pojechał na praktykę do Danii i został kierownikiem. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568) Matka powtarzała mu: „Wykonuj tak pracę, żebyś jutro do niej nie wracał”. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568)
@@ -310,13 +314,17 @@ Wiosną 2001 roku do fermy przyjechało sześcioro dziennikarzy z Chin. Prezes
 
 Mieszkańcy okolicznych wsi skarżyli się na zapach gnojowicy. W czerwcu 2005 roku otwarto w Pawłówku biogazownię. Z gnojowicy powstaje w niej gaz, a z gazu prąd. Miało go wystarczyć dla 350 domów. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81787) Gazeta napisała później, że była to pierwsza taka biogazownia w Polsce. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82504)
 
+### 4800 hektarów
+
+W 2005 roku zakład rolny w Pawłówku, należący do Poldanoru, uprawiał 4800 hektarów zboża, rzepaku i kukurydzy. Razem z warsztatem pracowało w nim 60 osób. [110](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81968) Nie da się tego porównać wprost z dawnym państwowym gospodarstwem, które w 1966 roku miało 500 hektarów. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66289) Zakład był częścią dużej spółki i najpewniej uprawiał pola wielu wsi. W 2005 roku dostał drugą nagrodę w województwie w konkursie na bezpieczne gospodarstwo. Było to jego czwarte wyróżnienie z rzędu. [110](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81968)
+
 ### Głaz na końcu alejki
 
 Cmentarz ewangelicki założono w XIX wieku na skraju wsi. W 1992 roku nagrobki były już usunięte. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/pawlowko-cmentarz.html) Około 2007 roku mieszkańcy wycięli krzaki i zrobili alejkę. Na jej końcu postawili głaz z tabliczką. Przyjeżdżają tu goście z Niemiec. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82649) W 2005 roku odnowili też kapliczkę w środku wsi. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81972) [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82649) Rok później poświęcił ją biskup Jan Bernard Szlaga. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81583)
 
 ### Dzisiaj
 
-W 1970 roku była tu jeszcze szkoła z czterema klasami. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70556) Dziś jej nie ma. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82049) Kocie łby przykrył asfalt. W gminnych turniejach Pawłówko nieraz wygrywało z większymi wsiami, na przykład w 2003 i 2006 roku. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74584) [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81633) [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82649) W 2021 roku mieszkało tu 289 osób. [2](https://www.polskawliczbach.pl/wies_Pawlowko_przechlewo_pomorskie)
+W 1970 roku była tu jeszcze szkoła z czterema klasami. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70556) Dziś jej nie ma. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82049) W 2003 roku zbudowano we wsi kanalizację za 732 tysiące złotych. Większość pieniędzy dał unijny program SAPARD. [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638) Do czerwca 2007 roku przebudowano 259 metrów drogi gminnej. [111](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82059) Kocie łby przykrył asfalt. W gminnych turniejach Pawłówko nieraz wygrywało z większymi wsiami, na przykład w 2003 i 2006 roku. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74584) [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81633) [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82649) W 2021 roku mieszkało tu 289 osób. [2](https://www.polskawliczbach.pl/wies_Pawlowko_przechlewo_pomorskie)
 
 ## Kalendarium
 
@@ -406,17 +414,25 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1949** — Powstaje państwowe gospodarstwo. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82649)
 
+**1954** — Wieś trafia do gromady Stołczno. [106](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754)
+
 **1957** — Koniec spółdzielni „Biała Róża”. [62](https://polona.pl/preview/f68661d4-fe93-40fc-80d5-276774b34a6a)
 
 **1 V 1965** — Pożar dwóch obór i domu. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65863)
 
 **1966** — Maria Zięba kieruje gospodarstwem. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66289)
 
+**10 VI 1967** — Mija termin ofert na budowę hydroforni. [108](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66615)
+
 **2001** — Chińscy dziennikarze skaczą przez płot. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67593)
+
+**2003** — Wieś dostaje kanalizację. [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638)
 
 **VI 2005** — Otwarcie biogazowni. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81787)
 
 **2005** — Odnowiona kapliczka. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81972)
+
+**XII 2005** — Nagroda za bezpieczne gospodarstwo. [110](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81968)
 
 ## Liczby, nazwy, osoby
 
@@ -892,6 +908,24 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 105. [„Głos Słupski”, nr 55 z 24 II 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
    Kalendarz walk z 1945 roku: miejscowości i dni ich zajęcia — Tekst rozpoznany maszynowo · XII 2026
+
+106. [Dziennik Urzędowy Wojewódzkiej Rady Narodowej w Koszalinie, 27 XI 1954, nr 17, poz. 72](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) · PL  
+   S. 96, § 3 pkt 5: gromada Stołczno z dotychczasowych gromad Stołczno, Krępsk i Pawłówko z gminy Rzeczenica. — Tekst rozpoznany maszynowo · XII 2026
+
+107. [Dziennik Urzędowy Wojewódzkiej Rady Narodowej w Koszalinie, 1961, nr 14](https://polona.pl/preview/ced39162-205e-4c1d-844a-d93779de8abc) · PL  
+   § 2: gromada Stołczno zniesiona, jej obszar włączony do gromady Chrząstowo. — Tekst rozpoznany maszynowo · XII 2026
+
+108. [Głos Koszaliński / Głos Słupski, 1 VI 1967, nr 131 (4549)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66615) · PL  
+   Ogłoszenie przedsiębiorstwa zaopatrzenia rolnictwa w wodę z Koszalina: przetarg na budowę typowych hydroforni, między innymi w Pawłówku, pow. Człuchów. Oferty do 10 VI 1967. Powtórzone 2 VI oraz 3 i 4 VI. — Tekst rozpoznany maszynowo · XII 2026
+
+109. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 20 X 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638) · PL  
+   Płatny tekst gminy Przechlewo. Rok 2003: kanalizacja sanitarna w Pawłówku z przepompowniami, 732 258,24 zł, w tym z programu SAPARD 523 629,20 zł. — Tekst rozpoznany maszynowo · XII 2026
+
+110. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 2 XII 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81968) · PL  
+   Zakład Rolny z warsztatem w Pawłówku: 4800 hektarów, 60 pracowników, druga nagroda w województwie w konkursie „Bezpieczne gospodarstwo rolne”. — Tekst rozpoznany maszynowo · XII 2026
+
+111. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 22 VI 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82059) · PL  
+   Pierwszy etap przebudowy drogi gminnej w Pawłówku: 259 metrów, blisko 271 tysięcy złotych. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
