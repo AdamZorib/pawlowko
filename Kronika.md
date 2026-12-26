@@ -212,7 +212,7 @@ W 1896 roku w Pawłówku działała mleczarnia. Należała do związku, w kt
 
 Tabela mleczarni. Pagelkau to dawna nazwa Pawłówka. Minus znaczy: taniej niż w Berlinie. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_121_264490/page/n4)
 
-Razem z Przechlewem wieś miała kasę pożyczkową. W 1899 roku wpłynęły do niej 199 954 marki, a wyszło 196 170. [102](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_057_260156/page/n5)
+Razem z Przechlewem wieś miała kasę pożyczkową. Powstała 29 stycznia 1884 roku. Zastępcą przewodniczącego był Wilhelm Klein, zarządca z Pawłówka. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BMMWOQMW5W4OVSOHLVO3JL6ET6CFFGII?issuepage=15) Pięć miesięcy później klacz gospodarza Kleina wygrała wyścig. [83](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81669603/page/n1/mode/1up) Czy to ten sam Klein, nie wiemy. Więcej o kasie jest w [kronice Przechlewa](https://adamzorib.github.io/przechlewo/#kasa1884). W 1899 roku wpłynęły do niej 199 954 marki, a wyszło 196 170. [102](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_057_260156/page/n5)
 
 ### Zajęte krzesło
 
@@ -978,6 +978,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 121. [Deutsche Tageszeitung, 23 VIII 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/H7JHGKI7ITQVAHY3FAJKTCHDOW5MIECZ?issuepage=8) · DE  
    S. 8: Franz von Gordon sprzedaje sześć koni. — Odczyt ze skanu · XII 2026
+
+122. [Deutscher Reichsanzeiger, 21 II 1884](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BMMWOQMW5W4OVSOHLVO3JL6ET6CFFGII?issuepage=15) · DE  
+   S. 15: wpis kasy pożyczkowej dla Przechlewa i Pawłówka, założenie, zarząd, rachmistrz. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
