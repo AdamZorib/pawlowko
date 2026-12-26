@@ -86,6 +86,16 @@ Ogłoszenie z 22 czerwca. Podpisał je „Sąd patrymonialny Pagelkau”, czyli
 
 Dziedzic wybierał też nauczyciela. Od 14 czerwca 1843 roku uczył August Dallwitz, zatrudniony na trzy lata, a po nim Franz Haß. [21](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=472) [22](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=722)
 
+### Dwa pożary i wybór
+
+W 1838 roku u dziedzica paliło się dwa razy. W jednym pożarze spłonęły dwa domy, stajnia i jeszcze jeden budynek. Von Born dostał za to 1130 talarów. W drugim spłonęła stajnia, a odszkodowanie wyniosło 30 talarów. [97](https://archive.org/details/pbc.gda.pl.Nr_013_74420/page/n11) W których miesiącach to było, w wykazie nie ma.
+
+![„Gutsbesitzer v. Born”](assets/u_ogien1839.webp)
+
+Wykaz pożarów z 1838 roku. Kolejne kolumny to domy, stodoły, stajnie i inne budynki, a na końcu odszkodowanie w talarach. [97](https://archive.org/details/pbc.gda.pl.Nr_013_74420/page/n11)
+
+Tego samego roku wybrano von Borna na deputowanego powiatu człuchowskiego. Taki deputowany zastępował w razie potrzeby landrata, czyli urzędnika, który kierował powiatem. Władze zatwierdziły ten wybór. [96](https://archive.org/details/pbc.gda.pl.Nr_022_73946/page/n15) Imienia nie podano. Był to najpewniej ostatni dziedzic z tej rodziny, bo jego nazwisko jest na dzwonie z 1840 roku. [16](https://www.digitale-sammlungen.de/de/view/bsb11606828?page=580)
+
 ### „Wielki dziwak”
 
 Ostatni Born nazywał się Heinrich Friedrich Wilhelm. Był porucznikiem i nie miał dzieci. W 1840 roku kościół w Człuchowie dostał dzwon z jego nazwiskiem i trzema różami. [16](https://www.digitale-sammlungen.de/de/view/bsb11606828?page=580)
@@ -140,7 +150,11 @@ Wiadomość o wyścigu koni od pługa. Klein z Pagelkau jest w piątym wiersz
 
 ### Waldau
 
-W lesie wyrosła nowa osada. Zaczęło się od siedziby nadleśniczego, którą nazwano Waldau. [29](https://archive.org/details/pbc.gda.pl.Register_75622) W 1885 roku mieszkały tam 202 osoby, więcej niż na samym folwarku. [36](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) Dziś to Wandzin. [1](https://pl.wikipedia.org/wiki/Paw%C5%82%C3%B3wko_(powiat_cz%C5%82uchowski))
+W lesie wyrosła nowa osada. Zaczęło się od siedziby nadleśniczego, którą nazwano Waldau. [29](https://archive.org/details/pbc.gda.pl.Register_75622) Ogłoszenie o nazwie ma datę 12 maja 1870 roku. Siedziba stała na leśnej ziemi, którą Berlińska Spółka Drzewna kupiła od majątku w Pawłówku. [98](https://archive.org/details/pbc.gda.pl.Nr_21_75581/page/n0) Ten las miała więc najpóźniej wiosną 1870 roku. W 1885 roku mieszkały tam 202 osoby, więcej niż na samym folwarku. [36](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) Dziś to Wandzin. [1](https://pl.wikipedia.org/wiki/Paw%C5%82%C3%B3wko_(powiat_cz%C5%82uchowski))
+
+![„Welchem wir den Namen »Waldau« beigelegt haben”](assets/u_waldau1870.webp)
+
+Po polsku: której nadaliśmy nazwę „Waldau”. Mowa o siedzibie nadleśniczego. [98](https://archive.org/details/pbc.gda.pl.Nr_21_75581/page/n0)
 
 ### Stu dwudziestu siedmiu uczniów
 
@@ -174,6 +188,28 @@ Tego samego roku ziemia Antona Rosenkranza spod Pawłówka miała pójść na pr
 
 11 grudnia 1893 roku myśliwi zebrali się wcześnie rano na polach Pawłówka. Była nagonka i polowano aż do zmroku. Nie trafiono ani jednego zająca. Ucztę po polowaniu urządzono i tak, jak co roku. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_292_246386/page/n5)
 
+19 grudnia w tej samej gazecie ukazała się odpowiedź. Podpisał ją „stary dzierżawca polowania, Tech”. Myśliwym z Pawłówka, pisał, brakowało tylko psów. Uczta trwała do popołudnia następnego dnia. Mimo to jeden z myśliwych ustrzelił tego dnia trzy sarny i dwa zające, a każdy inny po jednym zającu. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_297_246392/page/n3) Chodzi najpewniej o dzień po polowaniu. Obie wiadomości mogą więc być prawdziwe.
+
+![„Der alte Jagdpächter, Tech”](assets/u_tech1893.webp)
+
+Po polsku: stary dzierżawca polowania, Tech. To jego odpowiedź w gazecie. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_297_246392/page/n3)
+
+W październiku 1915 roku dwór ogłosił, że sprzeda psa myśliwskiego. Pies był brązowy, polował czwarty sezon i przynosił zdobycz z wody i z lądu. Miał kosztować 120 marek. [104](https://archive.org/details/dlibra.bibliotekaelblaska.pl.251.22011336/page/n13)
+
+![„Hühnerhund, braun”](assets/u_pies1915.webp)
+
+Po polsku: brązowy pies myśliwski. Ogłoszenie dworu w Pawłówku. [104](https://archive.org/details/dlibra.bibliotekaelblaska.pl.251.22011336/page/n13)
+
+### Masło i kasa
+
+W 1896 roku w Pawłówku działała mleczarnia. Należała do związku, w którym mleczarnie z prowincji razem sprzedawały masło. Na początku roku było ich 22, a na końcu 32. W czerwcu za masło z Pawłówka płacono o 5,14 marki mniej, niż wynosiła najwyższa cena w Berlinie. W lipcu kierownik związku odwiedził czternaście mleczarni, także tutejszą, i radził, jak robić lepsze masło. W sierpniu do berlińskiej ceny brakowało już tylko 3,71 marki. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_121_264490/page/n4) Za jaką ilość masła liczono, w tabeli nie ma.
+
+![Ile brakowało do ceny z Berlina](assets/u_maslo1897.webp)
+
+Tabela mleczarni. Pagelkau to dawna nazwa Pawłówka. Minus znaczy: taniej niż w Berlinie. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_121_264490/page/n4)
+
+Razem z Przechlewem wieś miała kasę pożyczkową. W 1899 roku wpłynęły do niej 199 954 marki, a wyszło 196 170. [102](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_057_260156/page/n5)
+
 ### Zajęte krzesło
 
 3 listopada 1898 roku wybierano w Chojnicach posła. Dziedzic Kunde był w komisji. Przegrani złożyli potem protest. Pisali, że obok przewodniczącego usiadł obcy pisarz i Kunde nie mógł zająć swojego miejsca przy stole. W sali zrobiło się tak ciemno, że przyniesiono małą lampkę, a potem drugą. Kto głosował na Gehrta, słyszał okrzyki „pfuj”. Landrat Kersten wygrał z duchownym Gehrtem 258 głosami do 254. [42](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22) Wcześniej ogłoszono 259 głosów dla Gehrta i 253 dla Kerstena, ale po nowym liczeniu wyszedł remis i głosowano jeszcze raz. [91](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=14)
@@ -185,6 +221,8 @@ Komisja sejmu uznała, że pisarz i ciemna sala nie miały znaczenia. Ważniejs
 Fragment protestu wyborczego. Kunde nie mógł usiąść przy stole komisji. [42](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22)
 
 Rok później Frieda Kunde szukała przez gazetę gospodyni. Dawała 300 marek. [43](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_172_259417)
+
+W sierpniu 1899 roku w gazecie ukazało się ogłoszenie o jej zaręczynach. Frieda była córką dziedzica Alwina Kundego i Marthy. Oboje rodzice już nie żyli. Narzeczony, Arthur Kluge, miał majątek Zawadda. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_190_259435/page/n3) O panu Kluge z Zawaddy pisze też [kronika Przechlewa](https://adamzorib.github.io/przechlewo/#wapno1894). W 1894 roku znalazł on u siebie wapno. Czy to był Arthur, nie wiemy. W 1903 roku dwór w Pawłówku należał już do pani Kluge z domu Kunde. To najpewniej Frieda. Księgi z lat 1909, 1912 i 1922 podają jako właściciela Artura Klugego. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/pawlowko-cmentarz.html) W marcu 1912 roku podpisał on zaproszenie na zebranie rolników jako „Kluge-Pagelkau”. [103](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_065_166550/page/n11)
 
 ### Godzina
 
@@ -237,6 +275,8 @@ Wiadomość podała niemiecka agencja, a 30 grudnia wydrukowała ją gazeta w 
 ### Okopy
 
 Pod koniec lutego 1945 roku pod wsią przebiegała niemiecka linia obrony. 25 lutego radzieckie samoloty zrzuciły bomby. Celem była ta linia, ale wiele bomb spadło na [Przechlewo](https://adamzorib.github.io/przechlewo/). [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74590) Według gazety z 2002 roku właśnie tu były najcięższe walki, a niemieckie okopy wciąż istniały. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394) Niemieckie władze zarządziły ewakuację. Część ludzi przeczekała w Krasnem i wróciła do domów. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82649)
+
+Według kalendarza walk, który wydrukował „Głos Słupski” w 1970 roku, Pawłówko zajęła 26 lutego 1945 roku radziecka 19. Armia. [105](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
 Niemiecki Czerwony Krzyż wydał po wojnie listę zaginionych. Są na niej trzej rolnicy z Pawłówka: Paul-Ernst Doegs, 48 lat, Konrad Gloeden, około 54, i Erich Wiederhöft, 55. Służyli w Volkssturmie, czyli w oddziałach z cywilów, które powołano pod koniec wojny. Zaginęli daleko od domu i każdy gdzie indziej: w Słupsku, w Stargardzie i we Frankfurcie nad Odrą. [79](https://archive.org/details/vc-vermiss/page/n4)
 
@@ -302,6 +342,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **28 IX 1829** — Ostatni termin licytacji młyna. [19](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=621)
 
+**1838** — Dwa pożary u von Borna. Wybrano go też na deputowanego powiatu. [97](https://archive.org/details/pbc.gda.pl.Nr_013_74420/page/n11) [96](https://archive.org/details/pbc.gda.pl.Nr_022_73946/page/n15)
+
 **14 VI 1843** — Uczy August Dallwitz. [21](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=472)
 
 **28 VII 1856** — Ogłoszenie o kradzieży z kasy. [24](https://www.digitale-sammlungen.de/de/view/bsb10694688?page=252)
@@ -313,6 +355,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **29 IV 1869** — August Batz dostaje posadę na stałe. [23](https://www.digitale-sammlungen.de/de/view/bsb11039417?page=168)
 
 **19 VIII 1869** — Licytacja dóbr Carla Steckerta. [27](https://www.digitale-sammlungen.de/de/view/bsb10486510?page=210)
+
+**12 V 1870** — Siedziba nadleśniczego w lesie dostaje nazwę Waldau. [98](https://archive.org/details/pbc.gda.pl.Nr_21_75581/page/n0)
 
 **1 XII 1871** — 303 osoby we wsi i 240 na dworze. [28](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
 
@@ -332,7 +376,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **11 XII 1893** — Polowanie bez jednego zająca. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_292_246386/page/n5)
 
+**19 XII 1893** — Dzierżawca polowania odpowiada w gazecie. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_297_246392/page/n3)
+
+**VI–VIII 1896** — Masło tańsze niż w Berlinie, ale po wizycie doradcy różnica maleje. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_121_264490/page/n4)
+
 **3 XI 1898** — Według protestu dziedzic Kunde nie mógł usiąść przy stole komisji. [42](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22)
+
+**VIII 1899** — Ogłoszenie o zaręczynach Friedy Kunde z Arthurem Klugem. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_190_259435/page/n3)
 
 **IV 1900** — Wypadek przy kopaniu żwiru. [45](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513597/page/n1/mode/1up)
 
@@ -349,6 +399,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **30 XII 1939** — Gazeta w Lizbonie pisze o wybuchu kotła. [57](https://archive.org/details/cc_dl_05766.030.07545/page/n5/mode/1up)
 
 **25 II 1945** — Bomby na linię obrony. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74590)
+
+**26 II 1945** — Wieś zajmuje radziecka 19. Armia. [105](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
 **14 IX 1947** — Dziewięć rodzin polskich i trzy ukraińskie. [61](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
@@ -810,6 +862,36 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 95. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) · DE  
    S. 476 (nagłówek tabeli, ogłoszenie z 14 XI 1900) i s. 483, powiat Schlochau, nr 61: Pagelkau, oba wyznania („par.”), dwie posady nauczycieli. Wykaz składek gmin szkolnych do kasy wdów i sierot po nauczycielach — Odczyt ze skanu · XII 2026
+
+96. [Amtsblatt der Königlichen Regierung zu Marienwerder, nr 22, 1 VI 1838](https://archive.org/details/pbc.gda.pl.Nr_022_73946/page/n15) · DE  
+   Von Born z Pagelkau wybrany przez stany powiatu człuchowskiego na deputowanego — Odczyt ze skanu · XII 2026
+
+97. [Amtsblatt der Königlichen Regierung zu Marienwerder, nr 13, 29 III 1839](https://archive.org/details/pbc.gda.pl.Nr_013_74420/page/n11) · DE  
+   S. 96, wykaz pożarów z 1838 roku, za które przyznano odszkodowanie. Rubryka Schlochau, dwa wpisy z Pagelkau. Tytuł wykazu z tekstu rozpoznanego maszynowo — Odczyt ze skanu · XII 2026
+
+98. [Amtsblatt der Königlichen Regierung zu Marienwerder, nr 21, 1870](https://archive.org/details/pbc.gda.pl.Nr_21_75581/page/n0) · DE  
+   Ogłoszenie z 12 maja 1870 roku: siedziba nadleśniczego na ziemi kupionej od majątku Pagelkau dostaje nazwę Waldau — Odczyt ze skanu · XII 2026
+
+99. [„Der Gesellige”, Grudziądz, nr 297, 19 XII 1893](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_297_246392/page/n3) · DE  
+   Ogłoszenie dzierżawcy polowania Techa, odpowiedź na wiadomość z Człuchowa w numerze 292 — Odczyt ze skanu · XII 2026
+
+100. [„Der Gesellige”, Grudziądz, nr 121, 25 V 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_121_264490/page/n4) · DE  
+   Sprawozdanie zachodniopruskiego związku sprzedaży masła za 1896 rok, tabela cen z dziewięciu mleczarni — Odczyt ze skanu · XII 2026
+
+101. [„Der Gesellige”, Grudziądz, nr 190, 15 VIII 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_190_259435/page/n3) · DE  
+   Ogłoszenie Arthura Klugego o zaręczynach z Friedą Kunde — Odczyt ze skanu · XII 2026
+
+102. [„Der Gesellige”, Grudziądz, nr 57, 9 III 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_057_260156/page/n5) · DE  
+   Wiadomość z Przechlewa z 7 marca: roczny rachunek kasy pożyczkowej Przechlewo–Pawłówko — Odczyt ze skanu · XII 2026
+
+103. [„Die Presse”, Toruń, nr 65, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_065_166550/page/n11) · DE  
+   Zaproszenie na zebranie o ubezpieczeniach od gradu i ognia, wśród podpisanych Kluge z Pagelkau — Odczyt ze skanu · XII 2026
+
+104. [„Der Gesellige”, Grudziądz, nr 251, 26 X 1915](https://archive.org/details/dlibra.bibliotekaelblaska.pl.251.22011336/page/n13) · DE  
+   Ogłoszenie: Rittergut Pagelkau, Kr. Schlochau, sprzedaje psa myśliwskiego — Odczyt ze skanu · XII 2026
+
+105. [„Głos Słupski”, nr 55 z 24 II 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
+   Kalendarz walk z 1945 roku: miejscowości i dni ich zajęcia — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
