@@ -342,7 +342,7 @@ W lesie koło Pawłówka leży Wandzin, a w nim stary pałacyk myśliwski. W�
 
 Mieli starego tarpana, ale ktoś szybko rozbił go na drzewie. Kierowcy nic się nie stało. Odtąd wszystko nosili na plecach, czasem po kilkanaście kilometrów. Masarz z [Konarzyn](https://adamzorib.github.io/konarzyny/) dał im kilkadziesiąt kilogramów wędlin. Przynieśli je do Wandzina w plecakach. Później przyjechała ciężarówka z darami ze Skandynawii. Wymienili je na to, czego najbardziej potrzebowali, między innymi na dwadzieścia warchlaków, czyli młodych świń. Tak zaczęli hodowlę. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82043)
 
-Prezes stowarzyszenia, które prowadziło ośrodek, mówiła w 2002 roku, że gdzie indziej założycieli takich miejsc bito i obrzucano kamieniami. W Wandzinie głośnych protestów nie było, a sąsiedzi na początku nawet pomagali. [134](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67417) Dyrektor wspominał, że ludzie patrzyli na nich nieufnie, ale szybko ich zaakceptowali. Najbardziej bał się kłótni w szkole w [Polnicy](https://adamzorib.github.io/polnica/), do której jeździło kilkoro dzieci z ośrodka. Mieszkańcy Wandzina pomogli więc zbudować w Polnicy boisko i remizę, a szkołę remontowali. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82043) Do [Kiełpinka](https://adamzorib.github.io/kielpin/#zupa2007) wozili zimą zupę. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82043)
+Prezes stowarzyszenia, które prowadziło ośrodek, mówiła w 2002 roku, że gdzie indziej założycieli takich miejsc bito i obrzucano kamieniami. W Wandzinie głośnych protestów nie było, a sąsiedzi na początku nawet pomagali. [134](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67417) Dyrektor wspominał, że ludzie patrzyli na nich nieufnie, ale szybko ich zaakceptowali. Najbardziej bał się kłótni w szkole w [Polnicy](https://adamzorib.github.io/polnica/), do której jeździło kilkoro dzieci z ośrodka. Mieszkańcy Wandzina pomogli więc zbudować w Polnicy boisko i remizę, a szkołę remontowali. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82043) Do [Kiełpinka](https://adamzorib.github.io/kielpin/#zupa2007) wozili zimą zupę. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82043) Latem przyjmowali dzieci z okolicznych wsi. W 2001 roku ponad trzydzieści osób z Kiełpinka i Polnicy mieszkało pod namiotami koło ośrodka. Planowano wyjazdy nad morze i do Malborka. [135](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67603) Rok później dzieci zwiedzały Trójmiasto, większość pierwszy raz w życiu. Uczyły się też grać na bębnach i gitarze. Na pożegnanie dały wychowawcom własnoręcznie zrobione ordery, Złote Kolusie. [136](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67409) W 2003 roku przyjechały także dzieci z [Wierzchowa](https://adamzorib.github.io/wierzchowo/) i [Starego Gronowa](https://adamzorib.github.io/stare-gronowo/). [137](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74566)
 
 We wrześniu 2002 roku ośrodek miał dziesięć lat. Kotański zginął kilka tygodni wcześniej w wypadku. Imię dostało po nim hospicjum dla chorych na Alzheimera, na którego otwarcie czekał. [134](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67417) Nie otwarto go jednak. Dyrektor mówił, że fundusz zdrowia daje za mało pieniędzy. Na początku 2005 roku gazeta napisała, że zamiast niego powstał nowy oddział dla osób z HIV i chorych na AIDS, na 45 miejsc. [133](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81765) W 2007 roku hodowano w Wandzinie króliki popielniańskie i kury zielononóżki, bo groziło im wyginięcie. Był też sad i szkółka starych odmian drzew owocowych, na przykład jabłoni o nazwach cytrynówka, szwedka, sztetyna i koralik jesienny. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82043)
 
@@ -479,6 +479,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1992** — W Wandzinie powstaje ośrodek dla bezdomnych, uzależnionych i chorych na AIDS. [132](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67618) [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82043)
 
 **2001** — Chińscy dziennikarze skaczą przez płot. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67593)
+
+**VIII 2002** — Dzieci żegnają kolonie w Wandzinie i dają wychowawcom ordery. [136](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67409)
 
 **IX 2002** — Gazeta pisze o dziesięcioleciu ośrodka w Wandzinie. Budowane hospicjum dostaje imię Marka Kotańskiego. [134](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67417)
 
@@ -1051,6 +1053,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 134. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 13 IX 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67417) · PL  
    S. 8: dziesięciolecie ośrodka w Wandzinie, hospicjum imienia Marka Kotańskiego. — Tekst rozpoznany maszynowo · XII 2026
+
+135. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 3 VIII 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67603) · PL  
+   S. 5: „Pod namiotem”, dzieci z okolicznych wsi w Wandzinie. — Tekst rozpoznany maszynowo · XII 2026
+
+136. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 16 VIII 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67409) · PL  
+   S. 6: „Podziękowali Kolusiami”, koniec kolonii w Wandzinie. — Tekst rozpoznany maszynowo · XII 2026
+
+137. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 18 VII 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74566) · PL  
+   S. 2: dwadzieścioro pięcioro dzieci na koloniach w Wandzinie. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
