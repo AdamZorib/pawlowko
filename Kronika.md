@@ -102,6 +102,8 @@ Ostatni Born nazywał się Heinrich Friedrich Wilhelm. Był porucznikiem i nie 
 
 W 1855 roku zginął mu papier wart 500 talarów. Podobno z zamkniętej kasy. Latem 1856 roku bank w Królewcu, który go wydał, wezwał w dzienniku urzędowym: kto uważa się za jego prawowitego właściciela, niech się zgłosi. [24](https://www.digitale-sammlungen.de/de/view/bsb10694688?page=252) Papieru szukano jeszcze dwa lata później. [25](https://www.digitale-sammlungen.de/de/view/bsb10486475?page=69)
 
+Jeszcze przed kradzieżą, w grudniu 1853 roku, Born dał ogłoszenie do berlińskiej gazety. Wzywał każdego, komu jest coś winien z dawnych lat, żeby zgłosił się w ciągu trzech miesięcy. Potem chciał prosić sąd w Człuchowie o zgodę, żeby późniejsze żądania od razu odrzucać. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HXBKIFU23RS64QRX7OGSPAU4M2OT7DC3?issuepage=8) Dlaczego to zrobił, nie napisał.
+
 ![Pięćset talarów](assets/kradziez1856.webp)
 
 Ogłoszenie o papierze wartościowym, który zginął z zamkniętej kasy. [24](https://www.digitale-sammlungen.de/de/view/bsb10694688?page=252)
@@ -222,7 +224,7 @@ Fragment protestu wyborczego. Kunde nie mógł usiąść przy stole komisji. [42
 
 Rok później Frieda Kunde szukała przez gazetę gospodyni. Dawała 300 marek. [43](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_172_259417)
 
-W sierpniu 1899 roku w gazecie ukazało się ogłoszenie o jej zaręczynach. Frieda była córką dziedzica Alwina Kundego i Marthy. Oboje rodzice już nie żyli. Narzeczony, Arthur Kluge, miał majątek Zawadda. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_190_259435/page/n3) O panu Kluge z Zawaddy pisze też [kronika Przechlewa](https://adamzorib.github.io/przechlewo/#wapno1894). W 1894 roku znalazł on u siebie wapno. Czy to był Arthur, nie wiemy. W 1903 roku dwór w Pawłówku należał już do pani Kluge z domu Kunde. To najpewniej Frieda. Księgi z lat 1909, 1912 i 1922 podają jako właściciela Artura Klugego. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/pawlowko-cmentarz.html) W marcu 1912 roku podpisał on zaproszenie na zebranie rolników jako „Kluge-Pagelkau”. [103](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_065_166550/page/n11)
+W sierpniu 1899 roku w gazecie ukazało się ogłoszenie o jej zaręczynach. Frieda była córką dziedzica Alwina Kundego i Marthy. Oboje rodzice już nie żyli. Narzeczony, Arthur Kluge, miał majątek Zawadda. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_190_259435/page/n3) O panu Kluge z Zawaddy pisze też [kronika Przechlewa](https://adamzorib.github.io/przechlewo/#wapno1894). W 1894 roku znalazł on u siebie wapno. Czy to był Arthur, nie wiemy. W 1903 roku dwór w Pawłówku należał już do pani Kluge z domu Kunde. To najpewniej Frieda. Księgi z lat 1909, 1912 i 1922 podają jako właściciela Artura Klugego. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/pawlowko-cmentarz.html) W marcu 1912 roku podpisał on zaproszenie na zebranie rolników jako „Kluge-Pagelkau”. [103](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_065_166550/page/n11) W lutym 1920 roku sąd zapisał, że Kluge z Pawłówka stanął na czele spółdzielni mleczarskiej. W nazwie miała Człuchów, Przechlewo i [Konarzyny](https://adamzorib.github.io/konarzyny/). [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7TKAQOW2IBK7VOZSXFGLJVLG6DVJURW2?issuepage=23)
 
 ### Godzina
 
@@ -264,9 +266,9 @@ Zebrała je Margarete Krüger z Pagelkau-Waldau. Kalendarz powiatowy. [53](http
 
 ### Kocioł z ziemniakami
 
-W grudniu 1939 roku na dworze gotowano ziemniaki dla bydła. W porze obiadu kocioł wybuchł. Rannych było dziewięć osób. Cztery dziewczęta zmarły w szpitalu. Trzy z nich były siostrami. Ich ojciec był ciężko ranny. [57](https://archive.org/details/cc_dl_05766.030.07545/page/n5/mode/1up)
+W grudniu 1939 roku na dworze gotowano ziemniaki dla bydła. W czasie przerwy śniadaniowej kocioł wybuchł. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q54UIZ7B4COS2UFYI6MA4SWD5I5FUFD2?issuepage=10) Rannych było dziewięć osób. Cztery dziewczęta zmarły w szpitalu. Trzy z nich były siostrami. Ich ojciec był ciężko ranny. [57](https://archive.org/details/cc_dl_05766.030.07545/page/n5/mode/1up)
 
-Wiadomość podała niemiecka agencja, a 30 grudnia wydrukowała ją gazeta w Lizbonie. Nazwisk nie podano. [57](https://archive.org/details/cc_dl_05766.030.07545/page/n5/mode/1up)
+Wiadomość podała niemiecka agencja. Wydrukowały ją 30 i 31 grudnia gazety w Niemczech, a 30 grudnia także gazeta w Lizbonie. Niemiecką prasą rządziło wtedy państwo. O przyczynie wybuchu w wiadomości nic nie ma. Gazeta z Lizbony napisała o porze obiadu, niemieckie o przerwie śniadaniowej. [57](https://archive.org/details/cc_dl_05766.030.07545/page/n5/mode/1up) [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q54UIZ7B4COS2UFYI6MA4SWD5I5FUFD2?issuepage=10) [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2YUWBZQYSS6X3MVQ2E47665TRV6TKVUT?issuepage=6)
 
 ![„Uma explosão invulgar”](assets/wybuch1939.webp)
 
@@ -353,6 +355,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1838** — Dwa pożary u von Borna. Wybrano go też na deputowanego powiatu. [97](https://archive.org/details/pbc.gda.pl.Nr_013_74420/page/n11) [96](https://archive.org/details/pbc.gda.pl.Nr_022_73946/page/n15)
 
 **14 VI 1843** — Uczy August Dallwitz. [21](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=472)
+
+**19 XII 1853** — Born wzywa dawnych wierzycieli. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HXBKIFU23RS64QRX7OGSPAU4M2OT7DC3?issuepage=8)
 
 **28 VII 1856** — Ogłoszenie o kradzieży z kasy. [24](https://www.digitale-sammlungen.de/de/view/bsb10694688?page=252)
 
@@ -926,6 +930,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 111. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 22 VI 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82059) · PL  
    Pierwszy etap przebudowy drogi gminnej w Pawłówku: 259 metrów, blisko 271 tysięcy złotych. — Tekst rozpoznany maszynowo · XII 2026
+
+112. [Berlinische Nachrichten von Staats- und gelehrten Sachen, 20 XII 1853](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HXBKIFU23RS64QRX7OGSPAU4M2OT7DC3?issuepage=8) · DE  
+   s. 8: ogłoszenie Borna do dawnych wierzycieli. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+113. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 12 II 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7TKAQOW2IBK7VOZSXFGLJVLG6DVJURW2?issuepage=23) · DE  
+   s. 23: Kluge z Pawłówka na czele spółdzielni mleczarskiej. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+114. [Dresdner Nachrichten, 31 XII 1939](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q54UIZ7B4COS2UFYI6MA4SWD5I5FUFD2?issuepage=10) · DE  
+   s. 10: wiadomość z Człuchowa z 30 grudnia o wybuchu na dworze. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+115. [Schwäbischer Merkur (Stuttgart), 30 XII 1939](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2YUWBZQYSS6X3MVQ2E47665TRV6TKVUT?issuepage=6) · DE  
+   s. 6: ta sama wiadomość agencji. Skan obejrzany — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
