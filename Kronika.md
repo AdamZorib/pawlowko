@@ -58,6 +58,8 @@ Johann Heinrich Born urodził się w 1703 roku i został rotmistrzem kirasjer
 
 Drzewo rodu z Pagelkau. W przedostatnim rzędzie dzieci rotmistrza, na dole ostatni dziedzic. [15](https://www.digitale-sammlungen.de/de/view/bsb11606827?page=192)
 
+### Do szkoły w Stołcznie
+
 Szkoły we wsi nie było. Według współczesnego opracowania w 1753 roku dzieci chodziły do Stołczna. Uczył tam krawiec. [14](http://web.archive.org/web/20200218163541/http://ugczluchow.pl:80/rys-historyczny-stolczno.html)
 
 ## 1772–1871 · Ostatni Born i miłośnicy lasu
@@ -84,8 +86,6 @@ Młyn stał ponad trzy kilometry od wsi, nad Jeziorem Szczytno. Należał do Aug
 
 Ogłoszenie z 22 czerwca. Podpisał je „Sąd patrymonialny Pagelkau”, czyli sąd dziedzica. [19](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=621)
 
-Dziedzic wybierał też nauczyciela. Od 14 czerwca 1843 roku uczył August Dallwitz, zatrudniony na trzy lata, a po nim Franz Haß. [21](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=472) [22](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=722)
-
 ### Dwa pożary i wybór
 
 W 1838 roku u dziedzica paliło się dwa razy. W jednym pożarze spłonęły dwa domy, stajnia i jeszcze jeden budynek. Von Born dostał za to 1130 talarów. W drugim spłonęła stajnia, a odszkodowanie wyniosło 30 talarów. [97](https://archive.org/details/pbc.gda.pl.Nr_013_74420/page/n11) W których miesiącach to było, w wykazie nie ma.
@@ -96,13 +96,17 @@ Wykaz pożarów z 1838 roku. Kolejne kolumny to domy, stodoły, stajnie i inn
 
 Tego samego roku wybrano von Borna na deputowanego powiatu człuchowskiego. Taki deputowany zastępował w razie potrzeby landrata, czyli urzędnika, który kierował powiatem. Władze zatwierdziły ten wybór. [96](https://archive.org/details/pbc.gda.pl.Nr_022_73946/page/n15) Imienia nie podano. Był to najpewniej ostatni dziedzic z tej rodziny, bo jego nazwisko jest na dzwonie z 1840 roku. [16](https://www.digitale-sammlungen.de/de/view/bsb11606828?page=580)
 
+### Nauczyciel na trzy lata
+
+Nauczyciela wybierał dziedzic. Od 14 czerwca 1843 roku uczył August Dallwitz, zatrudniony na trzy lata, a po nim Franz Haß. [21](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=472) [22](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=722)
+
 ### „Wielki dziwak”
 
 Ostatni Born nazywał się Heinrich Friedrich Wilhelm. Był porucznikiem i nie miał dzieci. W 1840 roku kościół w Człuchowie dostał dzwon z jego nazwiskiem i trzema różami. [16](https://www.digitale-sammlungen.de/de/view/bsb11606828?page=580)
 
-W 1855 roku zginął mu papier wart 500 talarów. Podobno z zamkniętej kasy. Latem 1856 roku bank w Królewcu, który go wydał, wezwał w dzienniku urzędowym: kto uważa się za jego prawowitego właściciela, niech się zgłosi. [24](https://www.digitale-sammlungen.de/de/view/bsb10694688?page=252) Papieru szukano jeszcze dwa lata później. [25](https://www.digitale-sammlungen.de/de/view/bsb10486475?page=69)
+W grudniu 1853 roku Born dał ogłoszenie do berlińskiej gazety. Wzywał każdego, komu jest coś winien z dawnych lat, żeby zgłosił się w ciągu trzech miesięcy. Potem chciał prosić sąd w Człuchowie o zgodę, żeby późniejsze żądania od razu odrzucać. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HXBKIFU23RS64QRX7OGSPAU4M2OT7DC3?issuepage=8) Dlaczego to zrobił, nie napisał.
 
-Jeszcze przed kradzieżą, w grudniu 1853 roku, Born dał ogłoszenie do berlińskiej gazety. Wzywał każdego, komu jest coś winien z dawnych lat, żeby zgłosił się w ciągu trzech miesięcy. Potem chciał prosić sąd w Człuchowie o zgodę, żeby późniejsze żądania od razu odrzucać. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HXBKIFU23RS64QRX7OGSPAU4M2OT7DC3?issuepage=8) Dlaczego to zrobił, nie napisał.
+W 1855 roku zginął mu papier wart 500 talarów. Podobno z zamkniętej kasy. Latem 1856 roku bank w Królewcu, który go wydał, wezwał w dzienniku urzędowym: kto uważa się za jego prawowitego właściciela, niech się zgłosi. [24](https://www.digitale-sammlungen.de/de/view/bsb10694688?page=252) Papieru szukano jeszcze dwa lata później. [25](https://www.digitale-sammlungen.de/de/view/bsb10486475?page=69)
 
 ![Pięćset talarów](assets/kradziez1856.webp)
 
@@ -138,6 +142,14 @@ W 1885 roku spółka sprzedała dobra Kundemu ze Słupska za 162 000 marek. 
 
 Składnice drewna nad górną Brdą. Czwarta leży w Pagelkau przy młynie. [34](https://www.digitale-sammlungen.de/de/view/bsb11481079?page=161)
 
+### Waldau
+
+W lesie wyrosła nowa osada. Zaczęło się od siedziby nadleśniczego, którą nazwano Waldau. [29](https://archive.org/details/pbc.gda.pl.Register_75622) Ogłoszenie o nazwie ma datę 12 maja 1870 roku. Siedziba stała na leśnej ziemi, którą Berlińska Spółka Drzewna kupiła od majątku w Pawłówku. [98](https://archive.org/details/pbc.gda.pl.Nr_21_75581/page/n0) Ten las miała więc najpóźniej wiosną 1870 roku. W 1885 roku mieszkały tam 202 osoby, więcej niż na samym folwarku. [36](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) Dziś to Wandzin. [1](https://pl.wikipedia.org/wiki/Paw%C5%82%C3%B3wko_(powiat_cz%C5%82uchowski))
+
+![„Welchem wir den Namen »Waldau« beigelegt haben”](assets/u_waldau1870.webp)
+
+Po polsku: której nadaliśmy nazwę „Waldau”. Mowa o siedzibie nadleśniczego. [98](https://archive.org/details/pbc.gda.pl.Nr_21_75581/page/n0)
+
 ### Nie do Pomorza
 
 W 1877 roku w Berlinie zastanawiano się, czy nie przyłączyć części powiatu do Pomorza. Wedel „i towarzysze” z Pawłówka poprosili sejm, żeby tego nie robił. Podpisali się razem z kółkiem rolniczym z Przechlewa. [32](https://www.digitale-sammlungen.de/de/view/bsb11352361?page=857) Wedel to najpewniej ten Wedell, który trzy lata wcześniej dzierżawił tutejszy majątek. [30](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=403)
@@ -150,23 +162,15 @@ W czerwcu 1884 roku był w Człuchowie wielki pokaz zwierząt. Na obiad przys
 
 Wiadomość o wyścigu koni od pługa. Klein z Pagelkau jest w piątym wierszu. [83](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81669603/page/n1/mode/1up)
 
-### Waldau
-
-W lesie wyrosła nowa osada. Zaczęło się od siedziby nadleśniczego, którą nazwano Waldau. [29](https://archive.org/details/pbc.gda.pl.Register_75622) Ogłoszenie o nazwie ma datę 12 maja 1870 roku. Siedziba stała na leśnej ziemi, którą Berlińska Spółka Drzewna kupiła od majątku w Pawłówku. [98](https://archive.org/details/pbc.gda.pl.Nr_21_75581/page/n0) Ten las miała więc najpóźniej wiosną 1870 roku. W 1885 roku mieszkały tam 202 osoby, więcej niż na samym folwarku. [36](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) Dziś to Wandzin. [1](https://pl.wikipedia.org/wiki/Paw%C5%82%C3%B3wko_(powiat_cz%C5%82uchowski))
-
-![„Welchem wir den Namen »Waldau« beigelegt haben”](assets/u_waldau1870.webp)
-
-Po polsku: której nadaliśmy nazwę „Waldau”. Mowa o siedzibie nadleśniczego. [98](https://archive.org/details/pbc.gda.pl.Nr_21_75581/page/n0)
-
-W 1920 roku gospodarzył w Waldau Franz von Gordon. W kwietniu szukał pomocnika, najchętniej dawnego oficera, który zna się na rolnictwie. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TTK6PS7U5UQGPGV5WPQRUKXRKF4VGBBL?issuepage=4) W sierpniu ogłosił, że rezygnuje ze sportu, i wystawił na sprzedaż sześć koni. Dwa złotokasztanowate wałachy, Hans i Cäsar, kosztowały razem 32 000 marek. Klacz Liese, która spodziewała się źrebięcia, kosztowała 15 000. Według Gordona wszystkie dobrze ciągnęły i niczego się nie bały. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/H7JHGKI7ITQVAHY3FAJKTCHDOW5MIECZ?issuepage=8)
-
 ### Stu dwudziestu siedmiu uczniów
 
-August Batz urodził się 3 września 1840 roku i uczył się zawodu w Malborku. W 1869 roku dostał posadę na stałe. [23](https://www.digitale-sammlungen.de/de/view/bsb11039417?page=168) [37](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435) Osiemnaście lat później miał jedną klasę i 127 dzieci. [37](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435) W marcu 1891 roku gazeta z Torunia napisała, że z Pawłówka i Mauersina wyjeżdża do Ameryki osiem rodzin. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77394985/page/n1/mode/1up)
+August Batz urodził się 3 września 1840 roku i uczył się zawodu w Malborku. W 1869 roku dostał posadę na stałe. [23](https://www.digitale-sammlungen.de/de/view/bsb11039417?page=168) [37](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435) Osiemnaście lat później miał jedną klasę i 127 dzieci. [37](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435)
 
 Na Wielkanoc 1892 roku przyszedł do Pawłówka młody nauczyciel, Julius Klink z Dobrego Miasta na Warmii. Miał dziewiętnaście lat. W listopadzie 1893 roku wybrano go do szkoły w Toruniu. [87](https://archive.org/details/kpbc.umk.pl.836_thorn_bericht_uber_die_1895_001_213842) [88](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_282_246366) W wykazie z listopada 1900 roku Pawłówko ma już dwie posady nauczycieli. Przy nazwie wsi wpisano oba wyznania, katolickie i ewangelickie. [95](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559)
 
-Z tych stron wyszło też kilku uczonych ludzi. Hans Siebert, syn właściciela ziemskiego, urodził się w 1878 roku „w Pagelkau, później Waldau”. Zaczynał jako uczeń w aptece w Człuchowie, a został doktorem medycyny. [49](https://archive.org/details/b30611490) Wilhelm Siebert, najpewniej jego brat, urodził się we wsi w 1873 roku. Zdał maturę w Chojnicach i chciał zajmować się elektrotechniką. [80](https://archive.org/details/kpbc.umk.pl.580_konitz_konigliches_1893_210166/page/n42) Albert Eduard Wruck, syn rolnika, urodził się w Pagelkau w 1882 roku. Był najpierw nauczycielem na wsi. Pracę o filozofie Hermannie Lotzem wydrukował w 1928 roku jako doktorat w Bonn. [50](https://archive.org/details/IA41548113_0025)
+### Uczeni ludzie z Pawłówka
+
+Z tych stron wyszło kilku uczonych ludzi. Hans Siebert, syn właściciela ziemskiego, urodził się w 1878 roku „w Pagelkau, później Waldau”. Zaczynał jako uczeń w aptece w Człuchowie, a został doktorem medycyny. [49](https://archive.org/details/b30611490) Wilhelm Siebert, najpewniej jego brat, urodził się we wsi w 1873 roku. Zdał maturę w Chojnicach i chciał zajmować się elektrotechniką. [80](https://archive.org/details/kpbc.umk.pl.580_konitz_konigliches_1893_210166/page/n42) Albert Eduard Wruck, syn rolnika, urodził się w Pagelkau w 1882 roku. Był najpierw nauczycielem na wsi. Pracę o filozofie Hermannie Lotzem wydrukował w 1928 roku jako doktorat w Bonn. [50](https://archive.org/details/IA41548113_0025)
 
 Alfred Wedel, syn zarządcy lasów, urodził się w Pawłówku w 1876 roku. Też chciał być lekarzem. Umarł w Berlinie 26 września 1904 roku, zaraz po ostatnim egzaminie. [81](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n63)
 
@@ -177,6 +181,10 @@ Latem 1887 roku botanik Robert Caspary z Królewca badał jeziora i stawy pow
 ### Nawóz na spółkę
 
 24 stycznia 1889 roku zebrało się towarzystwo rolnicze z Człuchowa. Rolników postanowiono podzielić na dziesięć małych związków. Każdy miał razem kupować ziarno do siewu i sztuczne nawozy. [130](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) Pawłówko połączono z [Przechlewem](https://adamzorib.github.io/przechlewo/#zwiazki1889). Przewodniczył Hintz z Przechlewa, a zastępował go dziedzic Kunde z Pawłówka. [130](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
+
+### Osiem rodzin do Ameryki
+
+W marcu 1891 roku gazeta z Torunia napisała, że z Pawłówka i leśnej osady Mauersin, dziś Murzynowa, wyjeżdża do Ameryki osiem rodzin. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77394985/page/n1/mode/1up)
 
 ### Droga z Przechlewa
 
@@ -202,12 +210,6 @@ Tego samego roku ziemia Antona Rosenkranza spod Pawłówka miała pójść na pr
 
 Po polsku: stary dzierżawca polowania, Tech. To jego odpowiedź w gazecie. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_297_246392/page/n3)
 
-W październiku 1915 roku dwór ogłosił, że sprzeda psa myśliwskiego. Pies był brązowy, polował czwarty sezon i przynosił zdobycz z wody i z lądu. Miał kosztować 120 marek. [104](https://archive.org/details/dlibra.bibliotekaelblaska.pl.251.22011336/page/n13)
-
-![„Hühnerhund, braun”](assets/u_pies1915.webp)
-
-Po polsku: brązowy pies myśliwski. Ogłoszenie dworu w Pawłówku. [104](https://archive.org/details/dlibra.bibliotekaelblaska.pl.251.22011336/page/n13)
-
 ### Masło i kasa
 
 W 1896 roku w Pawłówku działała mleczarnia. Należała do związku, w którym mleczarnie z prowincji razem sprzedawały masło. Na początku roku było ich 22, a na końcu 32. W czerwcu za masło z Pawłówka płacono o 5,14 marki mniej, niż wynosiła najwyższa cena w Berlinie. W lipcu kierownik związku odwiedził czternaście mleczarni, także tutejszą, i radził, jak robić lepsze masło. W sierpniu do berlińskiej ceny brakowało już tylko 3,71 marki. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_121_264490/page/n4) Za jaką ilość masła liczono, w tabeli nie ma.
@@ -216,7 +218,7 @@ W 1896 roku w Pawłówku działała mleczarnia. Należała do związku, w kt
 
 Tabela mleczarni. Pagelkau to dawna nazwa Pawłówka. Minus znaczy: taniej niż w Berlinie. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_121_264490/page/n4)
 
-Razem z Przechlewem wieś miała kasę pożyczkową. Powstała 29 stycznia 1884 roku. Zastępcą przewodniczącego był Wilhelm Klein, zarządca z Pawłówka. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BMMWOQMW5W4OVSOHLVO3JL6ET6CFFGII?issuepage=15) Pięć miesięcy później klacz gospodarza Kleina wygrała wyścig. [83](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81669603/page/n1/mode/1up) Czy to ten sam Klein, nie wiemy. Więcej o kasie jest w [kronice Przechlewa](https://adamzorib.github.io/przechlewo/#kasa1884). W 1899 roku wpłynęły do niej 199 954 marki, a wyszło 196 170. [102](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_057_260156/page/n5)
+Razem z Przechlewem wieś miała kasę pożyczkową. Powstała 29 stycznia 1884 roku. Zastępcą przewodniczącego był Wilhelm Klein, zarządca z Pawłówka. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BMMWOQMW5W4OVSOHLVO3JL6ET6CFFGII?issuepage=15) Pięć miesięcy później klacz gospodarza Kleina wygrała wyścig. [83](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81669603/page/n1/mode/1up) Czy to ten sam Klein, nie wiemy. Więcej o kasie jest w [kronice Przechlewa](https://adamzorib.github.io/przechlewo/#kasa1884). W 1899 roku wpłynęły do kasy 199 954 marki, a wyszło 196 170. [102](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_057_260156/page/n5)
 
 ### Zajęte krzesło
 
@@ -230,17 +232,15 @@ Komisja sejmu uznała, że pisarz i ciemna sala nie miały znaczenia. Ważniejs
 
 Fragment protestu wyborczego. Kunde nie mógł usiąść przy stole komisji. [42](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22)
 
-W lipcu 1899 roku córka dziedzica, Frieda Kunde, szukała przez gazetę gospodyni. Dawała 300 marek. [43](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_172_259417)
+### Frieda Kunde i Arthur Kluge
 
-W sierpniu 1899 roku w gazecie ukazało się ogłoszenie o jej zaręczynach. Frieda była córką dziedzica Alwina Kundego i Marthy. Oboje rodzice już nie żyli. Ojciec umarł 9 maja 1899 roku, miał 61 lat. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UZ5USZV7P6EPUBSOEG5R4QJM3LWHQCR7?issuepage=6) Narzeczony, Arthur Kluge, miał majątek Zawadda. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_190_259435/page/n3) O panu Kluge z Zawaddy pisze też [kronika Przechlewa](https://adamzorib.github.io/przechlewo/#wapno1894). W 1894 roku znalazł on u siebie wapno. Czy to był Arthur, nie wiemy. W 1903 roku dwór w Pawłówku należał już do pani Kluge z domu Kunde. To Frieda. W grudniu 1902 roku ona i jej mąż, Arthur Kluge, ogłosili w gazecie, że urodził im się syn. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/23SNB7MRRATEVDEOPL4SZORMPHAEDWVR?issuepage=3) Księgi z lat 1909, 1912 i 1922 podają jako właściciela Artura Klugego. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/pawlowko-cmentarz.html) Sąd nazwał go właścicielem już w sierpniu 1902 roku. Wybrano go wtedy do rady spółdzielni z Chojnic, która sprzedawała tuczone bydło. [126](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QIIY6EPS7UZXZADGF5JOJ7E65KLFUWAZ?issuepage=19) W marcu 1912 roku podpisał on zaproszenie na zebranie rolników jako „Kluge-Pagelkau”. [103](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_065_166550/page/n11) W lutym 1920 roku sąd zapisał, że Kluge z Pawłówka stanął na czele spółdzielni mleczarskiej. W nazwie miała Człuchów, Przechlewo i Konarzyny. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7TKAQOW2IBK7VOZSXFGLJVLG6DVJURW2?issuepage=23)
+W lipcu 1899 roku córka zmarłego dziedzica, Frieda Kunde, szukała przez gazetę gospodyni. Dawała 300 marek. [43](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_172_259417)
 
-Pod koniec lutego 1920 roku Kluge szukał przez gazetę uczniów do majątku, z dobrej rodziny. Uczeń miał mu płacić sto marek miesięcznie. Pod nazwą wsi Kluge dopisał w nawiasie „deutschbleibend”, czyli „zostaje w Niemczech”. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BWLZZSY7Z7A43ECCQWVSCUAD6DEC4VDU?issuepage=4) Nowa granica z Polską szła niedaleko. Pewnie dlatego to napisał.
+W sierpniu 1899 roku w gazecie ukazało się ogłoszenie o jej zaręczynach. Frieda była córką dziedzica Alwina Kundego i Marthy. Oboje rodzice już nie żyli. Ojciec umarł 9 maja 1899 roku, miał 61 lat. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UZ5USZV7P6EPUBSOEG5R4QJM3LWHQCR7?issuepage=6) Narzeczony, Arthur Kluge, miał majątek Zawada, po niemiecku Zawadda. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_190_259435/page/n3) O panu Kluge z Zawady pisze też [kronika Przechlewa](https://adamzorib.github.io/przechlewo/#wapno1894). W 1894 roku znalazł on u siebie wapno. Czy to był Arthur, nie wiemy.
 
-![„Zostaje w Niemczech”](assets/u_kluge1920.webp)
+W sierpniu 1902 roku sąd nazwał Arthura Klugego właścicielem majątku w Pawłówku. Wybrano go wtedy do rady spółdzielni z Chojnic, która sprzedawała tuczone bydło. [126](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QIIY6EPS7UZXZADGF5JOJ7E65KLFUWAZ?issuepage=19) W grudniu tego roku on i Frieda ogłosili w gazecie, że urodził im się syn. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/23SNB7MRRATEVDEOPL4SZORMPHAEDWVR?issuepage=3) W 1903 roku jako właścicielkę podawano panią Kluge z domu Kunde, czyli Friedę. Księgi z lat 1909, 1912 i 1922 podają Arthura. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/pawlowko-cmentarz.html) W marcu 1912 roku podpisał on zaproszenie na zebranie rolników jako „Kluge-Pagelkau”. [103](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_065_166550/page/n11)
 
-Kluge szuka uczniów do majątku. Pod nazwą wsi stoi „deutschbleibend”. Deutsche Tageszeitung, 28 lutego 1920 roku. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BWLZZSY7Z7A43ECCQWVSCUAD6DEC4VDU?issuepage=4)
-
-### Godzina
+### Wypadek w żwirowni
 
 W kwietniu 1900 roku syn gospodarza Beyrau kopał żwir. Byli przy nim dwaj bracia. Zasypało go. Miał 23 lata. Bracia zaczęli kopać od razu. Znaleźli go po godzinie. Nie żył. [45](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513597/page/n1/mode/1up) [44](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_085_260184)
 
@@ -252,9 +252,17 @@ W kwietniu 1900 roku syn gospodarza Beyrau kopał żwir. Byli przy nim dwaj br
 
 W miejscu Langer See są rowy i łąki. Zostały Kurzer See i Neudank-See. [56](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
 
-### Trzydziestu trzech z trzydziestu sześciu
+### Egzamin na nauczyciela
 
 Od 12 do 14 marca 1912 roku w ewangelickim seminarium w Toruniu był egzamin na nauczyciela. Zdawało 36 młodych ludzi, zdało 33. Jednym z nich był Tech z Pawłówka. [93](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_063_166548/page/n1) Czy potem uczył i gdzie, nie wiemy.
+
+### Pies na sprzedaż
+
+W październiku 1915 roku dwór ogłosił, że sprzeda psa myśliwskiego. Pies był brązowy, polował czwarty sezon i przynosił zdobycz z wody i z lądu. Miał kosztować 120 marek. [104](https://archive.org/details/dlibra.bibliotekaelblaska.pl.251.22011336/page/n13)
+
+![„Hühnerhund, braun”](assets/u_pies1915.webp)
+
+Po polsku: brązowy pies myśliwski. Ogłoszenie dworu w Pawłówku. [104](https://archive.org/details/dlibra.bibliotekaelblaska.pl.251.22011336/page/n13)
 
 ### Listy strat
 
@@ -265,6 +273,20 @@ Oto te nazwiska. Na listach z 1915 roku: Alfred Schülke, Paul Steindorf, Albe
 Ernst Graulo był na listach cztery razy. W lutym, w lipcu i w grudniu 1916 roku był ranny. W maju 1918 roku podano, że nie żyje. [94](https://doi.org/10.5281/zenodo.18330751) To najpewniej wciąż ten sam człowiek. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
 ## 1918–1945 · Wspólna szkoła i wybuch w majątku
+
+### „Zostaje w Niemczech”
+
+W lutym 1920 roku sąd zapisał, że Kluge z Pawłówka stanął na czele spółdzielni mleczarskiej. W nazwie miała Człuchów, Przechlewo i Konarzyny. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7TKAQOW2IBK7VOZSXFGLJVLG6DVJURW2?issuepage=23)
+
+Pod koniec lutego 1920 roku Kluge szukał przez gazetę uczniów do majątku, z dobrej rodziny. Uczeń miał mu płacić sto marek miesięcznie. Pod nazwą wsi Kluge dopisał w nawiasie „deutschbleibend”, czyli „zostaje w Niemczech”. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BWLZZSY7Z7A43ECCQWVSCUAD6DEC4VDU?issuepage=4) Nowa granica z Polską szła niedaleko. Pewnie dlatego to napisał.
+
+![„Zostaje w Niemczech”](assets/u_kluge1920.webp)
+
+Kluge szuka uczniów do majątku. Pod nazwą wsi stoi „deutschbleibend”. Deutsche Tageszeitung, 28 lutego 1920 roku. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BWLZZSY7Z7A43ECCQWVSCUAD6DEC4VDU?issuepage=4)
+
+### Sześć koni z Waldau
+
+W 1920 roku gospodarzył w Waldau Franz von Gordon. W kwietniu szukał pomocnika, najchętniej dawnego oficera, który zna się na rolnictwie. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TTK6PS7U5UQGPGV5WPQRUKXRKF4VGBBL?issuepage=4) W sierpniu ogłosił, że rezygnuje ze sportu, i wystawił na sprzedaż sześć koni. Dwa złotokasztanowate wałachy, Hans i Cäsar, kosztowały razem 32 000 marek. Klacz Liese, która spodziewała się źrebięcia, kosztowała 15 000. Według Gordona wszystkie dobrze ciągnęły i niczego się nie bały. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/H7JHGKI7ITQVAHY3FAJKTCHDOW5MIECZ?issuepage=8)
 
 ### Szkoła dla wszystkich
 
@@ -300,13 +322,17 @@ Niemiecki Czerwony Krzyż wydał po wojnie listę zaginionych. Są na niej trzej
 
 ## Od 1945 · Bloki, gnojowica i nagroda
 
-### Pawłowo i Pawełkowo
+### Państwo przejmuje młyn
 
 W marcu 1947 roku dziennik urzędowy ze Szczecina wydrukował wykaz przedsiębiorstw, które przechodziły na własność państwa. Są tam młyn wodny Teodora Schmidta w „Pawłowie” i dachówczarnia w „Pawełkowie”. [129](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) Najpewniej w obu miejscach chodzi o Pawłówko. Młyn o dwóch kołach był tu już w 1682 roku. [12](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
 ### Dwanaście rodzin
 
-We wrześniu 1947 roku mieszkało tu dziewięć rodzin polskich i trzy ukraińskie, przesiedlone w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [61](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) W 1949 roku powstało państwowe gospodarstwo rolne. To ono postawiło bloki, które stoją do dziś. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82649) Była też spółdzielnia rolników o nazwie „Biała Róża”. Rozwiązano ją w 1957 roku. [62](https://polona.pl/preview/f68661d4-fe93-40fc-80d5-276774b34a6a) Od 1954 do 1961 roku wieś należała do [gromady](https://adamzorib.github.io/czarne/slownik.html#gromada) [Stołczno](https://adamzorib.github.io/stolczno/), a potem do gromady [Chrząstowo](https://adamzorib.github.io/chrzastowo/). [106](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) [107](https://polona.pl/preview/ced39162-205e-4c1d-844a-d93779de8abc) 1 maja 1965 roku w gospodarstwie państwowym spłonęły dwie obory i dom mieszkalny. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65863) Pod koniec tego samego miesiąca załoga pojechała na wybory na dwóch traktorowych przyczepach. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65851)
+We wrześniu 1947 roku mieszkało tu dziewięć rodzin polskich i trzy ukraińskie, przesiedlone w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [61](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+
+### PGR i „Biała Róża”
+
+W 1949 roku powstało państwowe gospodarstwo rolne. To ono postawiło bloki, które stoją do dziś. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82649) Była też spółdzielnia rolników o nazwie „Biała Róża”. Rozwiązano ją w 1957 roku. [62](https://polona.pl/preview/f68661d4-fe93-40fc-80d5-276774b34a6a) Od 1954 do 1961 roku wieś należała do [gromady](https://adamzorib.github.io/czarne/slownik.html#gromada) [Stołczno](https://adamzorib.github.io/stolczno/), a potem do gromady [Chrząstowo](https://adamzorib.github.io/chrzastowo/). [106](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) [107](https://polona.pl/preview/ced39162-205e-4c1d-844a-d93779de8abc) 1 maja 1965 roku w gospodarstwie państwowym spłonęły dwie obory i dom mieszkalny. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65863) Pod koniec tego samego miesiąca załoga pojechała na wybory na dwóch traktorowych przyczepach. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65851)
 
 ### „Żyję, bo szybko biegałem”
 
@@ -317,6 +343,8 @@ W 1946 roku wyjechał z żoną i dziećmi do Polski i osiadł w gminie Prz
 ### Śpiew w zamku
 
 13 i 14 marca 1965 roku w sali zamku w [Człuchowie](https://adamzorib.github.io/czluchow/) odbył się finał wojewódzkiego konkursu młodych traktorzystów i mechaników. Urządził go między innymi Związek Młodzieży Wiejskiej. Dla uczestników śpiewały zespoły z Pawłówka, [Ględowa](https://adamzorib.github.io/gledowo/) i [Sąpolna](https://adamzorib.github.io/sapolno/). [116](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65785)
+
+### Ukraińskie kino
 
 Na 6 sierpnia 1966 roku gazeta zapowiedziała w powiecie człuchowskim ukraińskie kino objazdowe. Nazwę miejscowości odczytujemy jako „Palówko”, więc najpewniej chodziło o Pawłówko. [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66200) O filmach pisze [kronika Międzyborza](https://adamzorib.github.io/miedzyborz/#zespol1966).
 
@@ -342,19 +370,23 @@ W lesie koło Pawłówka leży Wandzin, a w nim stary pałacyk myśliwski. W�
 
 Mieli starego tarpana, ale ktoś szybko rozbił go na drzewie. Kierowcy nic się nie stało. Odtąd wszystko nosili na plecach, czasem po kilkanaście kilometrów. Masarz z [Konarzyn](https://adamzorib.github.io/konarzyny/) dał im kilkadziesiąt kilogramów wędlin. Przynieśli je do Wandzina w plecakach. Później przyjechała ciężarówka z darami ze Skandynawii. Wymienili je na to, czego najbardziej potrzebowali, między innymi na dwadzieścia warchlaków, czyli młodych świń. Tak zaczęli hodowlę. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82043)
 
-Prezes stowarzyszenia, które prowadziło ośrodek, mówiła w 2002 roku, że gdzie indziej założycieli takich miejsc bito i obrzucano kamieniami. W Wandzinie głośnych protestów nie było, a sąsiedzi na początku nawet pomagali. [134](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67417) Dyrektor wspominał, że ludzie patrzyli na nich nieufnie, ale szybko ich zaakceptowali. Najbardziej bał się kłótni w szkole w [Polnicy](https://adamzorib.github.io/polnica/), do której jeździło kilkoro dzieci z ośrodka. Mieszkańcy Wandzina pomogli więc zbudować w Polnicy boisko i remizę, a szkołę remontowali. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82043) Do [Kiełpinka](https://adamzorib.github.io/kielpin/#zupa2007) wozili zimą zupę. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82043) Latem przyjmowali dzieci z okolicznych wsi. W 2001 roku ponad trzydzieści osób z Kiełpinka i Polnicy mieszkało pod namiotami koło ośrodka. Planowano wyjazdy nad morze i do Malborka. [135](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67603) Rok później dzieci zwiedzały Trójmiasto, większość pierwszy raz w życiu. Uczyły się też grać na bębnach i gitarze. Na pożegnanie dały wychowawcom własnoręcznie zrobione ordery, Złote Kolusie. [136](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67409) W 2003 roku przyjechały także dzieci z [Wierzchowa](https://adamzorib.github.io/wierzchowo/) i [Starego Gronowa](https://adamzorib.github.io/stare-gronowo/). [137](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74566)
+Prezes stowarzyszenia, które prowadziło ośrodek, mówiła w 2002 roku, że gdzie indziej założycieli takich miejsc bito i obrzucano kamieniami. W Wandzinie głośnych protestów nie było, a sąsiedzi na początku nawet pomagali. [134](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67417) Dyrektor wspominał, że ludzie patrzyli na nich nieufnie, ale szybko ich zaakceptowali. Najbardziej bał się kłótni w szkole w [Polnicy](https://adamzorib.github.io/polnica/), do której jeździło kilkoro dzieci z ośrodka. Mieszkańcy Wandzina pomogli więc zbudować w Polnicy boisko i remizę, a szkołę remontowali. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82043) Do [Kiełpinka](https://adamzorib.github.io/kielpin/#zupa2007) wozili zimą zupę. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82043)
 
 We wrześniu 2002 roku ośrodek miał dziesięć lat. Kotański zginął kilka tygodni wcześniej w wypadku. Imię dostało po nim hospicjum dla chorych na Alzheimera, na którego otwarcie czekał. [134](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67417) Nie otwarto go jednak. Dyrektor mówił, że fundusz zdrowia daje za mało pieniędzy. Na początku 2005 roku gazeta napisała, że zamiast niego powstał nowy oddział dla osób z HIV i chorych na AIDS, na 45 miejsc. [133](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81765) W 2007 roku hodowano w Wandzinie króliki popielniańskie i kury zielononóżki, bo groziło im wyginięcie. Był też sad i szkółka starych odmian drzew owocowych, na przykład jabłoni o nazwach cytrynówka, szwedka, sztetyna i koralik jesienny. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82043)
 
+### Lato dzieci w Wandzinie
+
+Ośrodek w Wandzinie przyjmował latem dzieci z okolicznych wsi. W 2001 roku ponad trzydzieści osób z Kiełpinka i Polnicy mieszkało pod namiotami koło ośrodka. Planowano wyjazdy nad morze i do Malborka. [135](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67603) Rok później dzieci zwiedzały Trójmiasto, większość pierwszy raz w życiu. Uczyły się też grać na bębnach i gitarze. Na pożegnanie dały wychowawcom własnoręcznie zrobione ordery, Złote Kolusie. [136](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67409) W 2003 roku przyjechały także dzieci z [Wierzchowa](https://adamzorib.github.io/wierzchowo/) i [Starego Gronowa](https://adamzorib.github.io/stare-gronowo/). [137](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74566)
+
 ### Skok przez płot
 
-Wiosną 2001 roku do fermy przyjechało sześcioro dziennikarzy z Chin. Prezes Tom Axelgaard zapomniał kluczy do bramy. Przeskoczył więc przez płot, a goście za nim. Skakał też attaché chińskiej ambasady, który był tłumaczem. Świń i tak nie zobaczyli. Z powodu pryszczycy, zakaźnej choroby zwierząt, do chlewni wchodzili tylko pracownicy. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67593)
+Wiosną 2001 roku do fermy świń spółki Poldanor w Pawłówku przyjechało sześcioro dziennikarzy z Chin. Prezes spółki, Tom Axelgaard, zapomniał kluczy do bramy. Przeskoczył więc przez płot, a goście za nim. Skakał też attaché chińskiej ambasady, który był tłumaczem. Świń i tak nie zobaczyli. Z powodu pryszczycy, zakaźnej choroby zwierząt, do chlewni wchodzili tylko pracownicy. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67593)
 
 ### Zapach i prąd
 
 Mieszkańcy okolicznych wsi skarżyli się na zapach gnojowicy. W czerwcu 2005 roku otwarto w Pawłówku biogazownię. Z gnojowicy powstaje w niej gaz, a z gazu prąd. Miało go wystarczyć dla 350 domów. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81787) Gazeta napisała później, że była to pierwsza taka biogazownia w Polsce. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82504)
 
-### 4800 hektarów
+### Zakład rolny Poldanoru
 
 W 2005 roku zakład rolny w Pawłówku, należący do Poldanoru, uprawiał 4800 hektarów zboża, rzepaku i kukurydzy. Razem z warsztatem pracowało w nim 60 osób. [110](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81968) Nie da się tego porównać wprost z dawnym państwowym gospodarstwem, które w 1966 roku miało 500 hektarów. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66289) Zakład był częścią dużej spółki i najpewniej uprawiał pola wielu wsi. W 2005 roku dostał drugą nagrodę w województwie w konkursie na bezpieczne gospodarstwo. Było to jego czwarte wyróżnienie z rzędu. [110](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81968)
 
@@ -383,6 +415,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **15 VIII 1696** — Prośba o leżące drewno. [13](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 **1703** — Rodzi się rotmistrz Johann Heinrich Born. [15](https://www.digitale-sammlungen.de/de/view/bsb11606827?page=192)
+
+**1753** — Dzieci z Pawłówka chodzą do szkoły w Stołcznie. [14](http://web.archive.org/web/20200218163541/http://ugczluchow.pl:80/rys-historyczny-stolczno.html)
 
 **1786** — Nowemu dziedzicowi spala się wszystko. [15](https://www.digitale-sammlungen.de/de/view/bsb11606827?page=192)
 
@@ -426,12 +460,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1893** — Zły rok: brakuje paszy i ściółki. [85](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_207_246276/page/n5/mode/1up)
 
-**11 XII 1893** — Polowanie bez jednego zająca. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_292_246386/page/n5)
-
-**19 XII 1893** — Dzierżawca polowania odpowiada w gazecie. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_297_246392/page/n3)
-
-**VI–VIII 1896** — Masło tańsze niż w Berlinie, ale po wizycie doradcy różnica maleje. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_121_264490/page/n4)
-
 **3 XI 1898** — Według protestu dziedzic Kunde nie mógł usiąść przy stole komisji. [42](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22)
 
 **9 V 1899** — Umiera dziedzic Alwin Kunde. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UZ5USZV7P6EPUBSOEG5R4QJM3LWHQCR7?issuepage=6)
@@ -441,8 +469,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **IV 1900** — Wypadek przy kopaniu żwiru. [45](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513597/page/n1/mode/1up)
 
 **19 VI 1907** — Statut spółki, która osusza ziemię. [47](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS026207_77305876)
-
-**III 1912** — Tech z Pawłówka zdaje egzamin na nauczyciela. [93](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_063_166548/page/n1)
 
 **1914–1919** — Listy strat z wojny. Przy 17 nazwiskach słowo „nie żyje”. [94](https://doi.org/10.5281/zenodo.18330751)
 
@@ -468,13 +494,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1957** — Koniec spółdzielni „Biała Róża”. [62](https://polona.pl/preview/f68661d4-fe93-40fc-80d5-276774b34a6a)
 
-**13–14 III 1965** — Zespół z Pawłówka śpiewa w Człuchowie. [116](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65785)
-
 **1 V 1965** — Pożar dwóch obór i domu. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65863)
 
 **1966** — Maria Zięba kieruje gospodarstwem. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66289)
-
-**10 VI 1967** — Mija termin ofert na budowę hydroforni. [108](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66615)
 
 **1992** — W Wandzinie powstaje ośrodek dla bezdomnych, uzależnionych i chorych na AIDS. [132](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67618) [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82043)
 
@@ -489,8 +511,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VI 2005** — Otwarcie biogazowni. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81787)
 
 **2005** — Odnowiona kapliczka. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81972)
-
-**XII 2005** — Nagroda za bezpieczne gospodarstwo. [110](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81968)
 
 ## Liczby, nazwy, osoby
 
@@ -604,7 +624,7 @@ Tu był kościół i urząd stanu cywilnego. Tu wisiał portret Borna. [16](htt
 
 Młyn stąd kosztował pięćdziesiąt barci. Później szły tędy rozmowy telefoniczne z Pawłówka. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [58](https://archive.org/details/rtb-1-aach-berlichingen)
 
-### Mauersin (Mauersin)
+### Murzynowo (Mauersin)
 
 Leśna osada. W 1891 roku ruszyli stąd ludzie do Ameryki, razem z rodzinami z Pawłówka. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77394985/page/n1/mode/1up)
 
