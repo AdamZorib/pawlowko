@@ -40,7 +40,7 @@ Koło wsi była kiedyś druga, Neudank albo Niedanek. Podobno już w 1325 roku
 
 Wpis z chojnickiej księgi o sprzedaży Pawłówka i Niedanka. Druk z 1921 roku. [9](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-Bornowie zostali tu prawie dwieście pięćdziesiąt lat. W herbie mieli trzy róże. [15](https://www.digitale-sammlungen.de/de/view/bsb11606827?page=192) [16](https://www.digitale-sammlungen.de/de/view/bsb11606828?page=580) W 1682 roku Jan Jerzy Borna płacił podatek z 47 [mórg](https://adamzorib.github.io/czarne/slownik.html#morga) uprawianej ziemi, czterech pustych [włók](https://adamzorib.github.io/czarne/slownik.html#wloka), czterech zagrodników i młyna o dwóch kołach. [12](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+Bornowie zostali tu prawie dwieście pięćdziesiąt lat. W herbie mieli trzy róże. [15](https://www.digitale-sammlungen.de/de/view/bsb11606827?page=192) [16](https://www.digitale-sammlungen.de/de/view/bsb11606828?page=580) W 1682 roku Jan Jerzy Borna płacił podatek z 47 [mórg](https://adamzorib.github.io/czarne/slownik.html#morga) uprawianej ziemi, czterech pustych [włók](https://adamzorib.github.io/czarne/slownik.html#wloka), czterech zagrodników i młyna o dwóch kołach. [12](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) Katolicy należeli do kościoła w [Szczytnie](https://adamzorib.github.io/szczytno/). W 1695 roku chałupnicy z Pawłówka dawali tamtejszemu proboszczowi owies zamiast kolędy. [123](https://www.digitale-sammlungen.de/de/view/bsb11523041?page=885)
 
 ### „Drew leżących”
 
@@ -218,15 +218,17 @@ Razem z Przechlewem wieś miała kasę pożyczkową. Powstała 29 stycznia 1884
 
 3 listopada 1898 roku wybierano w Chojnicach posła. Dziedzic Kunde był w komisji. Przegrani złożyli potem protest. Pisali, że obok przewodniczącego usiadł obcy pisarz i Kunde nie mógł zająć swojego miejsca przy stole. W sali zrobiło się tak ciemno, że przyniesiono małą lampkę, a potem drugą. Kto głosował na Gehrta, słyszał okrzyki „pfuj”. Landrat Kersten wygrał z duchownym Gehrtem 258 głosami do 254. [42](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22) Wcześniej ogłoszono 259 głosów dla Gehrta i 253 dla Kerstena, ale po nowym liczeniu wyszedł remis i głosowano jeszcze raz. [91](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=14)
 
+Przed wyborami była umowa. Związek Rolników, katolicka partia Centrum i Polacy ustalili, kiedy kto komu pomoże. Pisali o tym w berlińskiej gazecie Kunde i Wendt z Przechlewa. Wybierano dwóch posłów. Kandydat rolników, Hilgendorff, dostał 265 głosów i wygrał z Kerstenem. Według umowy tyle samo miał potem dostać ksiądz Gehrt z Centrum, a dostał 254. Tak przedstawiła to katolicka „Germania”, która była po stronie Gehrta. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WEQE5PJYHOTNOYOHDGVFIW6AERDJW6A2?issuepage=1)
+
 Komisja sejmu uznała, że pisarz i ciemna sala nie miały znaczenia. Ważniejsze było co innego: źle ogłoszony wynik i siedemnastu niesłusznie skreślonych elektorów. [91](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=14) W marcu 1899 roku sejm unieważnił wybór Kerstena. W czerwcu wybrano go jednak znowu. [90](https://www.digitale-sammlungen.de/de/view/bsb11853465?page=34)
 
 ![Zajęte miejsce](assets/wybory1898.webp)
 
 Fragment protestu wyborczego. Kunde nie mógł usiąść przy stole komisji. [42](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22)
 
-Rok później Frieda Kunde szukała przez gazetę gospodyni. Dawała 300 marek. [43](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_172_259417)
+W lipcu 1899 roku córka dziedzica, Frieda Kunde, szukała przez gazetę gospodyni. Dawała 300 marek. [43](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_172_259417)
 
-W sierpniu 1899 roku w gazecie ukazało się ogłoszenie o jej zaręczynach. Frieda była córką dziedzica Alwina Kundego i Marthy. Oboje rodzice już nie żyli. Narzeczony, Arthur Kluge, miał majątek Zawadda. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_190_259435/page/n3) O panu Kluge z Zawaddy pisze też [kronika Przechlewa](https://adamzorib.github.io/przechlewo/#wapno1894). W 1894 roku znalazł on u siebie wapno. Czy to był Arthur, nie wiemy. W 1903 roku dwór w Pawłówku należał już do pani Kluge z domu Kunde. To najpewniej Frieda. Księgi z lat 1909, 1912 i 1922 podają jako właściciela Artura Klugego. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/pawlowko-cmentarz.html) W marcu 1912 roku podpisał on zaproszenie na zebranie rolników jako „Kluge-Pagelkau”. [103](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_065_166550/page/n11) W lutym 1920 roku sąd zapisał, że Kluge z Pawłówka stanął na czele spółdzielni mleczarskiej. W nazwie miała Człuchów, Przechlewo i [Konarzyny](https://adamzorib.github.io/konarzyny/). [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7TKAQOW2IBK7VOZSXFGLJVLG6DVJURW2?issuepage=23)
+W sierpniu 1899 roku w gazecie ukazało się ogłoszenie o jej zaręczynach. Frieda była córką dziedzica Alwina Kundego i Marthy. Oboje rodzice już nie żyli. Ojciec umarł 9 maja 1899 roku, miał 61 lat. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UZ5USZV7P6EPUBSOEG5R4QJM3LWHQCR7?issuepage=6) Narzeczony, Arthur Kluge, miał majątek Zawadda. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_190_259435/page/n3) O panu Kluge z Zawaddy pisze też [kronika Przechlewa](https://adamzorib.github.io/przechlewo/#wapno1894). W 1894 roku znalazł on u siebie wapno. Czy to był Arthur, nie wiemy. W 1903 roku dwór w Pawłówku należał już do pani Kluge z domu Kunde. To Frieda. W grudniu 1902 roku ona i jej mąż, Arthur Kluge, ogłosili w gazecie, że urodził im się syn. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/23SNB7MRRATEVDEOPL4SZORMPHAEDWVR?issuepage=3) Księgi z lat 1909, 1912 i 1922 podają jako właściciela Artura Klugego. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/pawlowko-cmentarz.html) Sąd nazwał go właścicielem już w sierpniu 1902 roku. Wybrano go wtedy do rady spółdzielni z Chojnic, która sprzedawała tuczone bydło. [126](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QIIY6EPS7UZXZADGF5JOJ7E65KLFUWAZ?issuepage=19) W marcu 1912 roku podpisał on zaproszenie na zebranie rolników jako „Kluge-Pagelkau”. [103](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_065_166550/page/n11) W lutym 1920 roku sąd zapisał, że Kluge z Pawłówka stanął na czele spółdzielni mleczarskiej. W nazwie miała Człuchów, Przechlewo i [Konarzyny](https://adamzorib.github.io/konarzyny/). [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7TKAQOW2IBK7VOZSXFGLJVLG6DVJURW2?issuepage=23)
 
 Pod koniec lutego 1920 roku Kluge szukał przez gazetę uczniów do majątku, z dobrej rodziny. Uczeń miał mu płacić sto marek miesięcznie. Pod nazwą wsi Kluge dopisał w nawiasie „deutschbleibend”, czyli „zostaje w Niemczech”. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BWLZZSY7Z7A43ECCQWVSCUAD6DEC4VDU?issuepage=4) Nowa granica z Polską szła niedaleko. Pewnie dlatego to napisał.
 
@@ -289,6 +291,8 @@ Pod koniec lutego 1945 roku pod wsią przebiegała niemiecka linia obrony. 25 l
 Według kalendarza walk, który wydrukował „Głos Słupski” w 1970 roku, Pawłówko zajęła 26 lutego 1945 roku radziecka 19. Armia. [105](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
 Niemiecki Czerwony Krzyż wydał po wojnie listę zaginionych. Są na niej trzej rolnicy z Pawłówka: Paul-Ernst Doegs, 48 lat, Konrad Gloeden, około 54, i Erich Wiederhöft, 55. Służyli w Volkssturmie, czyli w oddziałach z cywilów, które powołano pod koniec wojny. Zaginęli daleko od domu i każdy gdzie indziej: w Słupsku, w Stargardzie i we Frankfurcie nad Odrą. [79](https://archive.org/details/vc-vermiss/page/n4)
+
+18 października 1945 roku gazeta w Halle wydrukowała ogłoszenie. Mężczyzna, który mieszkał wtedy pod Magdeburgiem, szukał żony i czworga dzieci. Podał ich ostatni adres: młyn pod Pawłówkiem, poczta [Krępsk](https://adamzorib.github.io/krepsk/). [128](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CXOTMQGZEYZMY3RJXO75NXSWHLFGQAI4?issuepage=6) Czy się odnaleźli, nie wiemy.
 
 ## Od 1945 · Bloki, gnojowica i nagroda
 
@@ -407,6 +411,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VI–VIII 1896** — Masło tańsze niż w Berlinie, ale po wizycie doradcy różnica maleje. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_121_264490/page/n4)
 
 **3 XI 1898** — Według protestu dziedzic Kunde nie mógł usiąść przy stole komisji. [42](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22)
+
+**9 V 1899** — Umiera dziedzic Alwin Kunde. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UZ5USZV7P6EPUBSOEG5R4QJM3LWHQCR7?issuepage=6)
 
 **VIII 1899** — Ogłoszenie o zaręczynach Friedy Kunde z Arthurem Klugem. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_190_259435/page/n3)
 
@@ -981,6 +987,24 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 122. [Deutscher Reichsanzeiger, 21 II 1884](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BMMWOQMW5W4OVSOHLVO3JL6ET6CFFGII?issuepage=15) · DE  
    S. 15: wpis kasy pożyczkowej dla Przechlewa i Pawłówka, założenie, zarząd, rachmistrz. — Odczyt ze skanu · XII 2026
+
+123. [Słownik geograficzny Królestwa Polskiego, t. XI, Warszawa 1890, hasło Szczytno](https://www.digitale-sammlungen.de/de/view/bsb11523041?page=885) · PL  
+   S. 881–882: opis parafii według wizytacji z 1695 roku, także daniny z Pawłówka. — Odczyt ze skanu · XII 2026
+
+124. [Staatsbürger-Zeitung (Berlin), 6 VI 1899](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WEQE5PJYHOTNOYOHDGVFIW6AERDJW6A2?issuepage=1) · DE  
+   S. 1: przedruk z gazety „Germania” o umowie wyborczej z 1898 roku. — Odczyt ze skanu · XII 2026
+
+125. [Norddeutsche Allgemeine Zeitung, 17 V 1899](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UZ5USZV7P6EPUBSOEG5R4QJM3LWHQCR7?issuepage=6) · DE  
+   S. 6: „Rittergutsbesitzer Alwin Kunde auf Pagelkau, am 9. d., 61 J.” — Odczyt ze skanu · XII 2026
+
+126. [Deutscher Reichsanzeiger, 2 IX 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QIIY6EPS7UZXZADGF5JOJ7E65KLFUWAZ?issuepage=19) · DE  
+   S. 19, wpis sądu w Człuchowie z 18 sierpnia: „Konitzer Fettviehverwerthungsgenossenschaft”. W radzie m.in. właściciel majątku Arthur Kluge z Pagelkau i dzierżawca majątku Adolf von Petersdorff z Sichts. — Odczyt ze skanu · XII 2026
+
+127. [Deutsche Tageszeitung, 16 XII 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/23SNB7MRRATEVDEOPL4SZORMPHAEDWVR?issuepage=3) · DE  
+   S. 3, ogłoszenie z Pagelkau z 12 grudnia: „Arthur Kluge u. Frau Frieda, geb. Kunde”. — Odczyt ze skanu · XII 2026
+
+128. [Volksblatt (Halle), 18 X 1945](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CXOTMQGZEYZMY3RJXO75NXSWHLFGQAI4?issuepage=6) · DE  
+   S. 6, dział poszukiwań: mężczyzna spod Magdeburga szuka żony i czworga dzieci, młyn pod Pagelkau, poczta Kramsk. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
