@@ -146,7 +146,7 @@ W lesie wyrosła nowa osada. Zaczęło się od siedziby nadleśniczego, którą
 
 August Batz urodził się 3 września 1840 roku i uczył się zawodu w Malborku. W 1869 roku dostał posadę na stałe. [23](https://www.digitale-sammlungen.de/de/view/bsb11039417?page=168) [37](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435) Osiemnaście lat później miał jedną klasę i 127 dzieci. [37](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435) W marcu 1891 roku gazeta z Torunia napisała, że z Pawłówka i Mauersina wyjeżdża do Ameryki osiem rodzin. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77394985/page/n1/mode/1up)
 
-Na Wielkanoc 1892 roku przyszedł do Pawłówka młody nauczyciel, Julius Klink z Dobrego Miasta na Warmii. Miał dziewiętnaście lat. W listopadzie 1893 roku wybrano go do szkoły w Toruniu. [87](https://archive.org/details/kpbc.umk.pl.836_thorn_bericht_uber_die_1895_001_213842) [88](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_282_246366)
+Na Wielkanoc 1892 roku przyszedł do Pawłówka młody nauczyciel, Julius Klink z Dobrego Miasta na Warmii. Miał dziewiętnaście lat. W listopadzie 1893 roku wybrano go do szkoły w Toruniu. [87](https://archive.org/details/kpbc.umk.pl.836_thorn_bericht_uber_die_1895_001_213842) [88](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_282_246366) W wykazie z listopada 1900 roku Pawłówko ma już dwie posady nauczycieli. Przy nazwie wsi wpisano oba wyznania, katolickie i ewangelickie. [95](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559)
 
 Z tych stron wyszło też kilku uczonych ludzi. Hans Siebert, syn właściciela ziemskiego, urodził się w 1878 roku „w Pagelkau, później Waldau”. Zaczynał jako uczeń w aptece w Człuchowie, a został doktorem medycyny. [49](https://archive.org/details/b30611490) Wilhelm Siebert, najpewniej jego brat, urodził się we wsi w 1873 roku. Zdał maturę w Chojnicach i chciał zajmować się elektrotechniką. [80](https://archive.org/details/kpbc.umk.pl.580_konitz_konigliches_1893_210166/page/n42) Albert Eduard Wruck, syn rolnika, urodził się w Pagelkau w 1882 roku. Był najpierw nauczycielem na wsi. Pracę o filozofie Hermannie Lotzem wydrukował w 1928 roku jako doktorat w Bonn. [50](https://archive.org/details/IA41548113_0025)
 
@@ -807,6 +807,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 94. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
    Indeks niemieckich list strat: 102 wpisy z miejscem Pagelkau, Kreis Schlochau, 76 różnych nazwisk z imieniem, 17 ze słowem „tot”. Także z przekręconą nazwą, na przykład Papelkau. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+
+95. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) · DE  
+   S. 476 (nagłówek tabeli, ogłoszenie z 14 XI 1900) i s. 483, powiat Schlochau, nr 61: Pagelkau, oba wyznania („par.”), dwie posady nauczycieli. Wykaz składek gmin szkolnych do kasy wdów i sierot po nauczycielach — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
