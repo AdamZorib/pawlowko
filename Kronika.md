@@ -198,6 +198,10 @@ W kwietniu 1900 roku syn gospodarza Beyrau kopał żwir. Byli przy nim dwaj br
 
 W miejscu Langer See są rowy i łąki. Zostały Kurzer See i Neudank-See. [56](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
 
+### Trzydziestu trzech z trzydziestu sześciu
+
+Od 12 do 14 marca 1912 roku w ewangelickim seminarium w Toruniu był egzamin na nauczyciela. Zdawało 36 młodych ludzi, zdało 33. Jednym z nich był Tech z Pawłówka. [93](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_063_166548/page/n1) Czy potem uczył i gdzie, nie wiemy.
+
 ## 1918–1945 · Wspólna szkoła i wybuch na dworze
 
 ### Szkoła dla wszystkich
@@ -325,6 +329,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **IV 1900** — Wypadek przy kopaniu żwiru. [45](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513597/page/n1/mode/1up)
 
 **19 VI 1907** — Statut spółki, która osusza ziemię. [47](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS026207_77305876)
+
+**III 1912** — Tech z Pawłówka zdaje egzamin na nauczyciela. [93](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_063_166548/page/n1)
 
 **1 V 1927** — Wspólna szkoła, osiemdziesięcioro dzieci. [51](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
 
@@ -785,6 +791,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 92. [„Der Gesellige”, Grudziądz, nr 292, 1893](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_292_246386/page/n5) · DE  
    Wiadomość z powiatu człuchowskiego z 11 grudnia: polowanie w Pagelkau — Odczyt ze skanu · XII 2026
+
+93. [„Die Presse”, Toruń, nr 63, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_063_166548/page/n1) · DE  
+   Egzamin na nauczyciela w Toruniu, 12–14 marca 1912 roku — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
