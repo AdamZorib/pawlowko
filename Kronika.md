@@ -206,7 +206,7 @@ Od 12 do 14 marca 1912 roku w ewangelickim seminarium w Toruniu był egzamin 
 
 W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 102 wpisy z miejscem Pagelkau w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Papelkau. To 76 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 17 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [94](https://doi.org/10.5281/zenodo.18330751)
 
-Na listach z 1915 roku: Alfred Schülke, Paul Steindorf, Albert Zander, Emil Knaak, Reinhold Dummer. Z 1916 roku: August von Wedelstedt, Gustav Gall, Wilhelm Gast, Paul Klabunde. Z 1917 roku: Emil Schülke, Otto Schmidt. Z 1918 roku: Ernst Graulo, Robert Mattick, Ernst Stolpmann, Reinhard Wolter, Albert Raddatz, Friedrich Raddatz. [94](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu.
+Na listach z 1915 roku: Alfred Schülke, Paul Steindorf, Albert Zander, Emil Knaak, Reinhold Dummer. Z 1916 roku: August von Wedelstedt, Gustav Gall, Wilhelm Gast, Paul Klabunde. Z 1917 roku: Emil Schülke, Otto Schmidt. Z 1918 roku: Ernst Graulo, Robert Mattick, Ernst Stolpmann, Reinhard Wolter, Albert Raddatz, Friedrich Raddatz. [94](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
 Ernst Graulo był na listach cztery razy. W lutym, w lipcu i w grudniu 1916 roku był ranny. W maju 1918 roku podano, że nie żyje. [94](https://doi.org/10.5281/zenodo.18330751) To najpewniej wciąż ten sam człowiek. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
@@ -806,7 +806,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Egzamin na nauczyciela w Toruniu, 12–14 marca 1912 roku — Odczyt ze skanu · XII 2026
 
 94. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
-   Indeks pruskich list strat: 102 wpisy z miejscem Pagelkau, Kreis Schlochau, 76 różnych nazwisk z imieniem, 17 ze słowem „tot”. Także z przekręconą nazwą, na przykład Papelkau. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+   Indeks niemieckich list strat: 102 wpisy z miejscem Pagelkau, Kreis Schlochau, 76 różnych nazwisk z imieniem, 17 ze słowem „tot”. Także z przekręconą nazwą, na przykład Papelkau. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
