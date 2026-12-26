@@ -264,7 +264,7 @@ Na listach z 1915 roku: Alfred Schülke, Paul Steindorf, Albert Zander, Emil K
 
 Ernst Graulo był na listach cztery razy. W lutym, w lipcu i w grudniu 1916 roku był ranny. W maju 1918 roku podano, że nie żyje. [94](https://doi.org/10.5281/zenodo.18330751) To najpewniej wciąż ten sam człowiek. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
-## 1918–1945 · Wspólna szkoła i wybuch na dworze
+## 1918–1945 · Wspólna szkoła i wybuch w majątku
 
 ### Szkoła dla wszystkich
 
@@ -280,7 +280,7 @@ Zebrała je Margarete Krüger z Pagelkau-Waldau. Kalendarz powiatowy. [53](http
 
 ### Kocioł z ziemniakami
 
-W grudniu 1939 roku na dworze gotowano ziemniaki dla bydła. W czasie przerwy śniadaniowej kocioł wybuchł. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q54UIZ7B4COS2UFYI6MA4SWD5I5FUFD2?issuepage=10) Rannych było dziewięć osób. Cztery dziewczęta zmarły w szpitalu. Trzy z nich były siostrami. Ich ojciec był ciężko ranny. [57](https://archive.org/details/cc_dl_05766.030.07545/page/n5/mode/1up)
+W grudniu 1939 roku w majątku gotowano ziemniaki dla bydła. W czasie przerwy śniadaniowej kocioł wybuchł. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q54UIZ7B4COS2UFYI6MA4SWD5I5FUFD2?issuepage=10) Rannych było dziewięć osób. Cztery dziewczęta zmarły w szpitalu. Trzy z nich były siostrami. Ich ojciec był ciężko ranny. [57](https://archive.org/details/cc_dl_05766.030.07545/page/n5/mode/1up)
 
 Wiadomość podała niemiecka agencja. Wydrukowały ją 30 i 31 grudnia gazety w Niemczech, a 30 grudnia także gazeta w Lizbonie. Niemiecką prasą rządziło wtedy państwo. O przyczynie wybuchu w wiadomości nic nie ma. Gazeta z Lizbony napisała o porze obiadu, niemieckie o przerwie śniadaniowej. [57](https://archive.org/details/cc_dl_05766.030.07545/page/n5/mode/1up) [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q54UIZ7B4COS2UFYI6MA4SWD5I5FUFD2?issuepage=10) [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2YUWBZQYSS6X3MVQ2E47665TRV6TKVUT?issuepage=6)
 
