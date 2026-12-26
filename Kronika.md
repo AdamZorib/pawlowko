@@ -130,7 +130,7 @@ Nowy pan, Carl Steckert, długo się nie utrzymał. Na 19 sierpnia 1869 roku s�
 
 ### Spółka z Berlina
 
-W 1867 roku na dworze mieszkały 102 osoby. Cztery lata później już 240, a tylko 42 z nich urodziły się na miejscu. [28](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) Po co sprowadzono tylu ludzi, spis nie mówi. Najpewniej do lasu. W 1875 roku majątek miała już Berlińska Spółka Drzewna. [31](https://www.digitale-sammlungen.de/de/view/bsb11313993?page=201) [35](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_258_138011/page/n1/mode/1up) Drewno szło Brdą. W wykazach tratew z lat 1880–1884 stoi: „Tesch, Pagelkau”. [33](https://archive.org/details/jbc.bj.uj.edu.pl.0316_NDIGCZAS040439_106853605)
+W 1867 roku na dworze mieszkały 102 osoby. Cztery lata później już 240, a tylko 42 z nich urodziły się na miejscu. [28](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) Po co sprowadzono tylu ludzi, spis nie mówi. Najpewniej do lasu. W 1875 roku majątek miała już Berlińska Spółka Drzewna. [31](https://www.digitale-sammlungen.de/de/view/bsb11313993?page=201) [35](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_258_138011/page/n1/mode/1up) Drewno szło Brdą. W wykazach tratew z lat 1880–1884 stoi: „Tesch, Pagelkau”. [33](https://archive.org/details/jbc.bj.uj.edu.pl.0316_NDIGCZAS040439_106853605) W 1882 roku spółka zarobiła 28 160 marek na sprzedaży leśnej ziemi w Pawłówku. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SHGGKMXFGKBXTFCGDERNHDZ55RVQRZ4O?issuepage=3)
 
 W 1885 roku spółka sprzedała dobra Kundemu ze Słupska za 162 000 marek. [35](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_258_138011/page/n1/mode/1up) Kunde pilnował potem składnicy drewna przy młynie, czwartej na liście składnic nad górną Brdą. [34](https://www.digitale-sammlungen.de/de/view/bsb11481079?page=161) W 1896 roku także sąsiednie Stołczno sprzedawało las: 2869 sosen przy granicy z Pawłówkiem. [41](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_286_257851)
 
@@ -157,6 +157,8 @@ W lesie wyrosła nowa osada. Zaczęło się od siedziby nadleśniczego, którą
 ![„Welchem wir den Namen »Waldau« beigelegt haben”](assets/u_waldau1870.webp)
 
 Po polsku: której nadaliśmy nazwę „Waldau”. Mowa o siedzibie nadleśniczego. [98](https://archive.org/details/pbc.gda.pl.Nr_21_75581/page/n0)
+
+W 1920 roku gospodarzył w Waldau Franz von Gordon. W kwietniu szukał pomocnika, najchętniej dawnego oficera, który zna się na rolnictwie. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TTK6PS7U5UQGPGV5WPQRUKXRKF4VGBBL?issuepage=4) W sierpniu ogłosił, że rezygnuje ze sportu, i wystawił na sprzedaż sześć koni. Dwa złotokasztanowate wałachy, Hans i Cäsar, kosztowały razem 32 000 marek. Klacz Liese, która spodziewała się źrebięcia, kosztowała 15 000. Według Gordona wszystkie dobrze ciągnęły i niczego się nie bały. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/H7JHGKI7ITQVAHY3FAJKTCHDOW5MIECZ?issuepage=8)
 
 ### Stu dwudziestu siedmiu uczniów
 
@@ -225,6 +227,12 @@ Fragment protestu wyborczego. Kunde nie mógł usiąść przy stole komisji. [42
 Rok później Frieda Kunde szukała przez gazetę gospodyni. Dawała 300 marek. [43](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_172_259417)
 
 W sierpniu 1899 roku w gazecie ukazało się ogłoszenie o jej zaręczynach. Frieda była córką dziedzica Alwina Kundego i Marthy. Oboje rodzice już nie żyli. Narzeczony, Arthur Kluge, miał majątek Zawadda. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_190_259435/page/n3) O panu Kluge z Zawaddy pisze też [kronika Przechlewa](https://adamzorib.github.io/przechlewo/#wapno1894). W 1894 roku znalazł on u siebie wapno. Czy to był Arthur, nie wiemy. W 1903 roku dwór w Pawłówku należał już do pani Kluge z domu Kunde. To najpewniej Frieda. Księgi z lat 1909, 1912 i 1922 podają jako właściciela Artura Klugego. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/pawlowko-cmentarz.html) W marcu 1912 roku podpisał on zaproszenie na zebranie rolników jako „Kluge-Pagelkau”. [103](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_065_166550/page/n11) W lutym 1920 roku sąd zapisał, że Kluge z Pawłówka stanął na czele spółdzielni mleczarskiej. W nazwie miała Człuchów, Przechlewo i [Konarzyny](https://adamzorib.github.io/konarzyny/). [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7TKAQOW2IBK7VOZSXFGLJVLG6DVJURW2?issuepage=23)
+
+Pod koniec lutego 1920 roku Kluge szukał przez gazetę uczniów do majątku, z dobrej rodziny. Uczeń miał mu płacić sto marek miesięcznie. Pod nazwą wsi Kluge dopisał w nawiasie „deutschbleibend”, czyli „zostaje w Niemczech”. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BWLZZSY7Z7A43ECCQWVSCUAD6DEC4VDU?issuepage=4) Nowa granica z Polską szła niedaleko. Pewnie dlatego to napisał.
+
+![„Zostaje w Niemczech”](assets/u_kluge1920.webp)
+
+Kluge szuka uczniów do majątku. Pod nazwą wsi stoi „deutschbleibend”. Deutsche Tageszeitung, 28 lutego 1920 roku. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BWLZZSY7Z7A43ECCQWVSCUAD6DEC4VDU?issuepage=4)
 
 ### Godzina
 
@@ -409,6 +417,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **III 1912** — Tech z Pawłówka zdaje egzamin na nauczyciela. [93](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_063_166548/page/n1)
 
 **1914–1919** — Listy strat z wojny. Przy 17 nazwiskach słowo „nie żyje”. [94](https://doi.org/10.5281/zenodo.18330751)
+
+**28 II 1920** — Kluge zapewnia w ogłoszeniu, że Pawłówko „zostaje w Niemczech”. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BWLZZSY7Z7A43ECCQWVSCUAD6DEC4VDU?issuepage=4)
 
 **1 V 1927** — Wspólna szkoła, osiemdziesięcioro dzieci. [51](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
 
@@ -956,6 +966,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 117. [Głos Koszaliński, 31 VII 1966, nr 181 (4317)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66200) · PL  
    S. 9: trasa kina objazdowego Ukraińskiego Towarzystwa Społeczno-Kulturalnego, ostatni postój 6 sierpnia: „Palówko”. — Tekst rozpoznany maszynowo · XII 2026
+
+118. [Berliner Börsen-Zeitung, 21 IV 1883](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SHGGKMXFGKBXTFCGDERNHDZ55RVQRZ4O?issuepage=3) · DE  
+   S. 3: sprawozdanie spółki drzewnej za 1882 rok. — Odczyt ze skanu · XII 2026
+
+119. [Deutsche Tageszeitung, 28 II 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BWLZZSY7Z7A43ECCQWVSCUAD6DEC4VDU?issuepage=4) · DE  
+   S. 4: Kluge szuka uczniów, przy adresie słowo „deutschbleibend”. — Odczyt ze skanu · XII 2026
+
+120. [Deutsche Tageszeitung, 6 IV 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TTK6PS7U5UQGPGV5WPQRUKXRKF4VGBBL?issuepage=4) · DE  
+   S. 4: von Gordon z Waldau szuka pomocnika. — Odczyt ze skanu · XII 2026
+
+121. [Deutsche Tageszeitung, 23 VIII 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/H7JHGKI7ITQVAHY3FAJKTCHDOW5MIECZ?issuepage=8) · DE  
+   S. 8: Franz von Gordon sprzedaje sześć koni. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
