@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Za co można dostać młyn
 
-Pawłówko leży w gminie Przechlewo, przy szosie z [Człuchowa](https://adamzorib.github.io/czluchow/). Do 1945 roku nazywało się Pagelkau. W sołectwie są jeszcze Nowiny i Wandzin. [1](https://pl.wikipedia.org/wiki/Paw%C5%82%C3%B3wko_(powiat_cz%C5%82uchowski)) Jest też drugie Pawłówko, koło Chojnic. O nim ta kronika nie opowiada.
+Pawłówko leży w gminie Przechlewo, przy szosie z Człuchowa. Do 1945 roku nazywało się Pagelkau. W sołectwie są jeszcze Nowiny i Wandzin. [1](https://pl.wikipedia.org/wiki/Paw%C5%82%C3%B3wko_(powiat_cz%C5%82uchowski)) Jest też drugie Pawłówko, koło Chojnic. O nim ta kronika nie opowiada.
 
 ### Wydma
 
@@ -294,6 +294,12 @@ Adam Warniełło urodził się w 1904 roku pod Święcianami na Wileńszczyźn
 
 W 1946 roku wyjechał z żoną i dziećmi do Polski i osiadł w gminie Przechlewo. Aż do renty pracował w państwowym gospodarstwie w Pawłówku. Hodował pszczoły i malował. W styczniu 2005 roku skończył 101 lat. Był wtedy najstarszym mieszkańcem Człuchowa. [89](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81766)
 
+### Śpiew w zamku
+
+13 i 14 marca 1965 roku w sali zamku w [Człuchowie](https://adamzorib.github.io/czluchow/) odbył się finał wojewódzkiego konkursu młodych traktorzystów i mechaników. Urządził go między innymi Związek Młodzieży Wiejskiej. Dla uczestników śpiewały zespoły z Pawłówka, [Ględowa](https://adamzorib.github.io/gledowo/) i [Sąpolna](https://adamzorib.github.io/sapolno/). [116](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65785)
+
+Na 6 sierpnia 1966 roku gazeta zapowiedziała w powiecie człuchowskim ukraińskie kino objazdowe. Nazwę miejscowości odczytujemy jako „Palówko”, więc najpewniej chodziło o Pawłówko. [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66200) O filmach pisze [kronika Międzyborza](https://adamzorib.github.io/miedzyborz/#zespol1966).
+
 ### Pani dyrektor
 
 W 1966 roku dyrektorem gospodarstwa została Maria Zięba, inżynier po studiach w Szczecinie. Dostała pięćset hektarów, głównie słabej ziemi, i miejsce „zaniedbane pod każdym względem”. Wkrótce usłyszała rozmowę robotników: „Przyszła baba, będziemy rządzić”. Na pierwszym zebraniu odpowiedziała: „Będziemy rządzić, ale wspólnie”. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66289)
@@ -421,6 +427,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1954** — Wieś trafia do gromady Stołczno. [106](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754)
 
 **1957** — Koniec spółdzielni „Biała Róża”. [62](https://polona.pl/preview/f68661d4-fe93-40fc-80d5-276774b34a6a)
+
+**13–14 III 1965** — Zespół z Pawłówka śpiewa w Człuchowie. [116](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65785)
 
 **1 V 1965** — Pożar dwóch obór i domu. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65863)
 
@@ -942,6 +950,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 115. [Schwäbischer Merkur (Stuttgart), 30 XII 1939](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2YUWBZQYSS6X3MVQ2E47665TRV6TKVUT?issuepage=6) · DE  
    s. 6: ta sama wiadomość agencji. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+116. [Głos Koszaliński, 16 III 1965, nr 64 (3890)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65785) · PL  
+   S. 3: finał wojewódzkiej olimpiady młodych mechanizatorów w Człuchowie, zespoły z wiejskich kół ZMW. — Tekst rozpoznany maszynowo · XII 2026
+
+117. [Głos Koszaliński, 31 VII 1966, nr 181 (4317)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66200) · PL  
+   S. 9: trasa kina objazdowego Ukraińskiego Towarzystwa Społeczno-Kulturalnego, ostatni postój 6 sierpnia: „Palówko”. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
