@@ -112,7 +112,7 @@ W lutym 1863 roku gazeta w Lipsku wydrukowała ogłoszenie w ozdobnej ramce.
 
 Ogłoszenie w gazecie z Lipska, 8 lutego 1863 roku. [26](https://www.digitale-sammlungen.de/de/view/bsb10487185?page=653)
 
-Nowy pan, Carl Steckert, długo się nie utrzymał. Na 19 sierpnia 1869 roku sąd wyznaczył licytację. Dobra wyceniono na 44 611 talarów. [27](https://www.digitale-sammlungen.de/de/view/bsb10486510?page=210)
+Nowy pan, Carl Steckert, długo się nie utrzymał. Na 19 sierpnia 1869 roku sąd wyznaczył licytację. Dobra wyceniono na 44 611 talarów. [27](https://www.digitale-sammlungen.de/de/view/bsb10486510?page=210)
 
 ## 1871–1918 · Drewno do Berlina, ludzie do Ameryki
 
@@ -120,7 +120,7 @@ Nowy pan, Carl Steckert, długo się nie utrzymał. Na 19 sierpnia 1869 roku s�
 
 W 1867 roku na dworze mieszkały 102 osoby. Cztery lata później już 240, a tylko 42 z nich urodziły się na miejscu. [28](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) Po co sprowadzono tylu ludzi, spis nie mówi. Najpewniej do lasu. W 1875 roku majątek miała już Berlińska Spółka Drzewna. [31](https://www.digitale-sammlungen.de/de/view/bsb11313993?page=201) [35](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_258_138011/page/n1/mode/1up) Drewno szło Brdą. W wykazach tratew z lat 1880–1884 stoi: „Tesch, Pagelkau”. [33](https://archive.org/details/jbc.bj.uj.edu.pl.0316_NDIGCZAS040439_106853605)
 
-W 1885 roku spółka sprzedała dobra Kundemu ze Słupska za 162 000 marek. [35](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_258_138011/page/n1/mode/1up) Kunde pilnował potem składnicy drewna przy młynie, czwartej na liście składnic nad górną Brdą. [34](https://www.digitale-sammlungen.de/de/view/bsb11481079?page=161) W 1896 roku także sąsiednie Stołczno sprzedawało las: 2869 sosen przy granicy z Pawłówkiem. [41](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_286_257851)
+W 1885 roku spółka sprzedała dobra Kundemu ze Słupska za 162 000 marek. [35](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_258_138011/page/n1/mode/1up) Kunde pilnował potem składnicy drewna przy młynie, czwartej na liście składnic nad górną Brdą. [34](https://www.digitale-sammlungen.de/de/view/bsb11481079?page=161) W 1896 roku także sąsiednie Stołczno sprzedawało las: 2869 sosen przy granicy z Pawłówkiem. [41](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_286_257851)
 
 ![Numer cztery](assets/skladnica1887.webp)
 
@@ -201,6 +201,14 @@ W miejscu Langer See są rowy i łąki. Zostały Kurzer See i Neudank-See. [5
 ### Trzydziestu trzech z trzydziestu sześciu
 
 Od 12 do 14 marca 1912 roku w ewangelickim seminarium w Toruniu był egzamin na nauczyciela. Zdawało 36 młodych ludzi, zdało 33. Jednym z nich był Tech z Pawłówka. [93](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_063_166548/page/n1) Czy potem uczył i gdzie, nie wiemy.
+
+### Listy strat
+
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 102 wpisy z miejscem Pagelkau w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Papelkau. To 76 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 17 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [94](https://doi.org/10.5281/zenodo.18330751)
+
+Na listach z 1915 roku: Alfred Schülke, Paul Steindorf, Albert Zander, Emil Knaak, Reinhold Dummer. Z 1916 roku: August von Wedelstedt, Gustav Gall, Wilhelm Gast, Paul Klabunde. Z 1917 roku: Emil Schülke, Otto Schmidt. Z 1918 roku: Ernst Graulo, Robert Mattick, Ernst Stolpmann, Reinhard Wolter, Albert Raddatz, Friedrich Raddatz. [94](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu.
+
+Ernst Graulo był na listach cztery razy. W lutym, w lipcu i w grudniu 1916 roku był ranny. W maju 1918 roku podano, że nie żyje. [94](https://doi.org/10.5281/zenodo.18330751) To najpewniej wciąż ten sam człowiek. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
 ## 1918–1945 · Wspólna szkoła i wybuch na dworze
 
@@ -331,6 +339,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **19 VI 1907** — Statut spółki, która osusza ziemię. [47](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS026207_77305876)
 
 **III 1912** — Tech z Pawłówka zdaje egzamin na nauczyciela. [93](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_063_166548/page/n1)
+
+**1914–1919** — Listy strat z wojny. Przy 17 nazwiskach słowo „nie żyje”. [94](https://doi.org/10.5281/zenodo.18330751)
 
 **1 V 1927** — Wspólna szkoła, osiemdziesięcioro dzieci. [51](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
 
@@ -595,7 +605,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    „Für Holzhändler und Waldliebhaber!”: 5791 mórg, w tym 3491 mórg wysokiego lasu sosnowego. — Odczyt ze skanu · XII 2026
 
 27. [Königlich Preußischer Staats-Anzeiger, 12 II 1869](https://www.digitale-sammlungen.de/de/view/bsb10486510?page=210) · DE  
-   Przymusowa sprzedaż dóbr Carla Steckerta, 44 611 talarów 13 sgr 6 fen., termin 19 VIII 1869. — Odczyt ze skanu · XII 2026
+   Przymusowa sprzedaż dóbr Carla Steckerta, 44 611 talarów 13 sgr 6 fen., termin 19 VIII 1869. — Odczyt ze skanu · XII 2026
 
 28. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, wyd. 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) · DE  
    S. 486–487, nr 67: wieś, 303 osoby. S. 488–489, nr 154: dwór, 240 osób. Liczby z 1867 r.: 269 i 102. — Odczyt ze skanu · XII 2026
@@ -619,7 +629,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 123: wykaz stałych składnic drewna nad górną Brdą, nr 4: „Pagelkau’er Ablage”, przy młynie, dozorca Kunde. — Odczyt ze skanu · XII 2026
 
 35. [Thorner Presse 1885, nr 258](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_258_138011/page/n1/mode/1up) · DE  
-   Berliner Holz-Comptoir sprzedaje dobra rentierowi Kundemu ze Słupska za 162 000 marek. — Odczyt ze skanu · XII 2026
+   Berliner Holz-Comptoir sprzedaje dobra rentierowi Kundemu ze Słupska za 162 000 marek. — Odczyt ze skanu · XII 2026
 
 36. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1885](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) · DE  
    S. 160–161, nr 60: wieś, 346 osób. S. 164–165, nr 123 (obraz 178): dwór, 320 osób, w tym Waldau 202. — Odczyt ze skanu · XII 2026
@@ -794,6 +804,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 93. [„Die Presse”, Toruń, nr 63, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_063_166548/page/n1) · DE  
    Egzamin na nauczyciela w Toruniu, 12–14 marca 1912 roku — Odczyt ze skanu · XII 2026
+
+94. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+   Indeks pruskich list strat: 102 wpisy z miejscem Pagelkau, Kreis Schlochau, 76 różnych nazwisk z imieniem, 17 ze słowem „tot”. Także z przekręconą nazwą, na przykład Papelkau. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
