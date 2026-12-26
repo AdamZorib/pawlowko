@@ -174,6 +174,10 @@ Alfred Wedel, syn zarządcy lasów, urodził się w Pawłówku w 1876 roku. T
 
 Latem 1887 roku botanik Robert Caspary z Królewca badał jeziora i stawy powiatu, dzień po dniu. 29 sierpnia chciał obejrzeć trzy jeziora w dolinie przy Pawłówku. W pierwszym od wschodu były białe lilie wodne. Do drugiego nie dało się dojść. [82](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=102) Dlaczego, sprawozdanie nie mówi.
 
+### Nawóz na spółkę
+
+24 stycznia 1889 roku zebrało się towarzystwo rolnicze z Człuchowa. Rolników postanowiono podzielić na dziesięć małych związków. Każdy miał razem kupować ziarno do siewu i sztuczne nawozy. [130](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) Pawłówko połączono z [Przechlewem](https://adamzorib.github.io/przechlewo/#zwiazki1889). Przewodniczył Hintz z Przechlewa, a zastępował go dziedzic Kunde z Pawłówka. [130](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
+
 ### Droga z Przechlewa
 
 W grudniu 1892 roku, w niedzielę rano, między Stołcznem a Pawłówkiem znaleziono zmarzniętego robotnika. Nazywał się Körn. Wracał w śnieżycy z Przechlewa i zasnął po drodze. Umarł po kilku godzinach. [84](https://archive.org/details/dlibra.bibliotekaelblaska.pl.297.28109271/page/n1/mode/1up) Więcej o nim jest [w kronice Stołczna](https://adamzorib.github.io/stolczno/#korn1892).
@@ -296,6 +300,10 @@ Niemiecki Czerwony Krzyż wydał po wojnie listę zaginionych. Są na niej trzej
 
 ## Od 1945 · Bloki, gnojowica i nagroda
 
+### Pawłowo i Pawełkowo
+
+W marcu 1947 roku dziennik urzędowy ze Szczecina wydrukował wykaz przedsiębiorstw, które przechodziły na własność państwa. Są tam młyn wodny Teodora Schmidta w „Pawłowie” i dachówczarnia w „Pawełkowie”. [129](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) Najpewniej w obu miejscach chodzi o Pawłówko. Młyn o dwóch kołach był tu już w 1682 roku. [12](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+
 ### Dwanaście rodzin
 
 We wrześniu 1947 roku mieszkało tu dziewięć rodzin polskich i trzy ukraińskie, przesiedlone w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [61](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) W 1949 roku powstało państwowe gospodarstwo rolne. To ono postawiło bloki, które stoją do dziś. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82649) Była też spółdzielnia rolników o nazwie „Biała Róża”. Rozwiązano ją w 1957 roku. [62](https://polona.pl/preview/f68661d4-fe93-40fc-80d5-276774b34a6a) Od 1954 do 1961 roku wieś należała do [gromady](https://adamzorib.github.io/czarne/slownik.html#gromada) [Stołczno](https://adamzorib.github.io/stolczno/), a potem do gromady [Chrząstowo](https://adamzorib.github.io/chrzastowo/). [106](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) [107](https://polona.pl/preview/ced39162-205e-4c1d-844a-d93779de8abc) 1 maja 1965 roku w gospodarstwie państwowym spłonęły dwie obory i dom mieszkalny. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65863) Pod koniec tego samego miesiąca załoga pojechała na wybory na dwóch traktorowych przyczepach. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65851)
@@ -398,6 +406,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1887** — Jeden nauczyciel, 127 dzieci. [37](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435)
 
+**24 I 1889** — Rolnicy z Pawłówka i Przechlewa mają razem kupować nawozy. [130](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
+
 **III 1891** — Osiem rodzin z Pawłówka i Mauersina rusza do Ameryki. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77394985/page/n1/mode/1up)
 
 **XII 1892** — Robotnik Körn zamarza w drodze z Przechlewa. [84](https://archive.org/details/dlibra.bibliotekaelblaska.pl.297.28109271/page/n1/mode/1up)
@@ -435,6 +445,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **25 II 1945** — Bomby na linię obrony. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74590)
 
 **26 II 1945** — Wieś zajmuje radziecka 19. Armia. [105](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
+
+**15 III 1947** — Młyn wodny, najpewniej z Pawłówka, na wykazie przedsiębiorstw, które przejmuje państwo. [129](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up)
 
 **14 IX 1947** — Dziewięć rodzin polskich i trzy ukraińskie. [61](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
@@ -1005,6 +1017,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 128. [Volksblatt (Halle), 18 X 1945](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CXOTMQGZEYZMY3RJXO75NXSWHLFGQAI4?issuepage=6) · DE  
    S. 6, dział poszukiwań: mężczyzna spod Magdeburga szuka żony i czworga dzieci, młyn pod Pagelkau, poczta Kramsk. — Tekst rozpoznany maszynowo · XII 2026
+
+129. [Szczeciński Dziennik Wojewódzki, nr 5, 15 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) · PL  
+   Poz. 33, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 158, nr 4154: młyn wodny, „Pawłowo, gm. Pawłowo”; s. 123, nr 3019: dachówczarnia, „Pawełkowo”. — Odczyt ze skanu · XII 2026
+
+130. [Konitzer Tageblatt, nr 39, 15 II 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) · DE  
+   Wiadomość z Człuchowa z 13 lutego: dziesięć związków rolników. W siódmym Przechlewo i Pawłówko. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
