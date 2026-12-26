@@ -232,7 +232,7 @@ Fragment protestu wyborczego. Kunde nie mógł usiąść przy stole komisji. [42
 
 W lipcu 1899 roku córka dziedzica, Frieda Kunde, szukała przez gazetę gospodyni. Dawała 300 marek. [43](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_172_259417)
 
-W sierpniu 1899 roku w gazecie ukazało się ogłoszenie o jej zaręczynach. Frieda była córką dziedzica Alwina Kundego i Marthy. Oboje rodzice już nie żyli. Ojciec umarł 9 maja 1899 roku, miał 61 lat. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UZ5USZV7P6EPUBSOEG5R4QJM3LWHQCR7?issuepage=6) Narzeczony, Arthur Kluge, miał majątek Zawadda. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_190_259435/page/n3) O panu Kluge z Zawaddy pisze też [kronika Przechlewa](https://adamzorib.github.io/przechlewo/#wapno1894). W 1894 roku znalazł on u siebie wapno. Czy to był Arthur, nie wiemy. W 1903 roku dwór w Pawłówku należał już do pani Kluge z domu Kunde. To Frieda. W grudniu 1902 roku ona i jej mąż, Arthur Kluge, ogłosili w gazecie, że urodził im się syn. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/23SNB7MRRATEVDEOPL4SZORMPHAEDWVR?issuepage=3) Księgi z lat 1909, 1912 i 1922 podają jako właściciela Artura Klugego. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/pawlowko-cmentarz.html) Sąd nazwał go właścicielem już w sierpniu 1902 roku. Wybrano go wtedy do rady spółdzielni z Chojnic, która sprzedawała tuczone bydło. [126](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QIIY6EPS7UZXZADGF5JOJ7E65KLFUWAZ?issuepage=19) W marcu 1912 roku podpisał on zaproszenie na zebranie rolników jako „Kluge-Pagelkau”. [103](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_065_166550/page/n11) W lutym 1920 roku sąd zapisał, że Kluge z Pawłówka stanął na czele spółdzielni mleczarskiej. W nazwie miała Człuchów, Przechlewo i [Konarzyny](https://adamzorib.github.io/konarzyny/). [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7TKAQOW2IBK7VOZSXFGLJVLG6DVJURW2?issuepage=23)
+W sierpniu 1899 roku w gazecie ukazało się ogłoszenie o jej zaręczynach. Frieda była córką dziedzica Alwina Kundego i Marthy. Oboje rodzice już nie żyli. Ojciec umarł 9 maja 1899 roku, miał 61 lat. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UZ5USZV7P6EPUBSOEG5R4QJM3LWHQCR7?issuepage=6) Narzeczony, Arthur Kluge, miał majątek Zawadda. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_190_259435/page/n3) O panu Kluge z Zawaddy pisze też [kronika Przechlewa](https://adamzorib.github.io/przechlewo/#wapno1894). W 1894 roku znalazł on u siebie wapno. Czy to był Arthur, nie wiemy. W 1903 roku dwór w Pawłówku należał już do pani Kluge z domu Kunde. To Frieda. W grudniu 1902 roku ona i jej mąż, Arthur Kluge, ogłosili w gazecie, że urodził im się syn. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/23SNB7MRRATEVDEOPL4SZORMPHAEDWVR?issuepage=3) Księgi z lat 1909, 1912 i 1922 podają jako właściciela Artura Klugego. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/pawlowko-cmentarz.html) Sąd nazwał go właścicielem już w sierpniu 1902 roku. Wybrano go wtedy do rady spółdzielni z Chojnic, która sprzedawała tuczone bydło. [126](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QIIY6EPS7UZXZADGF5JOJ7E65KLFUWAZ?issuepage=19) W marcu 1912 roku podpisał on zaproszenie na zebranie rolników jako „Kluge-Pagelkau”. [103](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_065_166550/page/n11) W lutym 1920 roku sąd zapisał, że Kluge z Pawłówka stanął na czele spółdzielni mleczarskiej. W nazwie miała Człuchów, Przechlewo i Konarzyny. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7TKAQOW2IBK7VOZSXFGLJVLG6DVJURW2?issuepage=23)
 
 Pod koniec lutego 1920 roku Kluge szukał przez gazetę uczniów do majątku, z dobrej rodziny. Uczeń miał mu płacić sto marek miesięcznie. Pod nazwą wsi Kluge dopisał w nawiasie „deutschbleibend”, czyli „zostaje w Niemczech”. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BWLZZSY7Z7A43ECCQWVSCUAD6DEC4VDU?issuepage=4) Nowa granica z Polską szła niedaleko. Pewnie dlatego to napisał.
 
@@ -334,6 +334,18 @@ W pierwszych dniach czerwca 1967 roku ukazało się w gazecie ogłoszenie. Pr
 
 W 1985 roku wprowadził się tu Wiesław Wójcik z żoną i dzieckiem. Mieli pożyczoną szafę, dwa krzesła „i czworo rąk”. Został traktorzystą. Serce go bolało, mówił po latach, kiedy patrzył, jak traktuje się państwowe mienie. Po końcu gospodarstwa ziemię wydzierżawiła polsko-duńsko-norweska spółka Poldanor. Zaczął w niej znów od traktora, pojechał na praktykę do Danii i został kierownikiem. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568) Matka powtarzała mu: „Wykonuj tak pracę, żebyś jutro do niej nie wracał”. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568)
 
+Ze żniw w 2000 roku zapamiętał taką historię. Dwie dziewczyny chciały odwiedzić kolegów z Danii, którzy kosili rzepak. Szły do nich przez ściernisko i nagle wyskoczyło na nie stado dzików. Naprawdę się wystraszyły, opowiadał. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568)
+
+### Gwiazdy przez dziury w dachu
+
+W lesie koło Pawłówka leży Wandzin, a w nim stary pałacyk myśliwski. W 1992 roku Marek Kotański, założyciel Monaru, przywiózł tam kilkunastu ludzi. [132](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67618) [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82043) Mieli urządzić ośrodek dla bezdomnych, uzależnionych i chorych na AIDS. Miesiąc później mieszkało w Wandzinie prawie sto czterdzieści osób. Dyrektor wspominał, że pierwsze tygodnie spędzili w piwnicy walącego się pałacyku. Przez dziury w sufitach i w dachu widzieli gwiazdy. Nie było prądu ani bieżącej wody, a zima była bardzo mroźna. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82043) Jeden z pierwszych mieszkańców pamiętał to trochę inaczej. Lało, a Kotański kazał im zbudować ośrodek w półtora dnia. Po tygodniu mogli się wprowadzać. [134](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67417)
+
+Mieli starego tarpana, ale ktoś szybko rozbił go na drzewie. Kierowcy nic się nie stało. Odtąd wszystko nosili na plecach, czasem po kilkanaście kilometrów. Masarz z [Konarzyn](https://adamzorib.github.io/konarzyny/) dał im kilkadziesiąt kilogramów wędlin. Przynieśli je do Wandzina w plecakach. Później przyjechała ciężarówka z darami ze Skandynawii. Wymienili je na to, czego najbardziej potrzebowali, między innymi na dwadzieścia warchlaków, czyli młodych świń. Tak zaczęli hodowlę. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82043)
+
+Prezes stowarzyszenia, które prowadziło ośrodek, mówiła w 2002 roku, że gdzie indziej założycieli takich miejsc bito i obrzucano kamieniami. W Wandzinie głośnych protestów nie było, a sąsiedzi na początku nawet pomagali. [134](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67417) Dyrektor wspominał, że ludzie patrzyli na nich nieufnie, ale szybko ich zaakceptowali. Najbardziej bał się kłótni w szkole w [Polnicy](https://adamzorib.github.io/polnica/), do której jeździło kilkoro dzieci z ośrodka. Mieszkańcy Wandzina pomogli więc zbudować w Polnicy boisko i remizę, a szkołę remontowali. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82043) Do [Kiełpinka](https://adamzorib.github.io/kielpin/#zupa2007) wozili zimą zupę. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82043)
+
+We wrześniu 2002 roku ośrodek miał dziesięć lat. Kotański zginął kilka tygodni wcześniej w wypadku. Imię dostało po nim hospicjum dla chorych na Alzheimera, na którego otwarcie czekał. [134](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67417) Nie otwarto go jednak. Dyrektor mówił, że fundusz zdrowia daje za mało pieniędzy. Na początku 2005 roku gazeta napisała, że zamiast niego powstał nowy oddział dla osób z HIV i chorych na AIDS, na 45 miejsc. [133](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81765) W 2007 roku hodowano w Wandzinie króliki popielniańskie i kury zielononóżki, bo groziło im wyginięcie. Był też sad i szkółka starych odmian drzew owocowych, na przykład jabłoni o nazwach cytrynówka, szwedka, sztetyna i koralik jesienny. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82043)
+
 ### Skok przez płot
 
 Wiosną 2001 roku do fermy przyjechało sześcioro dziennikarzy z Chin. Prezes Tom Axelgaard zapomniał kluczy do bramy. Przeskoczył więc przez płot, a goście za nim. Skakał też attaché chińskiej ambasady, który był tłumaczem. Świń i tak nie zobaczyli. Z powodu pryszczycy, zakaźnej choroby zwierząt, do chlewni wchodzili tylko pracownicy. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67593)
@@ -352,7 +364,7 @@ Cmentarz ewangelicki założono w XIX wieku na skraju wsi. W 1992 roku nagrob
 
 ### Dzisiaj
 
-W 1970 roku była tu jeszcze szkoła z czterema klasami. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70556) Dziś jej nie ma. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82049) W 2003 roku zbudowano we wsi kanalizację za 732 tysiące złotych. Większość pieniędzy dał unijny program SAPARD. [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638) Do czerwca 2007 roku przebudowano 259 metrów drogi gminnej. [111](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82059) Kocie łby przykrył asfalt. W gminnych turniejach Pawłówko nieraz wygrywało z większymi wsiami, na przykład w 2003 i 2006 roku. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74584) [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81633) [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82649) W 2021 roku mieszkało tu 289 osób. [2](https://www.polskawliczbach.pl/wies_Pawlowko_przechlewo_pomorskie)
+W 1970 roku była tu jeszcze szkoła z czterema klasami. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70556) Dziś jej nie ma. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82049) W 2003 roku zbudowano we wsi kanalizację za 732 tysiące złotych. Większość pieniędzy dał unijny program SAPARD. [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638) Do czerwca 2007 roku przebudowano 259 metrów drogi gminnej. [111](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82059) Kocie łby przykrył asfalt. Jesienią 2009 roku zaczęto budować boisko, a rok później stała już wiata. Materiał kupiła gmina, a zbudował ją sołtys z rodziną i mieszkańcami. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82649) W gminnych turniejach Pawłówko nieraz wygrywało z większymi wsiami, na przykład w 2003 i 2006 roku. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74584) [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81633) [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82649) W 2021 roku mieszkało tu 289 osób. [2](https://www.polskawliczbach.pl/wies_Pawlowko_przechlewo_pomorskie)
 
 ## Kalendarium
 
@@ -464,7 +476,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **10 VI 1967** — Mija termin ofert na budowę hydroforni. [108](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66615)
 
+**1992** — W Wandzinie powstaje ośrodek dla bezdomnych, uzależnionych i chorych na AIDS. [132](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67618) [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82043)
+
 **2001** — Chińscy dziennikarze skaczą przez płot. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67593)
+
+**IX 2002** — Gazeta pisze o dziesięcioleciu ośrodka w Wandzinie. Budowane hospicjum dostaje imię Marka Kotańskiego. [134](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67417)
 
 **2003** — Wieś dostaje kanalizację. [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638)
 
@@ -1023,6 +1039,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 130. [Konitzer Tageblatt, nr 39, 15 II 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) · DE  
    Wiadomość z Człuchowa z 13 lutego: dziesięć związków rolników. W siódmym Przechlewo i Pawłówko. — Odczyt ze skanu · XII 2026
+
+131. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 9 III 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82043) · PL  
+   S. 6: sylwetka dyrektora ośrodka w Wandzinie, początki ośrodka, plecaki z wędliną i stare jabłonie. Od przyjazdu dyrektora „minęło 15 lat”, stąd rok 1992. — Tekst rozpoznany maszynowo · XII 2026
+
+132. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 9 XI 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67618) · PL  
+   S. 1: „9 lat minęło”, urodziny ośrodka w Wandzinie z udziałem Marka Kotańskiego. — Tekst rozpoznany maszynowo · XII 2026
+
+133. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 14 I 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81765) · PL  
+   S. 4: „Hospicjum nie dano szansy”, zamiast hospicjum nowy oddział dla osób z HIV i chorych na AIDS. — Tekst rozpoznany maszynowo · XII 2026
+
+134. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 13 IX 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67417) · PL  
+   S. 8: dziesięciolecie ośrodka w Wandzinie, hospicjum imienia Marka Kotańskiego. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
