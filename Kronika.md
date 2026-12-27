@@ -184,7 +184,7 @@ Latem 1887 roku botanik Robert Caspary z Królewca badał jeziora i stawy pow
 
 ### Osiem rodzin do Ameryki
 
-W marcu 1891 roku gazeta z Torunia napisała, że z Pawłówka i leśnej osady Mauersin, dziś Murzynowa, wyjeżdża do Ameryki osiem rodzin. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77394985/page/n1/mode/1up)
+W marcu 1891 roku gazeta z Torunia napisała, że w najbliższych dniach z Pawłówka i leśnej osady Mauersin, dziś Murzynowa, wyjedzie do Ameryki osiem rodzin. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77394985/page/n1/mode/1up)
 
 ### Droga z Przechlewa
 
@@ -454,7 +454,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **24 I 1889** — Rolnicy z Pawłówka i Przechlewa mają razem kupować nawozy. [130](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
 
-**III 1891** — Osiem rodzin z Pawłówka i Mauersina rusza do Ameryki. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77394985/page/n1/mode/1up)
+**III 1891** — Gazeta zapowiada wyjazd ośmiu rodzin z Pawłówka i Mauersina do Ameryki. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77394985/page/n1/mode/1up)
 
 **XII 1892** — Robotnik Körn zamarza w drodze z Przechlewa. [84](https://archive.org/details/dlibra.bibliotekaelblaska.pl.297.28109271/page/n1/mode/1up)
 
@@ -626,7 +626,7 @@ Młyn stąd kosztował pięćdziesiąt barci. Później szły tędy rozmowy tele
 
 ### Murzynowo (Mauersin)
 
-Leśna osada. W 1891 roku ruszyli stąd ludzie do Ameryki, razem z rodzinami z Pawłówka. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77394985/page/n1/mode/1up)
+Leśna osada. W marcu 1891 roku ludzie stąd i z Pawłówka mieli wyjechać do Ameryki. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77394985/page/n1/mode/1up)
 
 **Kroniki okolicy** [Stołczno](https://adamzorib.github.io/stolczno/) · [Szczytno](https://adamzorib.github.io/szczytno/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Sieroczyn](https://adamzorib.github.io/sieroczyn/) · [Polnica](https://adamzorib.github.io/polnica/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Dąbrowa Człuchowska](https://adamzorib.github.io/dabrowa/) · [Sąpolno](https://adamzorib.github.io/sapolno/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
