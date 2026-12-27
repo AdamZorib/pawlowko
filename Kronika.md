@@ -12,15 +12,17 @@ Na wschód od Jeziora Szczytno stało piaszczyste wzgórze. Wiatr zwiał z nieg
 
 ### Pięćdziesiąt barci
 
-Około 1344 roku komtur Henryk Ernst nadał ziemię „swoim wiernym”. Byli to Mirus, Nedan i synowie zmarłego Mikołaja. W zamian mieli stawać do obrony kraju z trzema końmi. Każdy koń musiał być wart cztery [grzywny](https://adamzorib.github.io/czarne/slownik.html#grzywna). [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Około 1344 roku komtur Henryk Ernst nadał ziemię „swoim wiernym”. Byli to Mirus, Nedan i dzieci zmarłego Mikołaja. W zamian mieli stawać do obrony kraju z trzema końmi. Każdy koń musiał być wart cztery [grzywny](https://adamzorib.github.io/czarne/slownik.html#grzywna). [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-Była też zamiana. Komtur dał Mirusowi i Nedanowi stary młyn w [Krępsku](https://adamzorib.github.io/krepsk/#stare). Oni oddali pięćdziesiąt barci, czyli dziupli z dzikimi pszczołami. Pisarz dodał, że zgodzili się z dobrej woli, „nie zmuszeni ani przymuszeni”. Miodowy czynsz mieli jednak płacić dalej w całości. Po to był młyn: jego dochód miał zastąpić miód z oddanych barci. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+[Cały dokument z 1344 roku](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-16) · [Cały dokument z 1352 roku](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-40)
+
+Była też zamiana. Komtur dał Mirusowi i Nedanowi stary młyn w [Krępsku](https://adamzorib.github.io/krepsk/#stare). Oni oddali pięćdziesiąt barci, czyli dziupli z dzikimi pszczołami. Pisarz dodał, że zgodzili się z dobrej woli. Miodowy czynsz mieli jednak płacić dalej w całości. Po to był młyn: jego dochód miał zastąpić miód z oddanych barci. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ![„Pro quinquaginta mellificiis”](assets/mlynzabarcie1344.webp)
 
 Stary młyn w Krępsku za pięćdziesiąt barci. Druk z 1921 roku. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-Nazwa wsi w dokumencie nie pada. Przypisał go do Pawłówka wydawca, ksiądz Paul Panske. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 23 czerwca 1352 roku przywilej odnowił jeden z jego następców, komtur Ludolf Hake. [11](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Skąd nazwa? Językoznawca zapytał, czy nie od imienia Paweł. [4](https://www.digitale-sammlungen.de/de/view/bsb00145285?page=172)
+Nazwa wsi w dokumencie nie pada. Przypisał go do Pawłówka wydawca, ksiądz Paul Panske. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 23 czerwca 1352 roku przywilej odnowił jeden z następców Henryka Ernsta, komtur Ludolf Hake. [11](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Skąd nazwa? Językoznawca zapytał, czy nie od imienia Paweł. [4](https://www.digitale-sammlungen.de/de/view/bsb00145285?page=172)
 
 ![Jezioro Krępsko](assets/jeziorokrepsko2010.webp)
 
@@ -374,6 +376,10 @@ Prezes stowarzyszenia, które prowadziło ośrodek, mówiła w 2002 roku, że 
 
 We wrześniu 2002 roku ośrodek miał dziesięć lat. Kotański zginął kilka tygodni wcześniej w wypadku. Imię dostało po nim hospicjum dla chorych na Alzheimera, na którego otwarcie czekał. [134](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67417) Nie otwarto go jednak. Dyrektor mówił, że fundusz zdrowia daje za mało pieniędzy. Na początku 2005 roku gazeta napisała, że zamiast niego powstał nowy oddział dla osób z HIV i chorych na AIDS, na 45 miejsc. [133](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81765) W 2007 roku hodowano w Wandzinie króliki popielniańskie i kury zielononóżki, bo groziło im wyginięcie. Był też sad i szkółka starych odmian drzew owocowych, na przykład jabłoni o nazwach cytrynówka, szwedka, sztetyna i koralik jesienny. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82043)
 
+### Kreda pod torfem
+
+Koło Pawłówka leży w ziemi kreda jeziorna. To miękki, biały osad z dna jeziora. Robi się z niego wapno do nawożenia pól. Obliczono, że jest jej tu ponad milion dwieście tysięcy ton. Częściowo przykrywa ją torf. W 1997 roku zaczęto starania o wydobycie. Gdy powstawał gminny folder, najwcześniej w 2006 roku, kredy jeszcze nie kopano. [138](https://przechlewo.pl/pliki/przechlewo/pliki/inne/publikacje/02_folder_informacyjnygminyprzechlewo.pdf) Co było później, nie wiemy.
+
 ### Lato dzieci w Wandzinie
 
 Ośrodek w Wandzinie przyjmował latem dzieci z okolicznych wsi. W 2001 roku ponad trzydzieści osób z Kiełpinka i Polnicy mieszkało pod namiotami koło ośrodka. Planowano wyjazdy nad morze i do Malborka. [135](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67603) Rok później dzieci zwiedzały Trójmiasto, większość pierwszy raz w życiu. Uczyły się też grać na bębnach i gitarze. Na pożegnanie dały wychowawcom własnoręcznie zrobione ordery, Złote Kolusie. [136](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67409) W 2003 roku przyjechały także dzieci z [Wierzchowa](https://adamzorib.github.io/wierzchowo/) i [Starego Gronowa](https://adamzorib.github.io/stare-gronowo/). [137](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74566)
@@ -394,6 +400,10 @@ W 2005 roku zakład rolny w Pawłówku, należący do Poldanoru, uprawiał 48
 
 Cmentarz ewangelicki założono w XIX wieku na skraju wsi. W 1992 roku nagrobki były już usunięte. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/pawlowko-cmentarz.html) Około 2007 roku mieszkańcy wycięli krzaki i zrobili alejkę. Na jej końcu postawili głaz z tabliczką. Przyjeżdżają tu goście z Niemiec. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82649) W 2005 roku odnowili też kapliczkę w środku wsi. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81972) [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82649) Rok później poświęcił ją biskup Jan Bernard Szlaga. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81583)
 
+### Kleśnik
+
+Miejsce nad Jeziorem Szczytno, w którym stał młyn, nazywa się dziś Kleśnik. Jednym z jego właścicieli był według gminnego przewodnika Daniel Goede, krewny wiceburmistrza [Człuchowa](https://adamzorib.github.io/czluchow/) z 1768 roku. PGR-y miały tam później ośrodek wypoczynkowy dla swoich pracowników. Gdy upadły, część domków kupili nowi właściciele, a obok stanęło kilka nowych. Trochę dalej, też nad jeziorem, zbudowano jeszcze kilkanaście. To miejsce miejscowi nazywają „Nowym Kleśnikiem”. [139](https://przechlewo.pl/pliki/przechlewo/pliki/inne/publikacje/17_szlaki_rowerowe.pdf)
+
 ### Dzisiaj
 
 W 1970 roku była tu jeszcze szkoła z czterema klasami. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70556) Dziś jej nie ma. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82049) W 2003 roku zbudowano we wsi kanalizację za 732 tysiące złotych. Większość pieniędzy dał unijny program SAPARD. [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638) Do czerwca 2007 roku przebudowano 259 metrów drogi gminnej. [111](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82059) Kocie łby przykrył asfalt. Jesienią 2009 roku zaczęto budować boisko, a rok później stała już wiata. Materiał kupiła gmina, a zbudował ją sołtys z rodziną i mieszkańcami. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82649) W gminnych turniejach Pawłówko nieraz wygrywało z większymi wsiami, na przykład w 2003 i 2006 roku. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74584) [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81633) [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82649) W 2021 roku mieszkało tu 289 osób. [2](https://www.polskawliczbach.pl/wies_Pawlowko_przechlewo_pomorskie)
@@ -402,7 +412,7 @@ W 1970 roku była tu jeszcze szkoła z czterema klasami. [67](https://bibliot
 
 Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
-**1325** — Podobno przywilej dla Niedanka. [9](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+**1325** — Podobno przywilej dostaje Niedanek, zaginiona wieś koło Pawłówka. [9](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 **ok. 1344** — Młyn w Krępsku za pięćdziesiąt barci. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
@@ -500,6 +510,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1992** — W Wandzinie powstaje ośrodek dla bezdomnych, uzależnionych i chorych na AIDS. [132](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67618) [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82043)
 
+**1997** — Starania o wydobycie kredy. [138](https://przechlewo.pl/pliki/przechlewo/pliki/inne/publikacje/02_folder_informacyjnygminyprzechlewo.pdf)
+
 **2001** — Chińscy dziennikarze skaczą przez płot. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67593)
 
 **VIII 2002** — Dzieci żegnają kolonie w Wandzinie i dają wychowawcom ordery. [136](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67409)
@@ -536,7 +548,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 ### Imiona i nazwiska
 
-**Mirus, Nedan i synowie Mikołaja** — dostali ziemię około 1344 roku
+**Mirus, Nedan i dzieci Mikołaja** — dostali ziemię około 1344 roku
 
 **Henryk Ernst** — komtur człuchowski
 
@@ -700,7 +712,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 3–4 (obrazy 25–26): Neudank, zaginiona osada z przywilejem z 1325 r. (za Benwitzem, 1830), i sprzedaż dóbr Pawłówko z Niedankiem w 1612 r. — Odczyt ze skanu · XII 2026
 
 10. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 16](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · ŁAC  
-   S. 25–27 (obrazy 47–49): komtur Henryk Ernst nadaje dobra Mirusowi, Nedanowi i synom Mikołaja, bez daty, około 1344 r.; młyn w Krępsku za 50 barci. — Odczyt ze skanu · XII 2026
+   S. 25–27 (obrazy 47–49): komtur Henryk Ernst nadaje dobra Mirusowi, Nedanowi i dzieciom Mikołaja, bez daty, około 1344 r.; młyn w Krępsku za 50 barci. — Odczyt ze skanu · XII 2026
 
 11. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 40](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · ŁAC  
    S. 55 (obraz 77): komtur Ludolf Hake odnawia list Mirusa i Nedana, 23 VI 1352. — Odczyt ze skanu · XII 2026
@@ -1083,6 +1095,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 137. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 18 VII 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74566) · PL  
    S. 2: dwadzieścioro pięcioro dzieci na koloniach w Wandzinie. — Tekst rozpoznany maszynowo · XII 2026
 
+138. [Folder informacyjny gminy Przechlewo, najwcześniej 2006 rok](https://przechlewo.pl/pliki/przechlewo/pliki/inne/publikacje/02_folder_informacyjnygminyprzechlewo.pdf) · PL  
+   Złoże kredy jeziornej „Pawłówko” i starania o wydobycie od 1997 roku. — Opracowanie wtórne · odczyt XII 2026
+
+139. [Przewodnik pieszo-rowerowy, Urząd Gminy Przechlewo, 2014](https://przechlewo.pl/pliki/przechlewo/pliki/inne/publikacje/17_szlaki_rowerowe.pdf) · PL  
+   S. 16: Kleśnik, dawniej „Padelkauer Mühle”, ośrodek wypoczynkowy i domki. — Opracowanie wtórne · odczyt XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie, niemieckie i portugalskie omówiono po polsku. Dokumenty z lat 1344–1696 znamy z wydań drukowanych, nie z oryginałów. Dzieje rodziny Born podajemy za księgą rodową z lat 1887–1889. Artykuły z gazet po 1945 roku i część starszych czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie, niemieckie i portugalskie omówiono po polsku. Dokumenty z lat 1344–1696 znamy z wydań drukowanych, nie z oryginałów. Dzieje rodziny Born podajemy za księgą rodową z lat 1887–1889. Artykuły z gazet po 1945 roku i część starszych czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Pawłówka, w: Ziemia Czarne, https://adamzorib.github.io/pawlowko/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
